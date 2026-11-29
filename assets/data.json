@@ -3999,6 +3999,41 @@
       "title": "Đổi điện thoại mới không mất ảnh: bật sao lưu Google Photos, kiểm tra dung lượng và tải ảnh gốc về máy",
       "id": 130,
       "img": "assets/google-photos-sao-luu-anh.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Bạn cần gửi ảnh lỗi cho tiệm sửa, lưu lại hóa đơn trên màn hình hay chụp một đoạn trong tài liệu mà không muốn chụp cả màn hình? Windows 11 có sẵn Snipping Tool: chỉ cần bấm Win + Shift + S là cắt đúng vùng bạn cần trong vài giây, ghi chú rồi lưu file, không cần cài thêm phần mềm nào.",
+      "mins": 4,
+      "note": "Lưu ý: Snipping Tool là ứng dụng có sẵn trên Windows 11, bạn không cần cài thêm gì cả. Ảnh bạn vừa chụp sẽ tự động lưu vào thư mục Pictures > Screenshots, đồng thời nằm trong bộ nhớ tạm (clipboard) để bạn dán ngay vào Zalo, Word hay Messenger bằng Ctrl + V. Nếu bấm Win + Shift + S mà màn hình không mờ đi và không hiện thanh công cụ, bạn mở Cài đặt > Windows Update > Kiểm tra cập nhật để cập nhật Windows 11 lên bản mới nhất rồi thử lại. Đây là tính năng có sẵn của Windows nên không cần mang ra tiệm; chỉ mang máy ra tiệm hoặc nhờ kỹ thuật viên khi bạn đã cập nhật Windows mới nhất mà phím tắt vẫn hoàn toàn không hoạt động, vì khi đó có thể hệ thống đang lỗi sâu hơn. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b",
+      "steps": [
+        "Nhận biết khi nào cần dùng: bạn cần gửi ảnh lỗi trên màn hình cho tiệm sửa để hỏi giá trước, lưu lại một đoạn hóa đơn, bảng điểm hay mã đơn hàng hiển thị trên web, hoặc chụp một đoạn trong tài liệu Word, Excel để gửi cho đồng nghiệp. Lúc này đừng bấm phím Print Screen (PrtSc) vì nó chụp cả màn hình, bạn sẽ phải cắt lại; dùng Snipping Tool để khoanh đúng vùng cần lấy ngay từ đầu.",
+        "Cách nhanh nhất — phím Win + Shift + S: bạn mở sẵn nội dung cần chụp lên màn hình, bấm giữ phím Windows, rồi bấm phím Shift, rồi bấm phím S. Màn hình sẽ mờ đi và một thanh công cụ nhỏ hiện ra ở phía trên cùng, có 4 chế độ: Rectangular (hình chữ nhật), Window (chụp 1 cửa sổ), Fullscreen (chụp toàn màn hình) và Freeform (khoanh tay tự do). Bạn bấm chọn Rectangular, sau đó giữ chuột trái và kéo một hình chữ nhật quanh đúng vùng cần chụp, thả chuột ra là xong.",
+        "Xem lại ảnh vừa chụp: ngay sau khi bạn thả chuột, ảnh sẽ nằm trong bộ nhớ tạm và một thông báo nhỏ hiện ra ở góc phải dưới màn hình. Bạn bấm vào thông báo đó, cửa sổ Snipping Tool sẽ mở ra với ảnh bạn vừa chụp. Nếu bạn bỏ lỡ thông báo, chỉ cần bấm nút Start, gõ 'snipping tool' rồi bấm Enter để mở ứng dụng, ảnh mới chụp vẫn nằm ở đó.",
+        "Ghi chú trực tiếp lên ảnh: trong cửa sổ Snipping Tool, bạn bấm nút Pen (cây bút) để khoanh tròn chỗ cần nhấn mạnh, bấm Highlighter (bút dạ quang) để tô vàng một dòng quan trọng, bấm Shapes để thêm mũi tên hoặc khung hình chữ nhật. Vẽ nhầm thì bấm Eraser (cục tẩy) để xóa nét vừa vẽ, hoặc bấm Undo (mũi tên quay lại) để hoàn tác. Muốn cắt bớt viền thừa, bạn bấm nút Image crop rồi kéo các góc ảnh.",
+        "Lấy chữ trong ảnh ra thành văn bản: nếu ảnh bạn chụp có chứa chữ — ví dụ mã đơn hàng, địa chỉ, số điện thoại — bạn bấm nút Text actions trong Snipping Tool. Máy sẽ tự nhận diện chữ trong ảnh, bạn bôi đen phần chữ cần lấy rồi bấm Copy, hoặc bấm Copy all text để sao chép toàn bộ chữ trong ảnh rồi dán vào Zalo, Word bằng Ctrl + V. Nút Quick redact giúp che nhanh địa chỉ email và số điện thoại trong ảnh trước khi gửi cho người khác.",
+        "Lưu ảnh thành file: bạn bấm Ctrl + S hoặc bấm nút Save as (hình đĩa mềm) ở góc phải trên của Snipping Tool. Một cửa sổ hiện ra, bạn chọn thư mục muốn lưu (mặc định là Pictures > Screenshots), gõ tên file, chọn định dạng PNG hoặc JPG ở ô Save as type, rồi bấm Save. Muốn đổi thư mục lưu mặc định, bạn bấm nút See More (dấu ba chấm) ở góc phải trên rồi chọn Settings.",
+        "Chụp menu xổ xuống bằng chế độ hẹn giờ (Delay): có những thứ bạn không chụp được bằng cách thường vì vừa bấm phím là menu đóng lại, ví dụ menu chuột phải hay menu thả xuống trong phần mềm. Bạn mở Snipping Tool, bấm nút Delay rồi chọn 5 giây, sau đó bấm New để bắt đầu đếm ngược 5 giây. Trong 5 giây đó, bạn mở menu cần chụp lên; hết 5 giây, màn hình chuyển xám là bạn kéo chuột khoanh vùng như bình thường.",
+        "Quay video màn hình bằng Snipping Tool: bạn bấm tổ hợp Windows + Shift + R, hoặc mở Snipping Tool rồi bấm nút Record (hình máy quay). Bạn bấm New, kéo chuột chọn vùng màn hình muốn quay, rồi bấm Start; khi quay xong bạn bấm Stop. Video sẽ lưu dưới dạng file MP4, bạn bấm nút Edit in Clipchamp nếu muốn cắt video hoặc thêm phụ đề tự động.",
+        "Nhớ thêm vài phím tắt cho nhanh: Alt + M để đổi chế độ chụp, Alt + N để chụp một ảnh mới cùng chế độ vừa dùng, Ctrl + C để sao chép ảnh vào bộ nhớ tạm, Ctrl + S để lưu ảnh. Để khỏi phải gõ tên mỗi lần dùng, bạn gõ 'snipping tool' vào ô tìm kiếm trên thanh tác vụ, bấm chuột phải vào ứng dụng Snipping Tool trong kết quả rồi chọn Pin to taskbar để ghim nó xuống thanh tác vụ.",
+        "Test lại: bạn mở một trang web bất kỳ, bấm Win + Shift + S, chọn Rectangular rồi khoanh đúng một đoạn văn bản trên trang. Bấm vào thông báo góc phải dưới, dùng Pen khoanh tròn một từ trong ảnh, rồi bấm Ctrl + S để lưu vào Pictures > Screenshots. Bạn mở File Explorer, vào Pictures > Screenshots để kiểm tra: nếu ảnh rõ nét, đúng vùng bạn khoanh và có nét bút khoanh tròn thì Snipping Tool đã hoạt động đúng.",
+        "Muốn xem lại từng bước kèm hình minh họa chính thức, bạn mở trang hỗ trợ của Microsoft: https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b — trang này hướng dẫn đầy đủ 4 chế độ chụp, cách ghi chú, quay video màn hình, sao chép chữ trong ảnh và bảng phím tắt của Snipping Tool trên Windows 11."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "snipping tool",
+        "chup man hinh",
+        "screenshot",
+        "win shift s",
+        "quay man hinh",
+        "meo dung laptop"
+      ],
+      "title": "Laptop Windows 11: chụp màn hình nhanh bằng Snipping Tool (Win + Shift + S) — cắt đúng vùng cần lấy, ghi chú rồi lưu file trong vài giây",
+      "id": 131,
+      "img": "assets/laptop-chup-man-hinh-snipping-tool.jpg"
     }
   ],
   "subs": {
