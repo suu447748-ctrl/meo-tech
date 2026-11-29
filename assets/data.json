@@ -4097,6 +4097,38 @@
       "fit": "contain",
       "id": 133,
       "img": "assets/cam-bien-van-tay-dong-lai-chip.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bật Find Hub (Tìm thiết bị) trên điện thoại Android chỉ mất 2 phút: máy bị mất vẫn định vị được, đổ chuông cả khi để im lặng, khóa máy và xóa dữ liệu từ xa trên android.com/find.",
+      "mins": 4,
+      "note": "Làm ngay khi máy còn trong tay bạn — Find Hub chỉ cứu được máy khi đã bật trước lúc mất. Nếu máy bị trộm, báo công an và đừng tự đi tìm đến vị trí lạ một mình. Nhớ rằng sau khi bấm \"Xóa dữ liệu\" từ xa thì máy không còn định vị được nữa. Hướng dẫn từng bước chính thức của Google: https://support.google.com/android/answer/3265955",
+      "steps": [
+        "Nhận biết: bạn cần bật tính năng tìm thiết bị NGAY HÔM NAY, khi máy còn trong tay. Nếu đợi đến lúc mất máy mới tìm cách bật thì đã muộn — máy tắt nguồn, hết pin hoặc không có mạng vẫn có thể định vị được, nhưng chỉ khi bạn đã bật sẵn các mục dưới đây.",
+        "Bước 1 — Kiểm tra tài khoản Google: mở Cài đặt, bấm \"Mật khẩu, khóa truy cập và tài khoản\" (trên một số máy là \"Tài khoản\"), tên và địa chỉ email Google của bạn phải hiện ở đó. Nếu chưa đăng nhập thì bấm \"Thêm tài khoản\" và đăng nhập ngay.",
+        "Bước 2 — Bật Vị trí: kéo thanh trạng thái xuống 2 lần, bấm giữ biểu tượng \"Vị trí\" để mở cài đặt rồi gạt công tắc sang Bật. Hoặc vào Cài đặt > Vị trí > bật \"Sử dụng vị trí\". Không bật vị trí thì máy không thể báo tọa độ cho bạn.",
+        "Bước 3 — Bật Find Hub: vào Cài đặt > Bảo mật > Find Hub, gạt bật \"Cho phép định vị thiết bị\". Khi bật, bạn có thể đổ chuông, xem vị trí, khóa và xóa dữ liệu máy bị mất từ xa. Trên máy Android 5.0 trở xuống, mục này nằm trong ứng dụng \"Cài đặt Google\".",
+        "Bước 4 — Bật tìm máy khi ngoại tuyến: vào Cài đặt > Google > Tất cả dịch vụ (nếu có tab này) > Find Hub > \"Tìm thiết bị ngoại tuyến\", chọn \"Dùng mạng ở nơi đông người\" hoặc \"Dùng mạng ở mọi nơi\". Trước đó bạn cần đặt khóa màn hình (mã PIN, mẫu hình hoặc mật khẩu). Với máy hỗ trợ như Pixel 8 trở lên, Find Hub vẫn định vị được vài giờ sau khi máy hết pin hoặc tắt nguồn, miễn là Bluetooth và Vị trí đang bật lúc máy tắt.",
+        "Bước 5 — Kiểm tra thử ngay: trên máy tính hoặc điện thoại khác, mở trình duyệt vào android.com/find, đăng nhập đúng tài khoản Google trên máy của bạn. Nếu có nhiều máy, chọn đúng máy ở đầu màn hình — bản đồ phải hiện vị trí máy của bạn. Kiểm tra được tức là đã sẵn sàng, không thì quay lại bước 2 và 3.",
+        "Bước 6 — Cài app Find Hub để dùng cho nhanh: mở CH Play, tìm \"Find Hub\", bấm \"Cài đặt\" rồi \"Đăng nhập\" bằng tài khoản Google của bạn. App này giúp bạn tìm máy, tai nghe và thẻ định vị (locator tag) ngay trên điện thoại khác, khỏi cần mở trình duyệt.",
+        "Bước 7 — Lưu sẵn mã dự phòng xác minh 2 bước: vào myaccount.google.com, bấm \"Bảo mật và đăng nhập\" > \"Xác minh 2 bước\" > \"Mã dự phòng\", lưu 10 mã này ra giấy và cất ở nhà. Vì khi mất máy chính, bạn vẫn cần mã này để đăng nhập tài khoản Google và khóa máy từ xa.",
+        "Khi mất máy thật thì làm gì: vào android.com/find hoặc mở app Find Hub trên máy khác, chọn máy bị mất rồi dùng 3 nút theo thứ tự: bấm \"Phát âm thanh\" để máy đổ chuông 5 phút dù đang để im lặng (dùng khi nghi máy rơi quanh nhà); bấm \"Bảo mật thiết bị\" để khóa máy và hiện lời nhắn cùng số điện thoại liên hệ lên màn hình khóa; chỉ bấm \"Xóa dữ liệu\" khi chắc chắn không lấy lại được, vì sau khi xóa thì không định vị được nữa.",
+        "Test lại: sau khi bật xong, thử vào android.com/find trên máy tính, bấm \"Phát âm thanh\" — máy của bạn phải đổ chuông ngay. Nếu không đổ chuông, kiểm tra lại xem máy có đang bật Wi-Fi hoặc 4G/5G không, rồi kiểm tra lại bước 3."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "tim dien thoai",
+        "find hub",
+        "dinh vi",
+        "android",
+        "bao mat",
+        "khoa may tu xa"
+      ],
+      "title": "Điện thoại Android bị mất, để quên ở đâu: bật Find Hub ngay hôm nay để định vị, đổ chuông và khóa máy từ xa",
+      "id": 134,
+      "img": "assets/dien-thoai-tim-thiet-bi-bi-mat.jpg"
     }
   ],
   "subs": {
