@@ -4034,6 +4034,39 @@
       "title": "Laptop Windows 11: chụp màn hình nhanh bằng Snipping Tool (Win + Shift + S) — cắt đúng vùng cần lấy, ghi chú rồi lưu file trong vài giây",
       "id": 131,
       "img": "assets/laptop-chup-man-hinh-snipping-tool.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Bình thường Ctrl + V chỉ dán được thứ bạn vừa sao chép gần nhất. Bật Lịch sử bảng tạm lên, bạn nhấn Windows + V là dán lại được bất cứ thứ gì đã sao chép trước đó, tối đa 25 mục, khỏi phải quay lại sao chép lại nhiều lần.",
+      "mins": 3,
+      "note": "Lưu ý: Lịch sử bảng tạm chỉ lưu chữ, đường link và ảnh, không lưu file bạn sao chép trong File Explorer. Mỗi mục tối đa 4 MB. Nếu bạn đã bật mà nhấn Windows + V vẫn không thấy bảng hiện ra, bạn vào Cài đặt > Windows Update > Check for updates để cập nhật Windows rồi thử lại — nếu vẫn không được thì có thể phần mềm bên thứ ba đang xung đột, lúc đó hãy mang máy ra tiệm để kỹ thuật viên kiểm tra. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
+      "steps": [
+        "Nhận biết vấn đề: bạn sao chép một đoạn văn bản, rồi sao chép tiếp một đoạn khác, sau đó nhấn Ctrl + V thì chỉ dán được đoạn mới nhất — đoạn đầu đã mất. Đó là vì bộ nhớ tạm (clipboard) của Windows mặc định chỉ giữ 1 mục duy nhất. Tính năng Lịch sử bảng tạm (Clipboard history) trên Windows 11 sẽ giữ lại tối đa 25 mục bạn đã sao chép để bạn dán lại bất cứ lúc nào.",
+        "Bật Lịch sử bảng tạm lần đầu: bạn nhấn tổ hợp phím Windows + V trên bàn phím. Lần đầu tiên, một bảng nhỏ hiện ra với nút Turn on (Bật) — bạn bấm nút đó là xong. Nếu bảng không hiện ra, bạn bật bằng Cài đặt: bấm Start > Settings > System > Clipboard, rồi gạt công tắc Clipboard history sang On.",
+        "Sao chép như bình thường: bạn bôi đen đoạn văn bản rồi nhấn Ctrl + C để sao chép (hoặc Ctrl + X để cắt), làm tương tự với link hoặc ảnh. Từ lúc bật tính năng, mọi thứ bạn sao chép đều được lưu vào lịch sử, mục mới nhất nằm trên cùng.",
+        "Dán lại một mục đã sao chép trước đó: bạn bấm chuột vào đúng chỗ cần dán (ô văn bản, Word, khung chat...), rồi nhấn Windows + V. Bảng lịch sử hiện ra, bạn bấm vào mục cần dán là Windows dán ngay vào chỗ con trỏ, bảng tự đóng lại. Muốn đóng bảng mà không dán gì, bạn nhấn phím Esc hoặc bấm ra ngoài bảng.",
+        "Ghim mục hay dùng để không bị mất: trong bảng Windows + V, bạn bấm dấu ba chấm (...) ở góc phải của mục cần giữ, rồi chọn Pin (Ghim). Mục đã ghim luôn nằm ở đầu danh sách và không bị xóa khi bạn khởi động lại máy. Lưu ý: mỗi lần khởi động lại máy, toàn bộ lịch sử sẽ bị xóa sạch trừ các mục đã ghim; và khi danh sách đầy 25 mục, mục cũ nhất chưa ghim sẽ tự bị xóa để nhường chỗ cho mục mới.",
+        "Dán chữ không kèm định dạng: khi bạn sao chép chữ từ trang web, lúc dán thường kéo theo cả font, màu chữ và đường link. Để dán chữ trơn, bạn nhấn Windows + V, bấm dấu ba chấm (...) trên mục đó rồi chọn Paste as text (Dán dưới dạng văn bản).",
+        "Xóa mục không cần nữa: để xóa 1 mục, bạn nhấn Windows + V, bấm dấu ba chấm (...) trên mục đó rồi chọn Delete (Xóa). Để xóa toàn bộ lịch sử (trừ mục đã ghim), bạn nhấn Windows + V rồi bấm Clear all (Xóa tất cả) ở phía trên bảng, hoặc vào Start > Settings > System > Clipboard, kéo xuống mục Clear clipboard data (Xóa dữ liệu bảng tạm) rồi bấm nút Clear.",
+        "Đồng bộ lịch sử sang máy tính khác: bạn vào Start > Settings > System > Clipboard, bật công tắc Clipboard history across your devices (Lịch sử bảng tạm trên các thiết bị của bạn), rồi chọn Automatically sync text that I copy (Tự động đồng bộ văn bản tôi sao chép). Điều kiện: cả hai máy phải đăng nhập cùng một tài khoản Microsoft, và chỉ đồng bộ văn bản, không đồng bộ ảnh.",
+        "Test lại: bạn mở Notepad, gõ hai dòng chữ khác nhau, sao chép từng dòng một (dòng 1 trước, dòng 2 sau), rồi nhấn Windows + V và chọn dòng 1. Nếu dòng 1 dán ra được dù bạn đã sao chép dòng 2 sau đó, nghĩa là Lịch sử bảng tạm đã hoạt động đúng."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "pc",
+        "windows-11",
+        "clipboard",
+        "win-v",
+        "lich-su-bang-tam",
+        "sao-chep",
+        "dan-van-ban",
+        "meo-windows"
+      ],
+      "title": "PC Windows 11: dùng Lịch sử bảng tạm (Win + V) — dán lại thứ đã sao chép từ nãy, ghim mục hay dùng, khỏi sao chép lại nhiều lần",
+      "id": 132,
+      "img": "assets/pc-clipboard-history-win-v.jpg"
     }
   ],
   "subs": {
