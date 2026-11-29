@@ -4067,6 +4067,36 @@
       "title": "PC Windows 11: dùng Lịch sử bảng tạm (Win + V) — dán lại thứ đã sao chép từ nãy, ghim mục hay dùng, khỏi sao chép lại nhiều lần",
       "id": 132,
       "img": "assets/pc-clipboard-history-win-v.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Vân tay lúc nhận lúc không, bấm nhiều lần không ăn dù đã lau sạch cảm biến và đăng ký lại? Lỗi có thể nằm ở phần cứng cụm cảm biến: chân tiếp xúc bẩn, bong hoặc chip cảm biến hở chân — thợ sẽ tháo nắp cảm biến, vệ sinh chân, đóng lại chip và phủ keo UV như trong video.",
+      "mins": 5,
+      "note": "Đây là sửa phần cứng — cần dụng cụ mở máy, mỏ hàn, máy khò và kinh nghiệm hàn chip nhỏ. Người dùng bình thường không nên tự mở máy; nếu vân tay của bạn đã thử hết các bước phần mềm mà vẫn không nhận, hãy mang ra thợ sửa uy tín.",
+      "steps": [
+        "Nhận biết đúng lỗi: vân tay lúc nhận lúc không, bấm nhiều lần không ăn, máy báo không nhận vân tay. Nếu bạn đã thử hết các bước phần mềm (lau cảm biến, gỡ cường lực che cảm biến, xóa vân tay cũ rồi đăng ký lại) mà vẫn không hết thì lỗi nằm ở phần cứng cụm cảm biến.",
+        "Thử các bước đơn giản trước khi mở máy: lau sạch mặt cảm biến bằng khăn mềm khô, gỡ ốp lưng hoặc miếng dán che vùng cảm biến, xóa vân tay cũ rồi đăng ký lại từ đầu. Nếu máy vẫn không nhận thì mới tính đến việc mở máy.",
+        "Tháo máy, ngắt pin trước khi thao tác, rồi tháo cụm cảm biến vân tay (cáp mềm) ra khỏi máy.",
+        "Tháo nắp cảm biến tròn ra khỏi cáp: hơ nóng nhẹ rồi dùng nhíp nhấc miếng cảm biến tròn ra — lộ các chân tiếp xúc (pad) bên dưới như trong ảnh.",
+        "Vệ sinh chân tiếp xúc: cạo sạch keo đen cũ quanh viền, hút thiếc thừa, lau sạch các pad. Chân nào bẩn, oxy hóa hay bong thì xử lý đúng chỗ đó, tránh làm tróc đường mạch trên cáp mềm.",
+        "Đóng lại chip cảm biến: chấm thiếc lên các pad, đặt chip về đúng vị trí rồi khò hàn cho các chân ăn đều.",
+        "Phủ keo UV (mực xanh lá) lên khu vực chân vừa hàn để cố định và chống chập, rồi chiếu đèn UV cho keo khô cứng lại.",
+        "Lắp lại nắp cảm biến tròn, lắp cụm cảm biến vào máy, gắn pin và test: đăng ký vân tay mới rồi mở khóa thử nhiều lần — nhận nhanh, không báo lỗi thì ráp máy hoàn chỉnh và test thêm các chức năng khác."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "van tay",
+        "cam bien van tay",
+        "mo khoa van tay",
+        "sua phan cung",
+        "dien thoai"
+      ],
+      "title": "Cảm biến vân tay lúc nhận lúc không, bấm không ăn: tháo cảm biến, vệ sinh chân tiếp xúc, đóng lại chip và phủ keo UV",
+      "fit": "contain",
+      "id": 133,
+      "img": "assets/cam-bien-van-tay-dong-lai-chip.jpg"
     }
   ],
   "subs": {
