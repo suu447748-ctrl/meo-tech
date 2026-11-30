@@ -4163,6 +4163,38 @@
       "title": "Laptop Windows 11: gõ văn bản bằng giọng nói với Voice Typing (Win + H) — nói là ra chữ, khỏi gõ tay khi soạn tin nhắn, email",
       "id": 135,
       "img": "assets/laptop-go-giong-noi-voice-typing.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Mỗi lần mở máy phải gõ mật khẩu dài vừa chậm vừa dễ bị nhìn trộm. Bật Windows Hello để mở khóa bằng vân tay, khuôn mặt hoặc mã PIN ngắn — chỉ mất khoảng 2 phút thiết lập, lần sau chạm nhẹ là vào máy.",
+      "mins": 4,
+      "note": "Nếu trong trang Tùy chọn đăng nhập hoàn toàn không có mục Nhận diện vân tay hoặc Nhận diện khuôn mặt dù máy bạn có cảm biến, trước hết hãy cập nhật driver: mở Cài đặt > Windows Update > Kiểm tra bản cập nhật, cài hết bản cập nhật rồi khởi động lại máy và xem lại. Bạn cũng có thể mở Device Manager (bấm chuột phải vào nút Start > Device Manager), mở mục Biometric devices để xem cảm biến có hiện không. Nếu sau khi cập nhật vẫn không thấy, hoặc cảm biến lúc nhận lúc không dù đã đăng ký lại, hãy mang máy ra tiệm để kiểm tra phần cứng cảm biến/camera — đừng tự tháo máy. Dữ liệu vân tay và khuôn mặt chỉ lưu trên máy của bạn, Microsoft không dùng ảnh hay vân tay của bạn làm mật khẩu.",
+      "steps": [
+        "Nhận biết: bạn đang phải gõ mật khẩu tài khoản Microsoft hoặc mật khẩu máy mỗi lần bật máy, mở máy sau khi khóa màn hình, hoặc sau khi máy ngủ (Sleep). Nếu máy bạn có cảm biến vân tay (thường nằm ở nút nguồn hoặc cạnh bàn phím) hoặc camera hồng ngoại, bạn có thể mở khóa chỉ bằng một lần chạm hoặc một cái nhìn — đó là Windows Hello, tính năng có sẵn trong Windows 11, không cần cài thêm phần mềm.",
+        "Kiểm tra máy hỗ trợ cách mở khóa nào: bấm tổ hợp phím Win + I để mở Cài đặt, chọn Tài khoản ở cột bên trái, rồi chọn Tùy chọn đăng nhập (Sign-in options). Trong mục Cách đăng nhập, bạn sẽ thấy 3 lựa chọn: Nhận diện khuôn mặt (Windows Hello), Nhận diện vân tay (Windows Hello) và Mã PIN (Windows Hello). Mở khóa khuôn mặt cần camera hồng ngoại (IR) — webcam thường không dùng được; mở khóa vân tay cần cảm biến vân tay. Mã PIN thì máy nào cũng dùng được, nên nếu máy bạn không có cảm biến hay camera IR, bạn vẫn dùng được bước 2 và bỏ qua bước 3, 4.",
+        "Tạo mã PIN trước — đây là bước bắt buộc làm nền, vì PIN là phương án dự phòng mỗi khi vân tay hoặc khuôn mặt không nhận: trong trang Tùy chọn đăng nhập, bấm vào Mã PIN (Windows Hello), rồi bấm Thiết lập (Set up). Windows sẽ hỏi mật khẩu tài khoản của bạn để xác nhận — nhập mật khẩu rồi bấm OK. Sau đó nhập mã PIN mới 2 lần vào 2 ô (tối thiểu 4 ký tự, nên dùng 6 ký tự trở lên và có thể gồm cả chữ lẫn số để khó đoán hơn), rồi bấm OK. Nếu chỗ này hiện nút Thay đổi mã PIN thay vì Thiết lập, nghĩa là máy bạn đã có PIN rồi, bạn bỏ qua bước này. Lưu ý: mã PIN chỉ có tác dụng trên đúng chiếc máy này và được sao lưu cùng tài khoản Microsoft của bạn để khôi phục khi cần.",
+        "Đăng ký vân tay (chỉ làm nếu máy có cảm biến vân tay): vẫn trong trang Tùy chọn đăng nhập, bấm vào Nhận diện vân tay (Windows Hello), rồi bấm Thiết lập (Set up). Windows sẽ yêu cầu nhập mã PIN vừa tạo để xác nhận. Sau đó đặt ngón tay lên cảm biến, nhấc lên rồi đặt xuống nhiều lần theo hình hướng dẫn trên màn hình, đổi góc đặt ngón tay một chút mỗi lần, cho đến khi vòng tròn tiến trình chạy đủ 100% rồi bấm Đóng. Bạn nên bấm Thêm ngón tay khác để đăng ký thêm 1 ngón tay nữa (ví dụ ngón trỏ của tay còn lại), phòng khi ngón chính bị ướt hoặc trầy xước.",
+        "Đăng ký khuôn mặt (chỉ làm nếu máy có camera hồng ngoại): trong trang Tùy chọn đăng nhập, bấm vào Nhận diện khuôn mặt (Windows Hello), rồi bấm Thiết lập (Set up) và nhập mã PIN để xác nhận. Ngồi thẳng trước máy, nhìn thẳng vào camera, giữ khuôn mặt trong khung hình trên màn hình, rồi xoay đầu nhẹ sang trái và sang phải theo hướng dẫn cho đến khi hoàn tất, rồi bấm Đóng. Nên đăng ký trong phòng đủ sáng; nếu hay làm việc trong phòng tối, bạn có thể bật thêm tính năng nhận diện trong điều kiện thiếu sáng (nếu máy có mục này) ở cùng trang Tùy chọn đăng nhập.",
+        "Kiểm tra lại: bấm tổ hợp phím Win + L để khóa máy ngay, rồi thử mở khóa bằng vân tay hoặc khuôn mặt vừa đăng ký. Nếu cảm biến không nhận ngay (tay ướt, mặt đeo khẩu trang), màn hình khóa sẽ hiện ô nhập mã PIN bên cạnh — bạn nhập PIN là vào được máy, không bị kẹt ngoài màn hình khóa.",
+        "Gỡ hoặc đổi phương thức khi cần: mở lại Cài đặt > Tài khoản > Tùy chọn đăng nhập, bấm vào phương thức muốn gỡ (vân tay hoặc khuôn mặt), rồi bấm Xóa (Remove) và xác nhận bằng mã PIN. Muốn đổi mã PIN thì bấm vào Mã PIN (Windows Hello) > Thay đổi mã PIN, nhập mã PIN cũ trước rồi nhập mã PIN mới 2 lần. Nếu dùng tài khoản Microsoft, bạn có thể bật thêm công tắc Chỉ cho phép đăng nhập bằng Windows Hello trong mục Cài đặt bổ sung ở cuối trang Tùy chọn đăng nhập — bật xong thì màn hình khóa sẽ không còn ô nhập mật khẩu nữa, chỉ còn vân tay, khuôn mặt và mã PIN, nên bạn nhớ giữ mã PIN cẩn thận.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, link còn dùng được): https://support.microsoft.com/en-us/windows/security/configure-windows-hello"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "windows hello",
+        "mo khoa van tay",
+        "mo khoa khuon mat",
+        "ma pin",
+        "windows 11",
+        "dang nhap",
+        "bao mat",
+        "pc"
+      ],
+      "title": "PC Windows 11: bật Windows Hello — mở khóa bằng vân tay, khuôn mặt hoặc mã PIN, khỏi gõ mật khẩu mỗi lần mở máy",
+      "id": 136,
+      "img": "assets/pc-windows-hello-mo-khoa.jpg"
     }
   ],
   "subs": {
