@@ -4226,6 +4226,37 @@
       "title": "Điện thoại Android: dùng Sức khỏe kỹ thuật số để hẹn giờ ứng dụng, bật chế độ Tập trung và Giờ đi ngủ — bớt lướt điện thoại mỗi tối",
       "id": 137,
       "img": "assets/dien-thoai-suc-khoe-ky-thuat-so.jpg"
+    },
+    {
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "sub": "Sửa chữa",
+      "brand": "Samsung",
+      "title": "Samsung A52s nhiệt cao, không bật máy được: làm chân lại IC được khoanh trên main",
+      "excerpt": "Samsung A52s nóng ran rồi không bật máy được nữa: gỡ IC được khoanh đỏ trên main (cạnh IC nguồn Qualcomm PM8350C), làm chân lại rồi đóng IC vào, máy lên nguồn bình thường.",
+      "tags": [
+        "samsung",
+        "a52s",
+        "nhiet cao",
+        "khong len nguon",
+        "khong bat may duoc",
+        "lam chan ic",
+        "dong ic"
+      ],
+      "mins": 5,
+      "steps": [
+        "Nhận biết: máy nóng ran khi dùng hoặc khi sạc, rồi bấm nút nguồn không rung, không lên logo, không bật máy được nữa.",
+        "Thử bước đơn giản trước: để máy nguội hẳn, gỡ ốp lưng, đổi sạc và cáp khác, cắm sạc 15–30 phút rồi bấm giữ nút nguồn 10–15 giây xem máy có lên không.",
+        "Nếu vẫn không lên nguồn: tháo máy, ngắt pin trước khi chạm vào main để tránh chập.",
+        "Vị trí trong ảnh: IC được khoanh đỏ trên main, nằm cạnh IC nguồn Qualcomm PM8350C. Mã in trên IC là 16A2 / HW8829 / RP522 016.",
+        "Gỡ IC được khoanh ra, vệ sinh sạch chân IC và chân trên main, làm chân mới cho IC (làm chân đẹp như trong ảnh) rồi đóng IC lại vào đúng vị trí.",
+        "Lắp pin lại, test nguồn trước khi ráp máy: bấm nguồn xem máy có lên logo không, sờ xem máy còn nóng bất thường không, cắm sạc xem dòng sạc có ổn định không.",
+        "Test lại: máy lên nguồn, dùng bình thường, không còn nóng ran thì ráp máy lại. Vẫn nóng hoặc vẫn không lên nguồn thì mang ra tiệm đo đường nguồn trên main."
+      ],
+      "note": "Đây là lỗi phần cứng trên main, cần thợ có máy đóng chip và kinh nghiệm làm chân IC mới làm được, đừng tự tháo máy nếu chưa quen. Hướng dẫn trong bài chỉ theo đúng ảnh gửi, không thay cho kiểm tra thực tế trên máy.",
+      "fit": "contain",
+      "id": 138,
+      "img": "assets/samsung-a52s-nhiet-cao-khong-bat-may-duoc.jpg"
     }
   ],
   "subs": {
