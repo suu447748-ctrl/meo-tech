@@ -4129,6 +4129,40 @@
       "title": "Điện thoại Android bị mất, để quên ở đâu: bật Find Hub ngay hôm nay để định vị, đổ chuông và khóa máy từ xa",
       "id": 134,
       "img": "assets/dien-thoai-tim-thiet-bi-bi-mat.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Bạn cần soạn một email dài, trả lời tin nhắn Zalo hay gõ bài tập mà tay đang bận hoặc gõ chậm? Windows 11 có sẵn Voice Typing: chỉ cần bấm Win + H rồi nói, máy tự gõ chữ tiếng Việt ra màn hình — không cần cài thêm phần mềm nào.",
+      "mins": 4,
+      "note": "Lưu ý: Voice Typing dùng nhận dạng giọng nói trực tuyến nên bắt buộc phải có mạng Internet, và giọng nói của bạn được gửi lên máy chủ của Microsoft để nhận diện — bạn đừng dùng tính năng này để đọc mật khẩu, mã OTP hay thông tin nhạy cảm. Nếu bấm Win + H mà khung Voice Typing không hiện ra, bạn mở Cài đặt > Windows Update > Kiểm tra cập nhật để cập nhật Windows 11 lên bản mới nhất rồi thử lại. Nếu máy vẫn không nghe được dù micro đã kiểm tra tốt ở Cài đặt > Hệ thống > Âm thanh, bạn mở Cài đặt > Quyền riêng tư & bảo mật (Privacy & security) > Micro và kiểm tra xem quyền truy cập micro đã bật cho ứng dụng bạn đang dùng chưa. Đây là tính năng có sẵn của Windows nên không cần mang ra tiệm; chỉ mang máy ra tiệm hoặc nhờ kỹ thuật viên khi micro tích hợp của laptop hoàn toàn không nhận tiếng dù đã thử tai nghe ngoài vẫn hoạt động bình thường, vì khi đó có thể micro trong máy đã hỏng. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f",
+      "steps": [
+        "Nhận biết khi nào nên dùng: bạn cần soạn một email dài, trả lời tin nhắn Zalo, gõ bài tập hay nhập một đoạn văn bản dài mà tay đang bận việc khác, hoặc bạn gõ phím chậm và hay gõ sai chính tả. Lúc này đừng gõ từng chữ một; dùng Voice Typing của Windows 11 để nói là ra chữ, xong chỉ cần đọc lại và sửa vài chỗ. Tính năng này có sẵn trên Windows 11, không cần cài thêm phần mềm nào.",
+        "Kiểm tra 3 thứ trước khi bắt đầu: thứ nhất, laptop phải đang kết nối mạng Internet, vì Voice Typing dùng nhận dạng giọng nói trực tuyến; thứ hai, laptop phải có micro đang hoạt động — micro tích hợp sẵn trên laptop là đủ, hoặc bạn cắm tai nghe có micro; thứ ba, bạn phải đặt con trỏ chuột vào đúng ô nhập văn bản, ví dụ ô soạn email trong Outlook, ô chat Zalo, ô tìm kiếm hay tài liệu Word. Bạn kiểm tra micro nhanh bằng cách mở Cài đặt > Hệ thống > Âm thanh, kéo xuống mục Đầu vào (Input) và nói thử vài câu — nếu thanh âm lượng nhảy lên xuống theo giọng bạn thì micro đang hoạt động tốt.",
+        "Bật Voice Typing bằng phím Win + H: bạn đặt con trỏ vào ô nhập văn bản, bấm giữ phím Windows rồi bấm phím H. Một khung nhỏ của Voice Typing sẽ hiện ra, thường nằm ở phía trên ô nhập văn bản, với nút micro ở giữa. Bạn đợi khoảng 1–2 giây cho đến khi khung hiện chữ 'Listening...' (Đang nghe) thì mới bắt đầu nói. Nếu bạn nói ngay khi khung vừa hiện mà chưa thấy chữ 'Listening...', máy có thể bỏ mất vài từ đầu tiên của bạn.",
+        "Nói rõ ràng, nói dấu câu bằng lời: bạn nói với tốc độ bình thường, phát âm rõ từng từ, mỗi câu nói xong bạn dừng lại khoảng nửa giây để máy kịp nhận diện. Muốn xuống dòng, bạn nói 'new line' hoặc bấm phím Enter; muốn có dấu chấm, bạn nói 'period' hoặc 'chấm' tùy ngôn ngữ đang dùng. Sau khi nói xong một đoạn, bạn đọc lại ngay trên màn hình: nếu có từ nào máy nghe nhầm, bạn bôi đen từ đó rồi nói lại hoặc gõ tay sửa, đừng nói đè lên cả đoạn vì máy sẽ ghi thêm chữ mới vào cuối.",
+        "Dừng và bật lại bằng lệnh giọng nói: khi bạn muốn tạm dừng, bạn nói 'Stop listening' (Dừng nghe) hoặc bấm nút micro trong khung Voice Typing. Muốn nghe lại, bạn bấm lại nút micro đó hoặc bấm Win + H một lần nữa. Nếu bạn dùng bàn phím nhiều, bạn bấm Win + Alt + H để di chuyển qua các nút trong khung Voice Typing bằng phím Tab và Enter, không cần chạm chuột.",
+        "Bật tự động thêm dấu câu và chọn micro mặc định: bạn bấm nút hình bánh răng (Settings) trong khung Voice Typing để mở cài đặt. Trong này có 4 mục bạn nên chỉnh: 'Voice typing launcher' — bật lên để khung Voice Typing tự hiện mỗi khi bạn bấm vào ô nhập văn bản; 'Automatic punctuation' — bật lên để máy tự thêm dấu chấm, dấu phẩy theo câu bạn nói, khỏi phải đọc dấu câu bằng lời; 'Filter profanity' — bật lên nếu bạn không muốn máy gõ ra những từ tục khi vô tình nói phải; 'Default microphone' — chọn đúng micro bạn đang dùng nếu laptop có nhiều micro hoặc bạn đang cắm tai nghe có micro.",
+        "Thêm tiếng Việt để nói tiếng Việt ra chữ tiếng Việt: Voice Typing hỗ trợ tiếng Việt, nhưng bạn cần cài thêm ngôn ngữ này nếu máy chưa có. Bạn bấm nút Start, mở Cài đặt > Thời gian & ngôn ngữ (Time & language) > Ngôn ngữ & khu vực (Language & region). Trong mục Ngôn ngữ ưu tiên (Preferred languages), bạn bấm nút Thêm ngôn ngữ (Add a language), gõ 'Vietnamese' vào ô tìm kiếm, chọn Tiếng Việt rồi bấm Tiếp theo (Next), sau đó bấm Cài đặt (Install). Cài xong, bạn bấm tổ hợp Windows + phím cách (Spacebar) hoặc bấm vào biểu tượng ngôn ngữ ở góc phải thanh tác vụ để chuyển sang tiếng Việt, rồi bấm Win + H và nói tiếng Việt như bình thường.",
+        "Dùng lệnh giọng nói để sửa chữ không cần chạm chuột: trong lúc đang nói, bạn có thể ra lệnh cho máy sửa văn bản bằng giọng nói. Bạn nói 'Delete that' để xóa từ hoặc cụm từ vừa nói, 'Select that' để bôi đen cụm từ vừa nói, 'Press Enter' để xuống dòng, 'Press Backspace' để xóa một ký tự, 'Press Tab' để nhảy sang ô tiếp theo, 'Press Space' để thêm một khoảng trắng, 'Undo that' hoặc 'Revert' để hoàn tác thao tác vừa làm. Ví dụ: bạn nói 'Tôi đi học lúc 7 giờ', máy gõ sai thành 'Tôi đi học lúc 7 giờ rồi', bạn nói 'Delete that' là máy xóa cụm 'rồi' vừa gõ nhầm.",
+        "Test lại: bạn mở ứng dụng Notepad (bấm nút Start, gõ 'notepad' rồi bấm Enter), bấm vào vùng trắng trong Notepad, bấm Win + H, đợi khung hiện chữ 'Listening...' rồi nói chậm rãi một câu: 'Hôm nay trời đẹp, tôi đi học lúc bảy giờ sáng'. Bạn kiểm tra trên màn hình: nếu câu hiện ra đúng chính tả và có dấu câu thì Voice Typing đã hoạt động. Sau đó bạn nói 'Delete that' để xem máy có xóa cụm vừa nói không, rồi nói 'Stop listening' để dừng. Nếu máy gõ sai nhiều từ, bạn kiểm tra lại micro ở Cài đặt > Hệ thống > Âm thanh và nói gần micro hơn, hoặc chuyển sang phòng yên tĩnh hơn.",
+        "Muốn xem lại từng bước kèm hình minh họa chính thức, bạn mở trang hỗ trợ của Microsoft: https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f — trang này hướng dẫn đầy đủ cách bật Voice Typing, cài thêm ngôn ngữ (trong đó có tiếng Việt), bảng lệnh giọng nói và cài đặt tự động thêm dấu câu trên Windows 11."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "voice typing",
+        "go giong noi",
+        "win h",
+        "nhap van ban",
+        "dictation",
+        "meo dung laptop"
+      ],
+      "title": "Laptop Windows 11: gõ văn bản bằng giọng nói với Voice Typing (Win + H) — nói là ra chữ, khỏi gõ tay khi soạn tin nhắn, email",
+      "id": 135,
+      "img": "assets/laptop-go-giong-noi-voice-typing.jpg"
     }
   ],
   "subs": {
