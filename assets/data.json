@@ -4195,6 +4195,37 @@
       "title": "PC Windows 11: bật Windows Hello — mở khóa bằng vân tay, khuôn mặt hoặc mã PIN, khỏi gõ mật khẩu mỗi lần mở máy",
       "id": 136,
       "img": "assets/pc-windows-hello-mo-khoa.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn mở máy cả chục lần một ngày mà không hay? Chỉ cần bật tính năng Sức khỏe kỹ thuật số (Digital Wellbeing) có sẵn trên Android: xem mình dùng app nào nhiều nhất, hẹn giờ cho từng app, tạm khóa app gây xao nhãng và hẹn giờ đi ngủ để màn hình tự chuyển đen trắng.",
+      "mins": 4,
+      "note": "Tính năng có sẵn trên Android 9 trở lên; tên mục có thể khác đôi chút tùy hãng máy (Samsung, OPPO, Xiaomi...). Hướng dẫn từng bước chính thức của Google: https://support.google.com/android/answer/9346420",
+      "steps": [
+        "Bước 1 — Xem mình đang dùng điện thoại nhiều cỡ nào: mở Cài đặt, chạm vào mục Sức khỏe kỹ thuật số (Digital Wellbeing). Biểu đồ ở đầu trang cho bạn thấy ngay hôm nay bạn đã dùng máy bao lâu, mở những app nào nhiều nhất, mở máy bao nhiêu lần và nhận bao nhiêu thông báo. Chạm vào biểu đồ để xem chi tiết từng app, rồi chạm vào tên một app để xem thêm. Đây là bước nhận biết: nếu thấy TikTok hay Facebook chiếm 2–3 tiếng mỗi ngày thì đó chính là app cần hẹn giờ ở bước 2.",
+        "Bước 2 — Hẹn giờ cho app hay lướt quá đà: trong Cài đặt > Sức khỏe kỹ thuật số, chạm Hẹn giờ ứng dụng (App timers). Bên cạnh app bạn muốn giới hạn, chạm Đặt hẹn giờ (Set timer), chọn số phút hoặc số giờ được dùng mỗi ngày rồi chạm OK. Khi hết giờ, app tự đóng và biểu tượng của nó mờ đi. Hẹn giờ sẽ tự đặt lại vào lúc 0 giờ đêm. Nếu muốn dùng lại app trước 0 giờ, bạn quay lại đúng đường dẫn trên và xóa hẹn giờ đi.",
+        "Bước 3 — Bật chế độ Tập trung khi cần làm việc hoặc học bài: trong Cài đặt > Sức khỏe kỹ thuật số, chạm Chế độ tập trung (Focus mode). Tick chọn các app hay làm bạn xao nhãng, rồi chạm Bật ngay (Turn on now) — các app này sẽ tạm khóa và bạn không nhận thông báo từ chúng. Muốn tự bật theo giờ cố định mỗi ngày, chạm Đặt lịch hẹn (Set a schedule) và chọn khung giờ, ví dụ 8 giờ đến 11 giờ sáng. Muốn nghỉ giải lao một lát trong lúc đang bật chế độ Tập trung, chạm Nghỉ giải lao (Take a break) rồi chọn thời gian nghỉ, ví dụ 5 phút hoặc 15 phút.",
+        "Bước 4 — Hẹn Giờ đi ngủ để tối bớt lướt máy: trong Cài đặt > Sức khỏe kỹ thuật số, chạm Chế độ giờ đi ngủ (Bedtime mode) rồi đặt giờ đi ngủ và giờ thức dậy, ví dụ 23 giờ đến 6 giờ sáng. Trong mục Tùy chọn màn hình lúc đi ngủ, bật Thang độ xám (Grayscale) để màn hình chuyển đen trắng cho đỡ hấp dẫn, bật Giữ màn hình tối để tắt màn hình luôn bật, và bật Chủ đề tối. Từ hôm sau, đến giờ hẹn máy tự chuyển sang chế độ đi ngủ; bạn cũng có thể bật/tắt nhanh chế độ này từ bảng Cài đặt nhanh bằng cách vuốt từ trên màn hình xuống 2 lần.",
+        "Bước 5 — Đặt widget thời gian màn hình ra màn hình chính để nhắc mình mỗi ngày: nhấn giữ một khoảng trống trên màn hình chính, chạm Tiện ích (Widgets), tìm widget thời gian màn hình (screen time) rồi kéo thả ra màn hình chính. Widget này cho bạn thấy 3 app dùng nhiều nhất trong ngày ngay khi mở máy, khỏi cần vào Cài đặt.",
+        "Bước 6 — Đặt mã PIN để người khác không tự tắt giới hạn: trong Cài đặt > Sức khỏe kỹ thuật số, chạm Giới hạn ứng dụng (App limits) rồi chạm Mã PIN giới hạn ứng dụng (App limits PIN). Bật PIN cho giới hạn thời gian ứng dụng, mở khóa máy bằng mã PIN, mật khẩu hoặc hình vẽ của bạn, sau đó nhập một mã PIN 4 số riêng và chạm Xác nhận (Confirm). Từ nay muốn đổi hoặc xóa hẹn giờ phải nhập đúng mã PIN này. Mẹo nhỏ: đặt hẹn giờ bằng 0 phút cho một app là cách khóa hẳn app đó.",
+        "Bước 7 — Kiểm tra lại sau 1 ngày: tối hôm sau mở lại Cài đặt > Sức khỏe kỹ thuật số và xem biểu đồ — thời gian dùng app đã hẹn giờ phải giảm xuống rõ rệt. Thử kiểm tra nhanh: đặt hẹn giờ 1 phút cho một app, dùng hết 1 phút xem app có tự đóng và biểu tượng có mờ đi không. Nếu app không tự đóng, hãy kiểm tra lại xem bạn đã chạm OK sau khi chọn giờ chưa, và khởi động lại máy một lần.",
+        "Lưu ý mang ra tiệm khi nào: đây là tính năng phần mềm có sẵn trên máy nên bạn tự làm được, không cần mang ra tiệm. Nếu máy bạn không có mục Sức khỏe kỹ thuật số (một số máy Android đời cũ hoặc bản ROM tùy biến của hãng đã đổi tên mục này), hãy vào Cài đặt > Hệ thống > Cập nhật hệ thống để kiểm tra bản cập nhật, hoặc hỏi lại hãng máy. Nếu máy vừa hao pin nhanh vừa nóng ran tay kèm theo các dấu hiệu trên, đó có thể là lỗi pin hoặc phần mềm hệ thống, lúc đó bạn nên mang ra tiệm để kiểm tra pin và phần mềm. Hướng dẫn từng bước chính thức của Google: https://support.google.com/android/answer/9346420"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "suc khoe ky thuat so",
+        "digital wellbeing",
+        "hen gio ung dung",
+        "che do tap trung",
+        "gio di ngu",
+        "android",
+        "tiet kiem thoi gian"
+      ],
+      "title": "Điện thoại Android: dùng Sức khỏe kỹ thuật số để hẹn giờ ứng dụng, bật chế độ Tập trung và Giờ đi ngủ — bớt lướt điện thoại mỗi tối",
+      "id": 137,
+      "img": "assets/dien-thoai-suc-khoe-ky-thuat-so.jpg"
     }
   ],
   "subs": {
