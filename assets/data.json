@@ -4322,6 +4322,37 @@
       "title": "PC Windows 11: gửi file nhanh giữa 2 máy tính bằng Chia sẻ lân cận (Nearby Sharing) — khỏi cần USB, khỏi gửi qua Zalo",
       "id": 140,
       "img": "assets/pc-chia-se-lan-can-nearby-sharing.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Tải trước bản đồ khu vực bạn sắp đi trên Google Maps, rồi dùng như bình thường dù điện thoại mất mạng: vẫn chỉ đường ô tô, vẫn tìm địa điểm trong vùng đã tải.",
+      "mins": 3,
+      "note": "Mang máy ra tiệm khi: Google Maps không định vị được bạn dù bạn đã bật Vị trí (Cài đặt > Vị trí > Bật, chế độ “Chính xác”) và đang đứng ngoài trời thoáng; hoặc bản đồ tải mãi không xong dù Wi-Fi mạnh và máy còn nhiều dung lượng trống. Hai dấu hiệu này có thể do lỗi GPS hoặc ăng-ten trong máy, cần thợ kiểm tra phần cứng.",
+      "steps": [
+        "Nhận biết khi nào cần bản đồ ngoại tuyến: bạn sắp đi du lịch, về quê, đi phượt qua vùng sóng yếu, hoặc đi qua hầm, đèo, khu vực đồi núi mà 4G hay chập chờn. Dấu hiệu rõ nhất là Google Maps báo “Không có kết nối mạng” hoặc vòng tròn vị trí của bạn đứng yên, không di chuyển theo xe.",
+        "Chuẩn bị trước khi tải: mở Google Maps, chạm vào ảnh đại diện ở góc phải trên để chắc bạn đã đăng nhập đúng tài khoản Google (bản đồ ngoại tuyến lưu theo tài khoản này). Kết nối Wi-Fi để tải cho nhanh và đỡ tốn 4G, rồi vào Cài đặt > Bộ nhớ trên điện thoại để chắc còn ít nhất 500 MB trống — bản đồ một tỉnh thường nặng từ vài chục đến vài trăm MB.",
+        "Tải bản đồ: trong Google Maps, chạm ảnh đại diện ở góc phải trên > chọn “Bản đồ ngoại tuyến” > chạm “Chọn bản đồ của riêng bạn”. Một khung hình chữ nhật hiện ra trên bản đồ — bạn kéo, phóng to hoặc thu nhỏ khung sao cho bao trọn khu vực sắp đi (cả điểm xuất phát lẫn điểm đến). Màn hình hiện dung lượng ước tính bằng MB, khung càng lớn số MB càng nặng. Chạm nút “Tải xuống” rồi chờ cho đến khi báo tải xong, đừng tắt ứng dụng giữa chừng.",
+        "Dùng bản đồ khi mất mạng: mở Google Maps như bình thường, gõ điểm đến vào ô tìm kiếm, chạm nút “Chỉ đường” rồi chọn biểu tượng ô tô. Miễn là toàn bộ tuyến đường nằm trong vùng bạn đã tải, ứng dụng vẫn chỉ đường từng ngã rẽ bằng giọng nói như khi có mạng.",
+        "Nhớ 3 giới hạn khi ngoại tuyến để khỏi bất ngờ: bạn không xem được tình hình kẹt xe, không có tuyến đường thay thế, và không chỉ đường được cho xe buýt, đi bộ hay đạp xe — chỉ có chỉ đường ô tô. Nếu cần xem kẹt xe, bạn phải bật lại mạng.",
+        "Cập nhật và xóa bản đồ cũ: bản đồ ngoại tuyến có hạn dùng — khi còn 15 ngày nữa là hết hạn và máy đang có Wi-Fi, Google Maps sẽ tự cập nhật. Nếu không thấy tự cập nhật, bạn vào ảnh đại diện > “Bản đồ ngoại tuyến” > chạm tên bản đồ > chạm “Cập nhật”. Bản đồ của chuyến đi đã xong thì chạm dấu ba chấm bên cạnh tên bản đồ > “Xóa” để lấy lại dung lượng.",
+        "Test lại trước khi đi: sau khi tải xong, bạn bật “Chế độ máy bay” trong bảng Cài đặt nhanh (kéo từ trên màn hình xuống), mở Google Maps, gõ một địa điểm trong vùng đã tải rồi bấm “Chỉ đường”. Nếu ứng dụng vẽ được tuyến đường và nói được hướng rẽ thì bản đồ ngoại tuyến đã sẵn sàng.",
+        "Hướng dẫn từng bước chính thức của Google: https://support.google.com/maps/answer/6291838"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "google maps",
+        "ban do ngoai tuyen",
+        "offline",
+        "chi duong",
+        "android",
+        "du lich",
+        "tiet kiem du lieu"
+      ],
+      "title": "Điện thoại Android: tải bản đồ Google Maps dùng ngoại tuyến — đi đường quê, vào hầm, lên núi vẫn chỉ đường được, khỏi lo mất mạng",
+      "id": 141,
+      "img": "assets/dien-thoai-ban-do-ngoai-tuyen-google-maps.jpg"
     }
   ],
   "subs": {
