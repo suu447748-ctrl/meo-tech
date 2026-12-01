@@ -4289,6 +4289,39 @@
       "title": "Laptop Windows 11: bật Dynamic Lock — đứng dậy đi khỏi máy là tự khóa, khỏi lo người khác mở máy",
       "id": 139,
       "img": "assets/laptop-dynamic-lock-tu-khoa.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Muốn chuyển file từ máy này sang máy kia mà không có USB, cũng không muốn gửi qua Zalo rồi tải lại? Windows 11 có sẵn tính năng Chia sẻ lân cận (Nearby Sharing): bật lên là gửi thẳng qua Bluetooth hoặc Wi-Fi, chỉ mất khoảng 1 phút thiết lập.",
+      "mins": 4,
+      "note": "Mang máy ra tiệm khi: máy không có mục Chia sẻ lân cận trong Cài đặt > Hệ thống dù đã cập nhật Windows 11 mới nhất, Bluetooth không bật được hoặc bật rồi tự tắt, hoặc đã làm đúng các bước trên mà máy gửi vẫn không thấy tên máy nhận nào. Những dấu hiệu này có thể do card Bluetooth trong máy bị lỗi hoặc driver Bluetooth hỏng — đừng tự tháo máy. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/windows/experience/connectivity-networking/share-things-with-nearby-devices-in-windows",
+      "steps": [
+        "Nhận biết: bạn cần chuyển tài liệu, ảnh hoặc video từ máy tính này sang máy tính khác trong cùng một phòng, nhưng không có USB, không muốn gửi qua Zalo rồi tải lại cho mất chất lượng. Nếu cả 2 máy đều chạy Windows 11 (hoặc Windows 10 bản 1803 trở lên) thì bạn dùng được tính năng Chia sẻ lân cận (Nearby Sharing) có sẵn trong Windows — không cần cài thêm phần mềm nào.",
+        "Kiểm tra điều kiện trước khi bật: cả 2 máy đều phải có Bluetooth 4.0 trở lên và hỗ trợ Bluetooth Low Energy, đã bật Bluetooth và Wi-Fi. Để gửi qua Wi-Fi cho nhanh, cả 2 máy phải cùng kết nối một mạng Wi-Fi riêng (mạng nhà bạn, loại Private). Đặt 2 máy trong khoảng 10 m. Nếu máy bạn chạy Windows 10, máy nhận cũng phải chạy Windows 10 bản 1803 trở lên mới nhận được.",
+        "Bật Chia sẻ lân cận trên cả 2 máy: bấm tổ hợp phím Win + I để mở Cài đặt, chọn Hệ thống ở cột bên trái, rồi chọn Chia sẻ lân cận (Nearby sharing). Trong mục Chia sẻ lân cận, chọn Chỉ thiết bị của tôi nếu cả 2 máy đăng nhập cùng một tài khoản Microsoft, hoặc chọn Mọi người ở gần nếu 2 máy dùng tài khoản khác nhau. Làm giống hệt như vậy trên máy còn lại — cả 2 máy đều phải bật thì máy gửi mới thấy tên máy nhận.",
+        "Chọn nơi lưu file nhận về: vẫn trong trang Cài đặt > Hệ thống > Chia sẻ lân cận, kéo xuống mục Lưu tệp tôi nhận vào, bấm nút Thay đổi, chọn một thư mục rồi bấm Chọn thư mục. Mặc định Windows lưu file nhận được vào thư mục Downloads. Đặt trước bước này để khỏi mất công tìm file sau khi nhận.",
+        "Gửi một file từ File Explorer: trên máy gửi, bấm Win + E để mở File Explorer, tìm đến file cần gửi rồi bấm chọn file đó. Bấm nút Chia sẻ trên thanh công cụ phía trên (hoặc bấm chuột phải vào file rồi chọn Chia sẻ). Trong cửa sổ hiện ra, bấm vào tên máy nhận trong danh sách thiết bị ở gần.",
+        "Nhận file ở máy bên kia: khi file được gửi tới, máy nhận sẽ hiện thông báo ở góc dưới bên phải màn hình. Bấm Lưu & mở nếu muốn mở file ngay, hoặc bấm Lưu để chỉ lưu file vào thư mục đã chọn ở bước 4.",
+        "Gửi ảnh từ ứng dụng Photos: mở ứng dụng Photos trên máy gửi, mở tấm ảnh cần gửi, bấm nút Chia sẻ trên thanh công cụ phía trên, rồi bấm tên máy nhận. Ở máy nhận, bấm Lưu & mở hoặc Lưu khi thông báo hiện lên.",
+        "Gửi link trang web từ Microsoft Edge: mở trang web cần gửi trong Microsoft Edge, bấm nút Cài đặt và khác (dấu ba chấm ở góc trên bên phải), chọn Công cụ khác rồi chọn Chia sẻ, sau đó bấm tên máy nhận. Ở máy nhận, bấm Mở khi thông báo hiện lên để mở link trong trình duyệt.",
+        "Test lại và xử lý khi không gửi được: gửi thử một file nhỏ trước. Nếu máy nhận không hiện trong danh sách, kiểm tra lại 3 điểm: Bluetooth đã bật chưa (Cài đặt > Bluetooth & thiết bị, gạt công tắc Bluetooth sang Bật), 2 máy có trong khoảng 10 m không, và máy có đang bật chế độ máy bay không (bấm Win + A mở Trung tâm hành động, tắt Chế độ máy bay). Nếu gửi qua Bluetooth quá chậm, hãy để cả 2 máy cùng mạng Wi-Fi riêng — Windows sẽ tự chuyển sang gửi qua Wi-Fi nhanh hơn. Nếu vẫn không được, khởi động lại cả 2 máy rồi bật lại Chia sẻ lân cận.",
+        "Lưu ý: file dung lượng lớn (video vài GB) gửi qua Bluetooth sẽ rất chậm, nên ưu tiên gửi qua Wi-Fi. Đừng để chế độ Mọi người ở gần bật ở nơi công cộng, vì khi đó tên máy và địa chỉ Bluetooth của bạn sẽ hiện với các máy lạ xung quanh — gửi xong thì quay lại Cài đặt > Hệ thống > Chia sẻ lân cận và chuyển về Chỉ thiết bị của tôi hoặc tắt đi."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "windows-11",
+        "nearby-sharing",
+        "chia-se-lan-can",
+        "chuyen-file",
+        "bluetooth",
+        "wifi",
+        "file-explorer"
+      ],
+      "title": "PC Windows 11: gửi file nhanh giữa 2 máy tính bằng Chia sẻ lân cận (Nearby Sharing) — khỏi cần USB, khỏi gửi qua Zalo",
+      "id": 140,
+      "img": "assets/pc-chia-se-lan-can-nearby-sharing.jpg"
     }
   ],
   "subs": {
