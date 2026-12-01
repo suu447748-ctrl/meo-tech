@@ -4257,6 +4257,38 @@
       "fit": "contain",
       "id": 138,
       "img": "assets/samsung-a52s-nhiet-cao-khong-bat-may-duoc.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Bạn hay đứng dậy lấy nước, đi họp mà quên bấm Win + L, để laptop mở toang cho ai đi ngang cũng mở được? Windows 11 có sẵn Dynamic Lock: chỉ cần ghép nối điện thoại qua Bluetooth, bạn cầm điện thoại đi khỏi máy là laptop tự khóa trong vòng 1 phút — không cần cài thêm phần mềm nào.",
+      "mins": 4,
+      "note": "Lưu ý: nếu bạn để điện thoại ngay bên cạnh laptop thì máy sẽ không khóa, vì Bluetooth vẫn trong tầm; tính năng chỉ hoạt động khi bạn mang điện thoại rời xa máy. Nếu bạn tắt Bluetooth trên điện thoại hoặc trên laptop, Dynamic Lock sẽ dừng hoạt động cho đến khi bạn bật Bluetooth lại. Tai nghe, đồng hồ thông minh hay vòng tay không dùng được cho tính năng này — bắt buộc phải là điện thoại đã ghép nối qua Bluetooth. Đây là tính năng có sẵn của Windows nên không cần mang ra tiệm; chỉ mang máy ra tiệm khi Bluetooth của laptop hoàn toàn không bật được dù bạn đã thử cập nhật driver ở Trình quản lý Thiết bị (Device Manager) > Bluetooth. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/accounts-billing/security/sign-in-options-in-windows",
+      "steps": [
+        "Nhận biết khi nào nên dùng: bạn hay đứng dậy lấy nước, đi họp, ra ngoài nghe điện thoại mà quên bấm Win + L, để laptop mở ở văn phòng, lớp học hay quán cà phê — ai đi ngang cũng mở được máy, đọc được tài liệu và tin nhắn đang mở dở. Lúc này đừng trông chờ vào trí nhớ; bật Dynamic Lock của Windows 11 để máy tự khóa mỗi khi bạn rời khỏi bàn. Tính năng này có sẵn trên Windows 11, không cần cài thêm phần mềm nào.",
+        "Kiểm tra 2 thứ trước khi bắt đầu: thứ nhất, laptop của bạn phải có Bluetooth — hầu hết laptop Windows 11 đều có sẵn. Bạn kiểm tra nhanh bằng cách bấm Win + I để mở Cài đặt, chọn Bluetooth & thiết bị ở cột bên trái và xem công tắc Bluetooth có đang Bật không; nếu mục Bluetooth & thiết bị không có trong Cài đặt thì laptop của bạn không có Bluetooth và không dùng được tính năng này. Thứ hai, bạn cần một chiếc điện thoại luôn mang theo bên người — điện thoại Android hay iPhone đều được, không cần cài thêm ứng dụng nào trên điện thoại.",
+        "Ghép nối điện thoại với laptop qua Bluetooth: trên điện thoại, bạn mở Cài đặt > Bluetooth (iPhone) hoặc Cài đặt > Thiết bị đã kết nối > Bluetooth (Android) và để nguyên màn hình đó cho điện thoại luôn hiển thị. Trên laptop, bạn mở Cài đặt > Bluetooth & thiết bị, bấm nút Thêm thiết bị, chọn Bluetooth trong cửa sổ hiện ra, đợi tên điện thoại của bạn hiện trong danh sách rồi bấm vào tên đó. Một mã gồm 6 số sẽ hiện lên cả trên laptop và điện thoại — bạn kiểm tra hai mã giống nhau rồi bấm Kết nối (Connect) trên cả hai máy. Ghép nối xong, tên điện thoại sẽ nằm trong danh sách Thiết bị của bạn ở Cài đặt > Bluetooth & thiết bị.",
+        "Bật Dynamic Lock: bạn bấm Win + I để mở Cài đặt, chọn Tài khoản ở cột bên trái, rồi chọn Tùy chọn đăng nhập. Bạn kéo xuống mục Cài đặt bổ sung (Additional settings), bấm vào dòng Dynamic lock để mở rộng, rồi gạt nút chuyển đổi Dynamic lock sang Bật (On). Ngay bên dưới nút này, Windows sẽ hiện tên điện thoại mà máy đang theo dõi — bạn kiểm tra xem đúng tên điện thoại của mình chưa. Không có nút Lưu, không cần khởi động lại máy; bật xong là tính năng có hiệu lực ngay.",
+        "Test lại: bạn để laptop mở ở màn hình chính, cầm điện thoại theo người rồi đi ra khỏi phòng — ra khỏi tầm Bluetooth, khoảng hơn 10 m hoặc sang phòng khác. Bạn đợi khoảng 1 phút rồi quay lại nhìn màn hình laptop: máy phải hiện màn hình khóa. Nếu máy chưa khóa, bạn kiểm tra lại Bluetooth trên điện thoại có đang bật không, điện thoại có còn trong danh sách đã ghép nối ở Cài đặt > Bluetooth & thiết bị không, và nút Dynamic lock ở Cài đặt > Tài khoản > Tùy chọn đăng nhập có đang Bật không.",
+        "Mở lại máy sau khi khóa: Dynamic Lock chỉ khóa máy, không tự mở khóa khi bạn quay lại — bạn vẫn mở khóa như bình thường bằng mã PIN, vân tay hoặc khuôn mặt (Windows Hello). Nếu bạn chưa đặt PIN, bạn vào Cài đặt > Tài khoản > Tùy chọn đăng nhập > PIN (Windows Hello) > Thiết lập và đặt mã PIN tối thiểu 4 ký tự, nên dùng 6 ký tự trở lên để an toàn hơn. Đặt PIN xong, mỗi lần quay lại bàn bạn chỉ cần gõ PIN là vào máy, nhanh hơn nhiều so với gõ mật khẩu tài khoản Microsoft.",
+        "Khi cần khóa ngay và cách tắt: khi bạn rời bàn trong giây lát và muốn khóa tức thì, đừng đợi Dynamic Lock — bấm Win + L là màn hình khóa hiện ra ngay lập tức. Nếu bạn không muốn dùng Dynamic Lock nữa, bạn quay lại Cài đặt > Tài khoản > Tùy chọn đăng nhập, kéo xuống mục Cài đặt bổ sung, bấm vào Dynamic lock và gạt nút về Tắt (Off). Muốn xem lại từng bước kèm hình minh họa chính thức, bạn mở trang hỗ trợ của Microsoft: https://support.microsoft.com/en-us/accounts-billing/security/sign-in-options-in-windows — trang này hướng dẫn đầy đủ cách bật Dynamic Lock và các tùy chọn đăng nhập khác trên Windows 11."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "dynamic lock",
+        "tu khoa man hinh",
+        "bao mat",
+        "bluetooth",
+        "win l",
+        "khoa may tu dong",
+        "meo dung laptop"
+      ],
+      "title": "Laptop Windows 11: bật Dynamic Lock — đứng dậy đi khỏi máy là tự khóa, khỏi lo người khác mở máy",
+      "id": 139,
+      "img": "assets/laptop-dynamic-lock-tu-khoa.jpg"
     }
   ],
   "subs": {
