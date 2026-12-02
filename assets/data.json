@@ -4385,6 +4385,38 @@
       "note": "Hướng dẫn từng bước chính thức của Xbox Support (Microsoft): https://support.xbox.com/en-GB/help/friends-social-activity/share-socialize/capture-game-clips-and-screenshots — Game Bar chỉ quay được cửa sổ ứng dụng/game đang chạy, không quay được Desktop hay File Explorer. Nếu bấm Windows + G mà không hiện thanh công cụ dù đã bật trong Cài đặt > Trò chơi > Xbox Game Bar, hoặc video quay ra chỉ có hình đen, hãy mang máy ra tiệm để kiểm tra driver card đồ họa và bản cập nhật Windows.",
       "id": 142,
       "img": "assets/laptop-quay-man-hinh-game-bar.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Màn hình PC phát ánh sáng xanh khiến mắt mỏi và khó ngủ khi dùng máy khuya. Bật Night light trong Cài đặt > Hệ thống > Màn hình để màn hình tự chuyển sang tông vàng ấm, hẹn giờ bật/tắt tự động mỗi tối.",
+      "mins": 3,
+      "note": "Night light chỉ đổi tông màu màn hình sang ấm hơn, không làm giảm độ sáng và không thay cỡ chữ — muốn tối hơn thì chỉnh thêm thanh Brightness. Tính năng này có sẵn trên cả Windows 11 Home và Pro, không cần cài thêm gì. Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows",
+      "steps": [
+        "Nhận biết: bạn dùng PC vào buổi tối, màn hình trắng xanh chói mắt, mắt mỏi, nhức đầu nhẹ hoặc nằm xuống vẫn khó ngủ sau khi tắt máy — đó là do ánh sáng xanh từ màn hình. Tính năng Night light có sẵn trong Windows 11 sẽ chuyển màn hình sang tông vàng ấm, dịu mắt hơn, không cần cài thêm phần mềm nào.",
+        "Cách bật nhanh nhất: bấm vào cụm biểu tượng Mạng hoặc Loa ở góc phải thanh tác vụ, gần đồng hồ (hoặc bấm phím Windows + A để mở bảng Cài đặt nhanh). Bấm mũi tên xuống ở góc phải bảng nếu chưa thấy nút Night light, rồi bấm nút Night light — màn hình chuyển sang màu vàng ấm sau vài giây. Bấm lại lần nữa để tắt.",
+        "Bật trong Cài đặt để chỉnh chi tiết: bấm phím Windows + I để mở Cài đặt, chọn Hệ thống ở cột bên trái, rồi chọn Màn hình. Trong mục Độ sáng & màu sắc, gạt công tắc Night light sang Bật. Mẹo: bấm phím Windows + R, gõ ms-settings:nightlight rồi bấm Enter để mở thẳng trang Night light.",
+        "Chỉnh độ ấm cho vừa mắt: vẫn ở trang Cài đặt > Hệ thống > Màn hình, bấm vào dòng chữ Night light (không phải công tắc) để mở trang riêng của nó. Kéo thanh trượt Strength: kéo sang phải màn hình càng vàng cam, kéo sang trái càng nhạt. Lưu ý: bạn phải bật Night light trước thì kéo thanh trượt mới thấy màu đổi. Mức vừa phải cho hầu hết mọi người là khoảng giữa thanh trượt.",
+        "Hẹn giờ tự bật mỗi tối: trong trang Night light, bật công tắc Schedule night light. Bạn có 2 lựa chọn: chọn Sunset to sunrise để Windows tự bật lúc hoàng hôn và tắt lúc bình minh theo vị trí của bạn, hoặc chọn Set hours rồi bấm vào giờ ở dòng Turn on (ví dụ 20:00) và giờ ở dòng Turn off (ví dụ 07:00) để đặt giờ riêng. Từ hôm sau, cứ đến giờ là màn hình tự ấm lên, khỏi nhớ bật tay.",
+        "Giảm thêm độ sáng cho buổi tối: vẫn ở trang Cài đặt > Hệ thống > Màn hình, kéo thanh trượt Brightness xuống còn khoảng 30–50% khi dùng máy trong phòng tối. Nếu bạn dùng màn hình rời, máy có thể không hiện thanh Brightness — lúc đó bấm nút Menu trên thân màn hình để chỉnh độ sáng.",
+        "Kiểm tra lại: mở một trang trắng như Notepad hoặc một trang web nền trắng — màn hình phải ngả vàng cam rõ rệt. Bấm nút Night light để tắt, màn hình phải trở lại trắng bình thường. Nếu mai đến giờ hẹn mà màn hình tự ấm lên thì lịch hẹn đã chạy đúng.",
+        "Lưu ý khi nào mang ra tiệm: Night light không dùng được nếu máy bạn đang dùng driver DisplayLink hoặc Basic Display — khi đó công tắc Night light sẽ bị mờ, không bấm được. Hãy thử cập nhật driver màn hình trước: vào Cài đặt > Windows Update > Kiểm tra cập nhật, rồi khởi động lại máy. Nếu đã cập nhật driver mà công tắc vẫn mờ, hoặc màn hình bị ám vàng/ám đỏ ngay cả khi đã tắt Night light, hãy mang máy ra tiệm để kiểm tra màn hình và card đồ họa. Ngoài ra, khi chỉnh sửa ảnh, video hoặc làm việc cần màu chuẩn, bạn nên tắt Night light tạm thời vì màu ấm sẽ làm sai màu thật."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "windows 11",
+        "night light",
+        "anh sang ban dem",
+        "anh sang xanh",
+        "moi mat",
+        "man hinh",
+        "cai dat",
+        "do sang"
+      ],
+      "title": "PC Windows 11: bật Ánh sáng ban đêm (Night light) — màn hình ấm dần vào buổi tối, đỡ mỏi mắt, dễ ngủ hơn",
+      "id": 143,
+      "img": "assets/pc-anh-sang-ban-dem-night-light.jpg"
     }
   ],
   "subs": {
