@@ -4417,6 +4417,37 @@
       "title": "PC Windows 11: bật Ánh sáng ban đêm (Night light) — màn hình ấm dần vào buổi tối, đỡ mỏi mắt, dễ ngủ hơn",
       "id": 143,
       "img": "assets/pc-anh-sang-ban-dem-night-light.jpg"
+    },
+    {
+      "brand": "Samsung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Samsung A60 mất nguồn, cắm nguồn kim dòng bị treo. Thử thay linh kiện nhỏ được khoanh đỏ trên main, nằm ngay trên mép chip nhớ SEC.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài sửa phần cứng theo ảnh thật, dành cho thợ sửa chữa. Thay linh kiện trên main cần dụng cụ khò hàn chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: Samsung A60 bấm nút nguồn không lên, cắm nguồn kim dòng bị treo ở một mức, máy không rung, không lên logo.",
+        "Thử bước đơn giản trước: để máy nguội, gỡ ốp lưng, đổi sạc và cáp khác, cắm sạc 15-30 phút rồi bấm giữ nút nguồn 10-15 giây. Nếu kim vẫn treo và máy vẫn không lên nguồn thì lỗi nằm trên main.",
+        "Tháo máy, ngắt pin trước khi chạm vào main. Kiểm tra sơ bộ: xem main có dấu hiệu chạm chập, linh kiện cháy, hay vết nước quanh khu vực CPU và chip nhớ không.",
+        "Vị trí trong ảnh: linh kiện nhỏ được khoanh đỏ, nằm trong hàng linh kiện nhỏ ngay trên mép trên của chip nhớ SEC 413 (mã K4UCEH4), giữa chip nhớ và chip lớn phía trên. Dưới chip nhớ là chip Qualcomm SM6225.",
+        "Thử thay thế linh kiện được khoanh đỏ đó: gỡ linh kiện cũ ra, vệ sinh chân hàn, thay linh kiện cùng loại vào đúng vị trí, hàn chắc chân.",
+        "Lắp pin lại, cắm nguồn test trước khi ráp máy: kim dòng phải chạy bình thường, máy rung và lên logo. Test thêm chức năng cơ bản rồi mới ráp máy hoàn chỉnh.",
+        "Nếu thay linh kiện đó mà kim vẫn treo hoặc máy vẫn không lên nguồn, mang máy ra tiệm để đo đường nguồn trên main, kiểm tra tiếp chip nguồn và CPU."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "samsung",
+        "a60",
+        "mat nguon",
+        "treo kim",
+        "thay linh kien",
+        "sm6225",
+        "main"
+      ],
+      "title": "Samsung A60 mất nguồn, treo kim: thử thay linh kiện được khoanh trên main",
+      "id": 144,
+      "img": "assets/samsung-a60-mat-nguon-treo-kim.jpg"
     }
   ],
   "subs": {
