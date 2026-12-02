@@ -4511,6 +4511,37 @@
       "title": "Samsung A34 5G camera lúc được lúc đen không lên: làm chân rồi đóng lại IC được khoanh",
       "id": 146,
       "img": "assets/samsung-a34-5g-camera-luc-duoc-luc-den.jpg"
+    },
+    {
+      "brand": "Samsung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Samsung A20, A30 cắm sạc báo lỗi nhiệt độ: gỡ linh kiện được khoanh hồng trên bo sạc rồi câu jumper theo dây trong ảnh.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài sửa phần cứng theo ảnh thật, dành cho thợ sửa chữa. Gỡ linh kiện và câu jumper trên bo sạc cần dụng cụ khò hàn chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: Samsung A20, A30 cắm sạc báo lỗi nhiệt độ (temperature), sạc chập chờn hoặc không vào pin dù máy không nóng thật.",
+        "Thử bước đơn giản trước: để máy nguội, gỡ ốp lưng, đổi sạc và cáp khác, vệ sinh sạch chân sạc. Nếu vẫn báo lỗi nhiệt độ thì lỗi nằm trên bo sạc.",
+        "Tháo máy, ngắt pin trước khi chạm vào bo sạc. Kiểm tra sơ bộ: xem bo sạc có dấu hiệu chạm chập, linh kiện cháy, hay vết nước quanh chân sạc không.",
+        "Vị trí trong ảnh: cụm 3 linh kiện được khoanh hồng ở mép dưới của bo sạc, ngay dưới socket nối main (dây vàng trong ảnh chạy từ cụm linh kiện này xuống). Linh kiện ở giữa được mũi tên vàng chỉ vào, ghi chú 'removerlos' tức là gỡ linh kiện này.",
+        "Gỡ linh kiện được khoanh hồng theo ảnh, vệ sinh sạch chân hàn, rồi câu jumper theo dây vàng trong ảnh để nối lại đường nhiệt độ.",
+        "Lắp pin lại, cắm sạc test trước khi ráp máy: máy phải nhận sạc bình thường, không còn báo lỗi nhiệt độ, sạc lên pin ổn định. Test thêm một lúc để chắc lỗi không quay lại.",
+        "Nếu câu jumper xong mà máy vẫn báo lỗi nhiệt độ, mang máy ra tiệm để đo đường nhiệt độ trên bo sạc và main, kiểm tra tiếp IC sạc."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "samsung",
+        "a20",
+        "a30",
+        "loi nhiet do",
+        "temperature",
+        "jumper",
+        "bo sac"
+      ],
+      "title": "Samsung A20, A30 cắm sạc báo lỗi nhiệt độ: gỡ linh kiện rồi câu jumper theo ảnh",
+      "id": 147,
+      "img": "assets/samsung-a20-a30-nhiet-do-jumper.jpg"
     }
   ],
   "subs": {
