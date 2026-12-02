@@ -4353,6 +4353,38 @@
       "title": "Điện thoại Android: tải bản đồ Google Maps dùng ngoại tuyến — đi đường quê, vào hầm, lên núi vẫn chỉ đường được, khỏi lo mất mạng",
       "id": 141,
       "img": "assets/dien-thoai-ban-do-ngoai-tuyen-google-maps.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop Windows 11: quay màn hình nhanh bằng Xbox Game Bar (Win + G) — ghi lại thao tác, quay game, khỏi cài thêm phần mềm",
+      "excerpt": "Bạn muốn quay lại màn hình laptop để gửi cho người khác xem cách làm, hoặc lưu lại một pha game hay? Windows 11 đã có sẵn Xbox Game Bar, chỉ cần bấm Win + G là quay được ngay, không cần cài thêm phần mềm.",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "game bar",
+        "quay man hinh",
+        "win g",
+        "ghi man hinh"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết: bạn cần quay màn hình khi muốn lưu lại một đoạn game, ghi lại thao tác hướng dẫn cho người khác, hoặc quay một cuộc họp/video đang phát trên máy. Dấu hiệu Game Bar sẵn sàng là khi bạn bấm tổ hợp phím Windows + G, một thanh công cụ nhỏ hiện ra ở phía trên màn hình, có nút quay hình tròn và đồng hồ đếm giờ.",
+        "Kiểm tra trước khi quay: mở cửa sổ ứng dụng hoặc game bạn muốn quay lên trước, để nó ở chế độ cửa sổ hoặc toàn màn hình. Game Bar chỉ quay được cửa sổ đang chạy, không quay được màn hình Desktop trống hay File Explorer. Nếu muốn quay kèm giọng nói của bạn, cắm tai nghe có mic hoặc kiểm tra mic đã bật trong Cài đặt > Hệ thống > Âm thanh.",
+        "Bước 1 — Mở Game Bar: bấm tổ hợp phím Windows + G. Thanh Game Bar hiện ra với các ô nhỏ: Capture (Chụp/Quay), Audio (Âm thanh), Performance (Hiệu năng). Nếu bấm mà không hiện gì, vào Cài đặt > Trò chơi > Xbox Game Bar, gạt công tắc sang Bật.",
+        "Bước 2 — Bắt đầu quay: trong ô Capture, bấm nút tròn Start recording (biểu tượng chấm tròn), hoặc bấm nhanh tổ hợp phím Windows + Alt + R để quay ngay không cần mở thanh công cụ. Một ô nhỏ hiện ở góc phải màn hình, đồng hồ bắt đầu chạy và có nút dừng hình vuông.",
+        "Bước 3 — Bật mic khi cần: nếu muốn thu cả giọng nói, trước khi quay, trong ô Capture bấm nút micro để bật mic (biểu tượng micro sáng lên). Hoặc trong lúc quay, bấm tổ hợp phím Windows + Alt + M để bật/tắt mic nhanh.",
+        "Bước 4 — Dừng quay: bấm nút dừng hình vuông trên ô nhỏ ở góc phải màn hình, hoặc bấm lại tổ hợp phím Windows + Alt + R. Video tự lưu ngay, màn hình hiện thông báo nhỏ 'Game clip recorded' (Đã ghi clip game).",
+        "Bước 5 — Mở video vừa quay: bấm vào thông báo 'Game clip recorded' để mở video ngay, hoặc mở File Explorer > Videos > Captures để thấy tất cả video đã quay. Muốn xem lại nhanh, bấm Windows + G, chọn Widget Menu rồi chọn Gallery, video mới nhất nằm ở đầu danh sách.",
+        "Test lại: mở video trong thư mục Videos > Captures bằng ứng dụng Media Player, kiểm tra hình có nét không, tiếng có rõ không. Nếu video không có tiếng, vào Cài đặt > Trò chơi > Chụp, kiểm tra mục 'Ghi lại âm thanh khi quay' đang bật và âm lượng mic trong Cài đặt > Hệ thống > Âm thanh > Đầu vào.",
+        "Mẹo chụp nhanh 30 giây vừa qua: nếu bạn vừa làm được một thao tác hay mà quên bấm quay, bấm Windows + Alt + G để lưu lại 30 giây vừa qua. Muốn đổi thành 1 phút hay 5 phút, vào Cài đặt > Trò chơi > Chụp, mục 'Ghi lại 30 giây gần đây nhất', chọn thời gian bạn muốn.",
+        "Lưu ý: video quay bằng Game Bar lưu ở định dạng MP4, dung lượng khoảng 100–200 MB cho mỗi 5 phút quay ở độ phân giải Full HD. Nếu ổ C gần đầy, vào Cài đặt > Trò chơi > Chụp, mục 'Thư mục quay', bấm nút 'Mở thư mục' rồi chuyển video sang ổ D hoặc xóa clip cũ."
+      ],
+      "note": "Hướng dẫn từng bước chính thức của Xbox Support (Microsoft): https://support.xbox.com/en-GB/help/friends-social-activity/share-socialize/capture-game-clips-and-screenshots — Game Bar chỉ quay được cửa sổ ứng dụng/game đang chạy, không quay được Desktop hay File Explorer. Nếu bấm Windows + G mà không hiện thanh công cụ dù đã bật trong Cài đặt > Trò chơi > Xbox Game Bar, hoặc video quay ra chỉ có hình đen, hãy mang máy ra tiệm để kiểm tra driver card đồ họa và bản cập nhật Windows.",
+      "id": 142,
+      "img": "assets/laptop-quay-man-hinh-game-bar.jpg"
     }
   ],
   "subs": {
