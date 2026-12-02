@@ -4448,6 +4448,38 @@
       "title": "Samsung A60 mất nguồn, treo kim: thử thay linh kiện được khoanh trên main",
       "id": 144,
       "img": "assets/samsung-a60-mat-nguon-treo-kim.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Mở ảnh hoặc file cần gửi, chạm Chia sẻ > Quick Share rồi chọn tên máy bên cạnh là xong: file chạy thẳng từ máy này sang máy kia qua Bluetooth và Wi-Fi, không bị nén mờ như gửi qua Zalo, không cần cáp, không cần mạng.",
+      "mins": 3,
+      "note": "Mang máy ra tiệm khi: bạn đã bật Bluetooth trên cả 2 máy, để 2 máy sát nhau mà Quick Share vẫn không hiện tên máy kia trên cả 2 chiều (gửi lẫn nhận), hoặc cứ gửi là báo lỗi dù đã khởi động lại cả 2 máy và đã cập nhật hệ thống lên bản mới nhất (Cài đặt > Hệ thống > Cập nhật hệ thống). Đó có thể là lỗi Bluetooth hoặc Wi-Fi trong máy, cần thợ kiểm tra phần cứng. Nếu chỉ 1 máy không thấy máy kia còn máy khác vẫn gửi được, hãy thử đổi máy nhận trước — lỗi thường nằm ở máy không hiện tên.",
+      "steps": [
+        "Nhận biết khi nào nên dùng Quick Share: bạn cần gửi ảnh, video hoặc file dung lượng lớn cho người đang ngồi cạnh, chuyển file từ điện thoại cũ sang điện thoại mới, hoặc gửi file sang máy tính Windows. Dấu hiệu rõ nhất là gửi qua Zalo thì ảnh bị nén mờ, gửi qua Bluetooth kiểu cũ thì chậm, hoặc bạn không có sẵn cáp để cắm.",
+        "Kiểm tra trước khi gửi: trên cả 2 máy, kéo thanh Cài đặt nhanh từ trên màn hình xuống rồi chạm vào biểu tượng Bluetooth cho sáng lên; đặt 2 máy gần nhau trong khoảng vài mét; máy nhận phải đang mở khóa màn hình. Quick Share có sẵn trên điện thoại Android 6 trở lên. Nếu máy bạn còn hiện tên “Nearby Share” thì đó chính là Quick Share, vẫn dùng như nhau. Riêng máy Samsung Galaxy chạy Android 10 và One UI 2.1 trở lên có giao diện hơi khác một chút.",
+        "Gửi file: mở ảnh, video hoặc file cần gửi (ví dụ trong Thư viện hoặc ứng dụng Tệp), chạm nút “Chia sẻ”, rồi chạm “Quick Share”. Màn hình Quick Share hiện danh sách thiết bị ở gần — bạn chạm vào tên máy cần gửi tới, rồi chờ máy kia bấm chấp nhận. Nếu không thấy tên máy kia, hãy kiểm tra lại: máy nhận đã mở màn hình Quick Share ở chế độ “Nhận” chưa, và màn hình của nó có đang mở khóa không.",
+        "Nhận file: trên máy nhận, khi có thông báo hiện tên người gửi và tên file, bạn chạm “Chấp nhận” (Accept) là file bắt đầu chạy sang. Nếu 2 máy đăng nhập cùng 1 tài khoản Google thì máy nhận tự chấp nhận luôn, bạn không cần bấm gì. File nhận xong nằm trong thư mục Tải xuống (Downloads), còn ảnh và video sẽ hiện trong Thư viện.",
+        "Chỉnh ai được gửi file cho bạn: mở ứng dụng Cài đặt trên điện thoại, gõ “Quick Share” vào ô tìm kiếm ở đầu trang Cài đặt, chạm vào “Ai có thể chia sẻ với bạn” (Who can share with you), rồi chọn 1 trong 3 mức: “Thiết bị của bạn” (chỉ các máy khác cùng tài khoản Google của bạn mới thấy bạn), “Danh bạ” (chỉ người trong danh bạ mới thấy bạn, và chỉ khi màn hình bạn đang mở), hoặc “Mọi người trong 10 phút” (mở cho tất cả mọi người gần đó, nhưng sau 10 phút máy tự quay về mức bạn chọn trước đó).",
+        "Cách khác khi không tìm thấy máy kia: trên màn hình Quick Share, chạm “Dùng mã QR” (Use QR code) để hiện mã QR, rồi dùng camera của máy nhận quét mã là 2 máy kết nối với nhau. Trên điện thoại Android 13 trở lên, bạn còn có thể sao chép một đoạn chữ rồi chạm vào cửa sổ nhỏ hiện ở dưới màn hình, chọn “Thiết bị” để gửi luôn nội dung vừa sao chép đi.",
+        "Test lại xem đã dùng được chưa: gửi thử 1 tấm ảnh từ máy bạn sang máy người thân đang ngồi cạnh, rồi mở Thư viện trên máy nhận kiểm tra ảnh có nguyên vẹn, nét như ảnh gốc hay không. Trong lúc file đang chuyển, bạn vẫn dùng máy bình thường; muốn xem tiến độ thì kéo thanh thông báo xuống, chạm vào thông báo Quick Share để xem, còn muốn hủy thì chạm lại vào tên thiết bị đó.",
+        "Hướng dẫn từng bước chính thức của Google: https://support.google.com/android/answer/15728591"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "quick share",
+        "chia se nhanh",
+        "gui file",
+        "android",
+        "bluetooth",
+        "chuyen file",
+        "nearby share",
+        "dien thoai android"
+      ],
+      "title": "Điện thoại Android: gửi ảnh, video, file nhanh giữa 2 máy bằng Quick Share — khỏi cần cáp, khỏi gửi qua Zalo",
+      "id": 145,
+      "img": "assets/dien-thoai-quick-share-gui-file.jpg"
     }
   ],
   "subs": {
