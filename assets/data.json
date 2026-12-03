@@ -4575,6 +4575,37 @@
       "title": "Laptop Windows 11: kiểm tra pin còn khỏe hay đã chai bằng Battery Report (powercfg /batteryreport) — biết pin còn bao nhiêu % so với lúc mới mua",
       "id": 148,
       "img": "assets/laptop-bao-cao-pin-battery-report.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Đang làm việc hay họp online mà Zalo, email, ứng dụng cứ nhảy banner liên tục? Bật Không làm phiền trên Windows 11 chỉ mất 10 giây, hẹn giờ tự bật mỗi tối, vẫn nhận được cuộc gọi và lời nhắc quan trọng.",
+      "mins": 4,
+      "note": "Tính năng này có sẵn trong Windows 11, không cần cài thêm phần mềm nên không cần mang máy ra tiệm. Chỉ mang máy đi kiểm tra khi bạn đã bật đúng các bước trên mà banner vẫn hiện, hoặc nút chuông trong Trung tâm thông báo bấm không phản hồi — đó có thể là lỗi hệ thống cần cài lại Windows. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-gb/windows/experience/notifications-and-do-not-disturb-in-windows (đã mở thử, link còn dùng được).",
+      "steps": [
+        "Nhận biết vấn đề: bạn đang gõ văn bản, họp online hay chơi game thì banner thông báo của Zalo, email, trình duyệt cứ hiện ở góc phải dưới màn hình, kèm tiếng 'ting' làm bạn mất tập trung. Đây không phải lỗi máy — Windows 11 có sẵn tính năng Không làm phiền (Do Not Disturb) để chặn hết các banner này, thông báo vẫn được giữ lại để bạn xem sau.",
+        "Bật nhanh trong 10 giây: nhấn tổ hợp phím Windows + N để mở Trung tâm thông báo, rồi bấm biểu tượng hình chuông có chữ zZ ở góc phải trên cùng. Khi biểu tượng chuông chuyển sang trạng thái đã bật, các banner thông báo sẽ không hiện nữa cho tới khi bạn bấm lại để tắt.",
+        "Bật trong Cài đặt để chắc chắn: bấm nút Start > chọn Cài đặt (hoặc nhấn Windows + I) > chọn Hệ thống ở menu bên trái > chọn Thông báo. Ngay đầu trang bạn sẽ thấy công tắc Không làm phiền — gạt sang Bật. Từ đây bạn cũng thấy được danh sách ứng dụng nào đang gửi thông báo nhiều nhất.",
+        "Hẹn giờ tự bật mỗi tối: vẫn ở trang Cài đặt > Hệ thống > Thông báo, bấm mở rộng mục Bật Không làm phiền tự động. Tích chọn Trong những giờ này, rồi đặt Giờ bắt đầu là 21:00 và Giờ kết thúc là 07:00, mục Lặp lại chọn Hằng ngày. Từ nay cứ 21:00 máy tự im lặng, 07:00 sáng tự mở lại thông báo — bạn không cần nhớ bật tắt mỗi ngày.",
+        "Tự bật khi họp, chơi game, xem phim toàn màn hình: trong cùng mục Bật Không làm phiền tự động, tích thêm 3 ô: Khi nhân đôi màn hình (lúc bạn chiếu màn hình lên máy chiếu hoặc TV khi họp), Khi chơi trò chơi và Khi dùng ứng dụng ở chế độ toàn màn hình. Như vậy lúc họp online chia sẻ màn hình, thông báo riêng tư sẽ không nhảy lên trước mặt mọi người.",
+        "Cho phép cuộc gọi và lời nhắc quan trọng lọt qua: ở trang Thông báo, bấm Đặt thông báo ưu tiên. Dưới mục Cuộc gọi và lời nhắc, tích chọn cả 2 ô để cuộc gọi đến và báo thức vẫn kêu khi Không làm phiền đang bật. Dưới mục Ứng dụng, bấm nút Thêm ứng dụng rồi chọn Zalo hoặc Microsoft Teams nếu bạn muốn tin nhắn từ 2 ứng dụng này vẫn hiện banner.",
+        "Tắt hẳn thông báo của ứng dụng gây ồn: vẫn ở trang Cài đặt > Hệ thống > Thông báo, kéo xuống mục Thông báo từ ứng dụng và người gửi khác. Bấm vào tên ứng dụng hay làm phiền (ví dụ một game hay ứng dụng mua sắm), rồi tắt công tắc Hiển thị biểu ngữ thông báo để chỉ còn thông báo nằm im trong Trung tâm thông báo, hoặc tắt hẳn công tắc Thông báo của ứng dụng đó.",
+        "Test lại: nhờ một người nhắn Zalo hoặc Teams cho bạn trong lúc Không làm phiền đang bật. Bạn sẽ thấy không còn banner nào nhảy ra ở góc màn hình, nhưng khi nhấn Windows + N, tin nhắn đó vẫn nằm trong Trung tâm thông báo. Bấm lại biểu tượng chuông zZ để tắt Không làm phiền, mọi thông báo sẽ hiện lại bình thường."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "khong lam phien",
+        "do not disturb",
+        "thong bao",
+        "windows 11",
+        "tap trung",
+        "hop online",
+        "notification"
+      ],
+      "title": "PC Windows 11: bật Không làm phiền (Do Not Disturb) — chặn thông báo khi làm việc, họp online, khỏi bị banner làm phiền",
+      "id": 149,
+      "img": "assets/pc-khong-lam-phien-do-not-disturb.jpg"
     }
   ],
   "subs": {
