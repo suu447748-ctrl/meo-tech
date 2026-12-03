@@ -4606,6 +4606,34 @@
       "title": "PC Windows 11: bật Không làm phiền (Do Not Disturb) — chặn thông báo khi làm việc, họp online, khỏi bị banner làm phiền",
       "id": 149,
       "img": "assets/pc-khong-lam-phien-do-not-disturb.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Chụp cả đoạn chat dài hay trang web dài trong một tấm ảnh duy nhất: chỉ cần bấm nút Nguồn + Giảm âm lượng rồi chọn \"Chụp thêm\" — có sẵn trên Android 12 trở lên, khỏi cài thêm app.",
+      "mins": 3,
+      "note": "Mẹo riêng cho máy Samsung: sau khi chụp màn hình, thanh công cụ hiện ở dưới màn hình có nút mũi tên xuống — bấm nút đó nhiều lần, mỗi lần máy tự cuộn thêm một đoạn, đến khi hết đoạn cần lấy thì bấm Lưu. Trên iPhone không có sẵn tính năng này: muốn chụp trang dài, bạn chụp màn hình trong Safari rồi chọn mục \"Toàn trang\" (Full Page) ở trên cùng, ảnh sẽ lưu dưới dạng file PDF. Hướng dẫn từng bước chính thức của Google (đã mở thử, còn dùng được): https://support.google.com/android/answer/9075928 — trang \"Take a screenshot or record your screen on your Android device\", mục \"Take a scrolling screenshot\" ghi rõ: Android 12 trở lên, bấm Nguồn + Giảm âm lượng rồi chọn Capture more.",
+      "steps": [
+        "Mở đúng màn hình bạn muốn chụp: một đoạn chat Zalo dài, một trang web dài hay một danh sách cài đặt. Tính năng chụp cuộn trang chỉ có trên điện thoại Android 12 trở lên, và chỉ dùng được ở màn hình cuộn được — màn hình chính hay màn hình khóa thì không chụp cuộn được.",
+        "Bấm cùng lúc nút Nguồn và nút Giảm âm lượng, giữ khoảng 1 giây rồi thả ra. Màn hình sẽ chớp nhẹ và bản xem trước của ảnh chụp hiện ở góc dưới bên trái. Nếu bấm không được, thử bấm giữ nút Nguồn vài giây rồi chọn mục Chụp màn hình trong menu hiện ra.",
+        "Ngay khi bản xem trước hiện ra, bấm nút \"Chụp thêm\" (Capture more) ở phía dưới màn hình. Nếu bạn không thấy nút này thì màn hình đó không hỗ trợ chụp cuộn — thử lại ở trang web trong Chrome hoặc một đoạn chat khác.",
+        "Kéo khung cắt (2 đường kẻ ngang ở trên và dưới) để chọn đúng đoạn bạn muốn lấy: kéo cạnh dưới xuống đến hết đoạn chat hoặc cuối trang web. Xong thì bấm nút \"Lưu\" ở góc trên bên phải.",
+        "Tìm lại ảnh vừa chụp: mở ứng dụng Photos (Google Photos) > Thư viện > Ảnh chụp màn hình (Screenshots), hoặc mở ứng dụng Thư viện của máy > Album > Ảnh chụp màn hình. Ảnh dài sẽ hiện nguyên một tấm, bạn vuốt dọc để xem hết từ đầu đến cuối.",
+        "Chia sẻ ảnh: mở ảnh, bấm nút Chia sẻ rồi chọn Zalo, Messenger hay Gmail. Lưu ý: ảnh càng dài thì file càng nặng, gửi qua Zalo hay Messenger sẽ bị nén mờ đi — nếu cần giữ nét để người nhận đọc được chữ nhỏ, hãy gửi dưới dạng Tệp trong Zalo hoặc tải lên Google Drive rồi gửi link."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "chup man hinh",
+        "chup cuon trang",
+        "screenshot",
+        "android 12",
+        "zalo",
+        "meo android"
+      ],
+      "title": "Điện thoại Android: chụp ảnh màn hình dài (cuộn trang) — chụp cả đoạn chat, trang web dài trong một tấm ảnh",
+      "id": 150,
+      "img": "assets/dien-thoai-chup-man-hinh-dai-cuon-trang.jpg"
     }
   ],
   "subs": {
