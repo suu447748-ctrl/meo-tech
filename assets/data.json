@@ -4542,6 +4542,39 @@
       "title": "Samsung A20, A30 cắm sạc báo lỗi nhiệt độ: gỡ linh kiện rồi câu jumper theo ảnh",
       "id": 147,
       "img": "assets/samsung-a20-a30-nhiet-do-jumper.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Laptop của bạn dùng được 1–2 tiếng đã hết pin, % pin tụt nhanh bất thường? Windows 11 có sẵn công cụ Battery Report, chỉ cần gõ 1 lệnh là bạn biết chính xác pin còn bao nhiêu % dung lượng so với lúc mới mua, khỏi đoán mò.",
+      "mins": 4,
+      "note": "Bài này chỉ dùng công cụ có sẵn của Windows 11, không cài thêm phần mềm, không mở máy, không thay linh kiện. Nếu bạn cần thay pin, hãy mang ra tiệm uy tín và thay pin chính hãng đúng model máy. Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows",
+      "steps": [
+        "Nhận biết: pin laptop bắt đầu chai khi bạn thấy máy dùng được 1–2 tiếng đã hết pin dù trước đây dùng 4–5 tiếng, % pin tụt nhanh bất thường (ví dụ từ 40% xuống 10% chỉ trong 10 phút), máy sập nguồn ngay khi rút sạc dù màn hình còn báo 20–30% pin, hoặc vỏ máy quanh bàn phím, trackpad bị phồng, đội lên. Đây là lúc bạn nên đo độ chai pin bằng con số cụ thể, thay vì đoán mò.",
+        "Kiểm tra nhanh trước: mở Cài đặt > Hệ thống > Nguồn & pin để xem % pin hiện tại và danh sách ứng dụng nào ngốn pin nhiều nhất trong 24 giờ qua (mục Mức sử dụng pin theo ứng dụng). Lưu ý: Windows không hiện % độ chai pin ở màn hình này, nên bạn cần làm thêm bước tạo báo cáo pin ở dưới.",
+        "Bước 1 — Mở Command Prompt với quyền quản trị: bấm nút Start, gõ Command Prompt, chuột phải vào Command Prompt trong kết quả tìm kiếm rồi chọn Run as administrator, bấm Yes khi Windows hỏi quyền. Nếu bạn không có quyền quản trị, cứ mở Command Prompt bình thường, lệnh vẫn chạy được.",
+        "Bước 2 — Chạy lệnh tạo báo cáo pin: trong cửa sổ Command Prompt, gõ đúng lệnh powercfg /batteryreport (có dấu cách trước dấu /) rồi bấm Enter. Sau 1–2 giây, Windows hiện dòng Battery life report saved to file path... kèm đường dẫn đầy đủ tới file báo cáo, thường là C:\\Users\\<tên tài khoản của bạn>\\battery-report.html. Nếu bạn chạy với quyền quản trị, file có thể nằm ở C:\\Windows\\System32\\battery-report.html. Mẹo: muốn lưu file ở chỗ dễ tìm, gõ powercfg /batteryreport /output \"C:\\Users\\Public\\battery-report.html\" thay cho lệnh trên.",
+        "Bước 3 — Mở file báo cáo: mở File Explorer, dán đường dẫn file vào thanh địa chỉ rồi bấm Enter, sau đó đúp chuột vào file battery-report.html. File sẽ mở trong trình duyệt web của bạn dưới dạng một trang báo cáo có tên Battery report, ghi rõ tên máy và ngày tạo — đây chỉ là file trên máy bạn, không gửi gì lên mạng.",
+        "Bước 4 — Đọc 2 con số quan trọng ở mục Installed batteries: Design Capacity là dung lượng pin khi mới mua (tính bằng mWh), Full Charge Capacity là dung lượng pin sạc đầy được hiện tại (cũng tính bằng mWh). Tính % sức khỏe pin bằng công thức: Full Charge Capacity ÷ Design Capacity × 100. Ví dụ: 45.000 ÷ 50.000 × 100 = 90%, tức pin còn khỏe. Còn từ 80% trở lên là dùng tốt, từ 60% đến dưới 80% là chai rõ, dùng được nhưng nhanh hết pin, dưới 60% thì bạn nên tính chuyện thay pin.",
+        "Bước 5 — Xem thêm 2 mục để biết pin chai nhanh hay chậm: mục Battery capacity history cho thấy dung lượng sạc đầy của pin tụt dần theo từng tuần, từng tháng — nếu con số tụt dốc nhanh trong vài tuần gần đây thì pin đang xuống cấp nhanh. Mục Battery life estimates ở cuối báo cáo cho biết Windows ước tính máy dùng được bao nhiêu giờ khi đầy pin, để bạn đối chiếu với thực tế.",
+        "Bước 6 — Chăm pin sau khi đã biết tình trạng: theo hướng dẫn của Microsoft, bạn nên giữ pin trong khoảng 20%–80% vài lần mỗi tuần thay vì sạc đầy 100% rồi xả cạn 0% liên tục; nếu máy bạn hỗ trợ Smart charging, bật nó lên trong Cài đặt > Hệ thống > Nguồn & pin để máy tự giữ pin ở mức an toàn dù cắm sạc lâu; tránh vừa dùng vừa sạc ở nơi nóng trên 35°C; nếu cất máy lâu không dùng, để pin ở khoảng 40%–60% rồi cất nơi khô mát.",
+        "Test lại: sau 1–2 tuần áp dụng cách sạc 20%–80%, bạn chạy lại lệnh powercfg /batteryreport một lần nữa và so sánh Full Charge Capacity với lần trước. Nếu con số gần như không đổi thì pin đã ổn định; nếu vẫn tụt nhanh từng tuần thì pin đang xuống cấp thật, không phải do cách dùng.",
+        "Khi nào mang ra tiệm: mang máy ra tiệm ngay khi pin còn dưới 60% dung lượng thiết kế, máy sập nguồn khi rút sạc dù còn báo pin, hoặc vỏ máy bị phồng, bàn phím, trackpad bị đội lên — lúc này bạn tắt máy, rút sạc, không sạc tiếp và mang ra tiệm thay pin chính hãng, tuyệt đối không tự tháo pin, không chọc hay bóp chỗ phồng vì pin lithium-ion bị phồng có thể gây cháy nổ."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "pin laptop",
+        "battery report",
+        "powercfg",
+        "kiem tra pin",
+        "pin chai"
+      ],
+      "title": "Laptop Windows 11: kiểm tra pin còn khỏe hay đã chai bằng Battery Report (powercfg /batteryreport) — biết pin còn bao nhiêu % so với lúc mới mua",
+      "id": 148,
+      "img": "assets/laptop-bao-cao-pin-battery-report.jpg"
     }
   ],
   "subs": {
