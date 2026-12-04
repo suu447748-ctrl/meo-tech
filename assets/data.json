@@ -4669,6 +4669,38 @@
       "title": "Laptop Windows 11: bật Storage Sense để máy tự dọn file rác — ổ đĩa khỏi đầy, khỏi xóa tay mỗi lần hết dung lượng",
       "id": 151,
       "img": "assets/laptop-storage-sense-don-o-dia.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Mở quá nhiều cửa sổ cùng lúc khiến thanh tác vụ chật cứng, tìm mãi không ra cửa sổ cần dùng. Màn hình ảo của Windows 11 giúp bạn chia việc làm, học tập và giải trí ra từng màn hình riêng, chuyển qua lại chỉ bằng một phím tắt.",
+      "mins": 4,
+      "note": "Màn hình ảo là tính năng có sẵn của Windows 11, không cần cài thêm phần mềm nên không cần mang máy ra tiệm. Nếu bấm Windows + Tab mà không thấy nút Task View trên thanh tác vụ, bấm chuột phải vào chỗ trống trên thanh tác vụ, chọn Taskbar settings, tìm mục Taskbar items rồi bật công tắc Task View sang On. Nếu máy chạy Windows 10, tính năng vẫn có nhưng một số mục như đặt hình nền riêng cho từng màn hình sẽ khác đôi chút so với hướng dẫn trên.",
+      "steps": [
+        "Nhận biết lúc nào cần màn hình ảo: bạn mở cùng lúc Word, Excel, trình duyệt, Zalo, nhạc, game — thanh tác vụ chật cứng, bấm Alt + Tab lướt qua cả chục cửa sổ mới tới cửa sổ cần dùng. Lúc này tách các nhóm việc ra từng màn hình ảo sẽ gọn hơn nhiều.",
+        "Tạo màn hình ảo mới bằng phím tắt: bấm tổ hợp Windows + Ctrl + D. Windows tạo ngay một màn hình trống và chuyển bạn sang đó. Muốn tạo bằng chuột thì bấm phím Windows + Tab để mở Task View, rồi bấm nút New desktop ở phía trên màn hình.",
+        "Đặt tên cho từng màn hình để khỏi nhầm: bấm Windows + Tab để mở Task View, bấm vào chữ Desktop 2 ở hàng hình thu nhỏ phía dưới, gõ tên mới — ví dụ Làm việc, Học tập, Giải trí — rồi bấm Enter. Tên này hiện ngay trên hình thu nhỏ mỗi lần bạn mở Task View.",
+        "Chuyển qua lại giữa các màn hình: bấm Windows + Ctrl + Mũi tên trái hoặc Mũi tên phải để đi sang màn hình bên cạnh. Cách khác: bấm Windows + Tab rồi bấm vào hình thu nhỏ của màn hình muốn tới. Trên laptop có touchpad chuẩn, vuốt 4 ngón sang trái hoặc phải cũng chuyển được.",
+        "Chuyển một cửa sổ đang mở sang màn hình khác: bấm Windows + Tab, tìm cửa sổ đó, bấm chuột phải vào nó rồi chọn Move to và chọn màn hình đích. Hoặc kéo thả trực tiếp cửa sổ đó vào hình thu nhỏ của màn hình đích. Cửa sổ nào muốn hiện trên mọi màn hình thì bấm chuột phải vào nó và chọn Show this window on all desktops.",
+        "Đặt hình nền riêng cho từng màn hình để nhìn là biết đang ở đâu: bấm Windows + Tab, bấm chuột phải vào hình thu nhỏ của màn hình muốn đổi rồi chọn Choose background. Trong mục Personalize your background, chọn Picture trong danh sách rồi chọn ảnh muốn dùng. Lưu ý: mỗi màn hình chỉ đặt được ảnh nền dạng Picture, không đặt được kiểu trình chiếu Slideshow hay màu trơn Solid color riêng cho từng màn hình.",
+        "Chỉnh cách thanh tác vụ và Alt + Tab hiện cửa sổ: mở Cài đặt bằng phím Windows + I, vào Hệ thống > Đa nhiệm rồi mở rộng mục Desktops. Ở dòng On the taskbar, show all the open windows, chọn Only on the desktop I'm using nếu muốn thanh tác vụ chỉ hiện cửa sổ của màn hình đang dùng, hoặc On all desktops nếu muốn thấy hết. Ở dòng Show all open windows when I press Alt+Tab cũng chọn tương tự.",
+        "Đóng màn hình ảo khi không cần nữa: đứng trên màn hình muốn đóng rồi bấm Windows + Ctrl + F4, hoặc bấm Windows + Tab rồi bấm dấu X trên hình thu nhỏ của màn hình đó. Các cửa sổ đang mở trên màn hình bị đóng sẽ tự chuyển sang màn hình còn lại, không bị tắt mất.",
+        "Test lại: tạo 2 màn hình ảo — một đặt tên Làm việc mở Word và Excel, một đặt tên Giải trí mở trình duyệt và nhạc. Bấm Windows + Ctrl + Mũi tên trái/phải vài lần: mỗi lần chuyển, màn hình chỉ hiện đúng nhóm cửa sổ của nó là bạn đã làm đúng.",
+        "Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/windows/multiple-desktops-in-windows-11-36f52e38-5b4a-557b-2ff9-e1a60c976434 — bài Configure Multiple Desktops in Windows, đã kiểm tra còn mở được, có đủ các bước tạo mới, đổi tên, đặt hình nền và chỉnh mục Desktops trong Cài đặt > Hệ thống > Đa nhiệm."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "man hinh ao",
+        "virtual desktop",
+        "task view",
+        "windows 11",
+        "da nhiem",
+        "pc"
+      ],
+      "title": "PC Windows 11: dùng Màn hình ảo (Virtual Desktop) — tách việc làm, học, giải trí ra từng màn hình riêng, khỏi rối cửa sổ",
+      "id": 152,
+      "img": "assets/pc-man-hinh-ao-virtual-desktop.jpg"
     }
   ],
   "subs": {
