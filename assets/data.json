@@ -4737,6 +4737,38 @@
       "title": "Mạch bảo vệ pin điện thoại gồm những gì: PTC, SCP IC, OVP IC, UVP IC và chân BSI/TH",
       "id": 153,
       "img": "assets/mach-bao-ve-pin-dien-thoai.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Android 11 trở lên đã có sẵn nút Quay màn hình trong bảng Cài đặt nhanh: vuốt xuống 2 lần, bấm Quay màn hình rồi bấm Bắt đầu là quay được cả hình lẫn tiếng, khỏi cài thêm app.",
+      "mins": 3,
+      "note": "Một số app ngân hàng, app xem phim có bản quyền sẽ chặn quay màn hình (video quay ra bị đen hình) — đó là tính năng bảo mật của app, không phải lỗi máy. Nếu máy bạn đã Android 11 trở lên mà vẫn không có ô Quay màn hình dù đã làm đủ các bước trên, hoặc bấm quay mà máy báo lỗi, hãy mang ra tiệm để kiểm tra lại phần mềm.",
+      "steps": [
+        "Kiểm tra máy bạn có quay được không: vào Cài đặt > Giới thiệu về điện thoại > Phiên bản Android — cần Android 11 trở lên mới có tính năng quay màn hình có sẵn. Máy Samsung dùng One UI 2 trở lên cũng có sẵn nút Quay màn hình riêng.",
+        "Mở sẵn màn hình hoặc ứng dụng bạn muốn quay (ví dụ mở game, mở ứng dụng cần hướng dẫn) rồi mới bắt đầu quay, để video không dính đoạn loay hoay tìm app.",
+        "Vuốt xuống 2 lần từ cạnh trên màn hình để mở toàn bộ bảng Cài đặt nhanh. Tìm ô Quay màn hình (Screen record) — nếu không thấy thì vuốt sang trang tiếp theo của bảng.",
+        "Nếu vẫn không thấy ô Quay màn hình: bấm biểu tượng cây bút Chỉnh sửa ở cuối bảng Cài đặt nhanh, tìm ô Quay màn hình trong danh sách ô chưa dùng, chạm giữ rồi kéo nó vào bảng đang dùng, bấm Xong.",
+        "Bấm ô Quay màn hình. Trên màn hình hiện ra, chọn quay Toàn bộ màn hình hoặc Một ứng dụng duy nhất (chọn một ứng dụng thì thông báo và app khác không lọt vào video). Bật Ghi âm thanh thiết bị nếu muốn thu tiếng trong máy, bật Ghi âm micrô nếu muốn thu cả giọng bạn nói, bật Hiển thị thao tác chạm nếu bạn quay video hướng dẫn cho người khác xem.",
+        "Bấm Bắt đầu. Máy đếm ngược 3 giây rồi bắt đầu quay — lúc này trên thanh trạng thái xuất hiện chấm đỏ báo đang quay. Bạn cứ thao tác bình thường trên màn hình.",
+        "Muốn dừng quay: vuốt xuống 1 lần từ cạnh trên màn hình rồi bấm vào thông báo Trình ghi màn hình. Trên máy Samsung, bấm nút Dừng (hình vuông) trên thanh công cụ nổi ở góc màn hình.",
+        "Xem lại video: mở ứng dụng Ảnh (Photos) > Bộ sưu tập > Trên thiết bị này > Phim (Movies) — video quay màn hình lưu ở đó. Bấm vào video để xem, cắt bớt đoạn thừa hoặc bấm Chia sẻ để gửi qua Zalo, Messenger.",
+        "Kiểm tra lại: quay thử một đoạn 10 giây rồi mở lại xem có tiếng không. Nếu video không có tiếng, quay lại bước 5 và kiểm tra xem bạn đã bật Ghi âm thanh thiết bị hoặc Ghi âm micrô chưa — nhiều máy mặc định tắt tiếng.",
+        "Hướng dẫn từng bước chính thức của Google: https://support.google.com/android/answer/9075928 — trang này hướng dẫn cả chụp màn hình và quay màn hình trên điện thoại Android."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "quay man hinh",
+        "ghi man hinh",
+        "android",
+        "screen record",
+        "cai dat nhanh",
+        "quay game"
+      ],
+      "title": "Điện thoại Android: quay màn hình có tiếng bằng tính năng có sẵn — ghi lại thao tác, quay game, khỏi cài thêm app",
+      "id": 154,
+      "img": "assets/dien-thoai-quay-man-hinh.jpg"
     }
   ],
   "subs": {
