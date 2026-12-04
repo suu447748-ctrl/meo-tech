@@ -4634,6 +4634,41 @@
       "title": "Điện thoại Android: chụp ảnh màn hình dài (cuộn trang) — chụp cả đoạn chat, trang web dài trong một tấm ảnh",
       "id": 150,
       "img": "assets/dien-thoai-chup-man-hinh-dai-cuon-trang.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Ổ C của laptop cứ đầy dần dù bạn không cài thêm gì? Windows 11 có sẵn Storage Sense, chỉ cần bật 1 lần là máy tự dọn file tạm và thùng rác theo lịch bạn chọn, khỏi phải xóa tay mỗi lần hết dung lượng.",
+      "mins": 4,
+      "note": "Bài này chỉ dùng tính năng có sẵn của Windows 11, không cài thêm phần mềm, không mở máy, không thay linh kiện. Nếu ổ C của bạn đã đầy mà vẫn cần thêm chỗ gấp, hãy sao lưu file quan trọng ra USB hoặc Google Drive trước khi xóa bất cứ thứ gì. Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-gb/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense",
+      "steps": [
+        "Nhận biết: ổ C bắt đầu đầy khi bạn thấy thanh dung lượng ở mục Cài đặt > Hệ thống > Bộ nhớ chuyển sang màu đỏ, Windows hiện thông báo hết dung lượng ổ đĩa, máy không cài được bản cập nhật Windows vì báo thiếu dung lượng, hoặc bạn lưu file mới thì báo lỗi ổ đĩa đầy. Storage Sense mặc định đang tắt, nên file tạm và thùng rác cứ tích lại mà không ai dọn.",
+        "Kiểm tra trước: bấm nút Start > Cài đặt > Hệ thống > Bộ nhớ (Settings > System > Storage) để xem ổ C còn trống bao nhiêu GB và phần nào đang chiếm nhiều nhất: Ứng dụng, Tài liệu, File tạm, Thùng rác. Ghi nhớ con số dung lượng trống hiện tại để lát nữa so sánh sau khi dọn.",
+        "Bước 1 — Bật Storage Sense: vẫn ở trang Cài đặt > Hệ thống > Bộ nhớ, kéo xuống mục Quản lý bộ nhớ (Storage management) rồi gạt công tắc Storage Sense sang Bật (On). Chỉ cần bật 1 lần, từ nay máy sẽ tự dọn khi ổ sắp đầy, kể cả khi bạn không mở lại trang này nữa.",
+        "Bước 2 — Mở trang cài đặt chi tiết: bấm vào dòng chữ Storage Sense (bấm vào tên, không phải công tắc) để mở trang cài đặt của nó. Tại đây bạn sẽ thấy 3 phần: Dọn dẹp file tạm (Cleanup of temporary files), Lịch dọn dẹp (Configure cleanup schedules) và Chạy ngay (Run Storage Sense now).",
+        "Bước 3 — Chọn lịch chạy tự động: ở mục Chạy Storage Sense (Run Storage Sense), bấm vào ô thả xuống và chọn tần suất phù hợp: Mỗi ngày (Every day), Mỗi tuần (Every week), Mỗi tháng (Every month) hoặc Khi dung lượng ổ đĩa thấp (During low free disk space — lựa chọn Microsoft khuyên dùng). Với laptop dùng hằng ngày, bạn nên chọn Mỗi tuần để máy dọn đều đặn mà không dọn quá tay.",
+        "Bước 4 — Đặt thời gian xóa Thùng rác và Downloads: ở 2 ô Xóa file trong Thùng rác nếu đã ở đó lâu hơn (Delete files in my recycle bin if they have been there for over) và Xóa file trong thư mục Downloads nếu không mở trong hơn (Delete files in my Downloads folder if they haven't been opened for more than), bạn chọn mốc thời gian, ví dụ Thùng rác 30 ngày, Downloads để Không bao giờ (Never) nếu bạn hay để file quan trọng trong Downloads, hoặc chọn 60 ngày nếu muốn dọn cả file tải về đã lâu không mở. Lưu ý: mặc định Storage Sense không động vào thư mục Downloads và OneDrive, chỉ khi bạn chọn ở đây nó mới dọn.",
+        "Bước 5 — File OneDrive chỉ lưu trên đám mây: nếu bạn đã đăng nhập OneDrive, mục Nội dung sẽ chỉ lưu trực tuyến nếu không mở trong hơn (Content will become online-only if not opened for more than) mặc định là 30 ngày (từ Windows 11 bản 22H2 trở lên). File nào không mở quá 30 ngày sẽ chỉ còn trên đám mây, giải phóng chỗ trên ổ C mà vẫn mở lại được khi có mạng. File nào bạn đánh dấu Luôn giữ trên thiết bị này (Always keep on this device) sẽ không bị chuyển.",
+        "Bước 6 — Chạy dọn ngay lần đầu: kéo xuống cuối trang Storage Sense, bấm nút Chạy Storage Sense ngay (Run Storage Sense now) rồi đợi 1–2 phút cho máy dọn. Lưu ý: Storage Sense chỉ chạy khi bạn đã đăng nhập và đang online trên 10 phút, và nó chỉ dọn ổ hệ thống C:, không dọn ổ D:, ổ E:.",
+        "Bước 7 — Dọn thêm file cập nhật cũ: quay lại trang Cài đặt > Hệ thống > Bộ nhớ, bấm vào File tạm (Temporary files), đợi máy quét xong rồi tích chọn Bản cài đặt Windows trước đây (Previous Windows Installation(s)) — đây là thư mục Windows.old sau mỗi lần cập nhật lớn, có thể chiếm 10–20 GB — rồi bấm nút Xóa file (Remove files). Chỉ tích mục này khi máy bạn đã chạy ổn định sau khi cập nhật ít nhất 10 ngày, vì xóa xong bạn không quay lại bản Windows cũ được nữa.",
+        "Test lại: sau khi dọn xong, quay lại trang Cài đặt > Hệ thống > Bộ nhớ và so sánh dung lượng trống với con số bạn ghi ở bước kiểm tra. Nếu ổ đã giải phóng được vài GB và thanh dung lượng không còn màu đỏ thì Storage Sense đã hoạt động đúng. Bạn có thể kiểm tra lại sau 1 tuần: nếu dung lượng trống giữ ổn định, lịch dọn tự động đã chạy đúng hẹn.",
+        "Khi nào mang ra tiệm: mang máy ra tiệm khi ổ C vẫn đầy dù bạn đã bật Storage Sense và xóa file tạm, dung lượng trống tụt nhanh bất thường (mất vài GB mỗi ngày) dù bạn không cài thêm gì, hoặc máy báo lỗi ổ đĩa, chạy chậm hẳn sau khi dọn. Lúc này có thể ổ SSD/HDD đã lỗi hoặc dung lượng ổ quá nhỏ so với nhu cầu, tiệm sẽ kiểm tra sức khỏe ổ và tư vấn nâng cấp ổ dung lượng lớn hơn."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "storage sense",
+        "don o dia",
+        "file tam",
+        "o cung day",
+        "giai phong dung luong",
+        "thung rac"
+      ],
+      "title": "Laptop Windows 11: bật Storage Sense để máy tự dọn file rác — ổ đĩa khỏi đầy, khỏi xóa tay mỗi lần hết dung lượng",
+      "id": 151,
+      "img": "assets/laptop-storage-sense-don-o-dia.jpg"
     }
   ],
   "subs": {
