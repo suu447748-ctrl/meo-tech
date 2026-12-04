@@ -4701,6 +4701,42 @@
       "title": "PC Windows 11: dùng Màn hình ảo (Virtual Desktop) — tách việc làm, học, giải trí ra từng màn hình riêng, khỏi rối cửa sổ",
       "id": 152,
       "img": "assets/pc-man-hinh-ao-virtual-desktop.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Mạch bảo vệ pin điện thoại gồm những gì: điểm nối Input/Output và Battery, điện trở PTC, IC bảo vệ ngắn mạch SCP, IC bảo vệ quá áp OVP, IC bảo vệ thấp áp UVP và chân đo nhiệt độ BSI/TH.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài tra cứu theo sơ đồ thật, dành cho thợ sửa chữa. Mạch bảo vệ pin nằm trên dải cáp gắn liền với cell pin, thay linh kiện trên mạch này cần dụng cụ khò hàn chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết khi nào cần xem mạch bảo vệ pin: pin báo 0% dù mới sạc, cắm sạc báo lỗi hoặc không vào pin, máy báo lỗi nhiệt độ dù pin không nóng thật, pin sạc đầy rất nhanh rồi tụt cũng rất nhanh, hoặc pin bị phồng. Những dấu hiệu này có thể do cell pin hỏng, cũng có thể do mạch bảo vệ trên pin lỗi.",
+        "Mạch bảo vệ pin nằm ở đâu: trên dải cáp (flex) gắn liền với cell pin, nằm giữa cell pin và socket nối với main. Trong ảnh, dải cáp này chạy dọc bên trái, đầu trên là socket nối main, các linh kiện bảo vệ nằm dọc theo dải cáp.",
+        "Các điểm nối trong ảnh: Input / Output - Point và Input / Output + Point là điểm vào/ra âm và dương nối với main; Battery Conect - Point và Battery Conect + Point là điểm nối với cell pin âm và dương. Khi đo kiểm, thợ thường đo thông mạch từ các điểm này để xem đường pin có bị đứt hay chập không.",
+        "PTC Resistor: điện trở PTC bảo vệ quá dòng và quá nhiệt. Khi dòng qua pin quá lớn hoặc pin nóng lên bất thường, điện trở PTC tăng cao để hạn chế dòng điện chạy qua, bảo vệ cell pin và máy.",
+        "SCP IC (short circuit protection): IC bảo vệ ngắn mạch. Khi mạch bị chập, IC này ngắt dòng để pin không xả mạnh gây nóng, cháy hoặc phồng pin.",
+        "BSI / TH - LN: chân BSI và chân đo nhiệt độ pin (TH). Máy đọc nhiệt độ pin qua đường này. Nếu đường BSI/TH bị đứt hoặc linh kiện trên đường này lỗi, máy sẽ báo lỗi nhiệt độ dù pin không nóng thật.",
+        "OVP IC (over voltage protection): IC bảo vệ quá áp. Khi điện áp sạc vào cao quá mức cho phép, IC này ngắt để bảo vệ cell pin khỏi bị sạc quá áp.",
+        "UVP IC (under voltage protection): IC bảo vệ thấp áp. Khi pin xả xuống quá thấp, IC này ngắt để cell pin không bị xả cạn quá mức, tránh hỏng pin.",
+        "Kiểm tra và xử lý: tháo pin ra, quan sát dải cáp mạch bảo vệ xem có linh kiện cháy, chập hay đứt không; đo thông mạch các điểm nối Input/Output và Battery +/-; kiểm tra đường BSI/TH nếu máy hay báo lỗi nhiệt độ. Linh kiện nào hỏng thì thay linh kiện đó, mạch bảo vệ hỏng nặng thì thay cả cụm pin.",
+        "Test lại: lắp pin đã sửa hoặc pin mới vào máy, cắm sạc test xem máy còn báo lỗi không, sạc lên pin ổn định không, dùng một lúc xem pin có tụt nhanh bất thường hay báo nhiệt độ nữa không.",
+        "Mang máy ra tiệm khi: đã thay pin khác mà máy vẫn báo lỗi, mạch bảo vệ có linh kiện cháy đen, hoặc pin bị phồng — lúc này tắt máy, không sạc tiếp và mang ra tiệm ngay vì pin lithium-ion bị phồng có thể gây cháy nổ."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "pin",
+        "mach bao ve pin",
+        "ptc",
+        "scp",
+        "ovp",
+        "uvp",
+        "bsi",
+        "nhiet do pin"
+      ],
+      "title": "Mạch bảo vệ pin điện thoại gồm những gì: PTC, SCP IC, OVP IC, UVP IC và chân BSI/TH",
+      "id": 153,
+      "img": "assets/mach-bao-ve-pin-dien-thoai.jpg"
     }
   ],
   "subs": {
