@@ -4835,6 +4835,37 @@
       "title": "OPPO Reno 13F 5G sạc báo nhiệt pin bất thường: thử thay điện trở 47K được khoanh",
       "id": 156,
       "img": "assets/oppo-reno-13f-5g-sac-bao-nhiet-pin-thay-tro-47k.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Đang tải file lớn, render video hay cập nhật game mà không muốn ngồi chờ máy chạy xong? Hẹn giờ tắt máy bằng lệnh shutdown /s /t trong hộp Run chỉ mất 10 giây, hết giờ máy tự tắt, muốn hủy thì gõ shutdown /a là xong.",
+      "mins": 3,
+      "note": "Nhớ lưu hết file đang làm dở trước khi hẹn giờ, vì khi hết giờ máy tự tắt và các ứng dụng đang mở có thể bị đóng ép (lệnh shutdown tự bật chế độ đóng ép ứng dụng khi bạn đặt thời gian chờ lớn hơn 0). Không hẹn giờ tắt máy khi Windows đang cập nhật — hãy đợi cập nhật xong rồi mới hẹn. Lệnh này có sẵn trên Windows 11 Home và Pro, không cần cài thêm gì nên không cần mang máy ra tiệm. Chỉ mang máy đi kiểm tra khi bạn gõ đúng lệnh mà máy báo lỗi, hoặc hết giờ mà máy vẫn không tắt — đó có thể là lỗi hệ thống hoặc quyền quản trị. Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/shutdown",
+      "steps": [
+        "Nhận biết lúc nào cần hẹn giờ tắt máy: bạn đang tải file lớn, render video, cập nhật game hoặc sao lưu dữ liệu — máy còn chạy 1-2 tiếng nữa mới xong mà bạn muốn đi ngủ hoặc ra ngoài. Windows 11 có sẵn lệnh shutdown, không cần cài thêm phần mềm hẹn giờ nào.",
+        "Tính số giây cần hẹn trước: lệnh shutdown tính bằng giây, không tính bằng phút. 30 phút = 1800 giây, 1 giờ = 3600 giây, 1 giờ 30 phút = 5400 giây, 2 giờ = 7200 giây. Ví dụ: phần mềm tải file báo còn khoảng 45 phút nữa thì bạn hẹn 2700 giây.",
+        "Hẹn giờ tắt máy: bấm tổ hợp phím Windows + R để mở hộp Run. Gõ đúng lệnh shutdown /s /t 3600 rồi bấm Enter (3600 là số giây, bạn thay bằng con số đã tính ở bước trên). Màn hình hiện thông báo 'You're about to be signed out' kèm đồng hồ đếm ngược — nghĩa là lệnh đã nhận, máy sẽ tự tắt khi hết giờ. Trong lệnh này, /s nghĩa là tắt máy, /t là số giây chờ trước khi tắt.",
+        "Hủy hẹn giờ khi đổi ý: trong lúc máy còn đang đếm ngược, bấm lại tổ hợp phím Windows + R, gõ shutdown /a rồi bấm Enter. Màn hình hiện thông báo đã hủy lệnh tắt máy. Lưu ý: /a chỉ hủy được khi máy chưa tắt — đã hết giờ thì máy tắt rồi, không hủy được nữa.",
+        "Test lại cho chắc trước khi dùng thật: hẹn thử 60 giây bằng lệnh shutdown /s /t 60, xem thông báo đếm ngược có hiện không, rồi hủy ngay bằng shutdown /a. Làm thử 1 lần như vậy là bạn biết chắc lệnh chạy đúng trên máy mình, lần sau hẹn giờ dài cứ yên tâm dùng.",
+        "Muốn máy tự tắt vào một giờ cố định mỗi ngày: bấm nút Start, gõ Task Scheduler rồi mở ứng dụng này lên. Bấm Create Basic Task ở cột phải, đặt tên là 'Tat may 23h', bấm Next. Chọn Trigger là Daily, bấm Next, đặt giờ 23:00, bấm Next. Chọn Action là Start a program, bấm Next. Ở ô Program/script gõ shutdown, ở ô Add arguments gõ /s, bấm Next rồi Finish. Từ hôm sau, cứ 23:00 máy sẽ tự tắt — muốn bỏ thì mở Task Scheduler, bấm chuột phải vào tác vụ 'Tat may 23h' rồi chọn Delete.",
+        "Đổi sang hẹn giờ khởi động lại thay vì tắt hẳn: thay /s bằng /r trong lệnh, ví dụ shutdown /r /t 3600 thì sau 1 giờ máy sẽ tự khởi động lại thay vì tắt hẳn — tiện khi bạn vừa cài phần mềm xong và muốn máy khởi động lại sau khi tải xong."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "hen gio tat may",
+        "shutdown",
+        "windows 11",
+        "tat may tu dong",
+        "lenh shutdown",
+        "task scheduler",
+        "pc",
+        "meo pc"
+      ],
+      "title": "PC Windows 11: hẹn giờ tắt máy tự động bằng lệnh shutdown — tải file, render video xong là máy tự tắt, khỏi ngồi chờ",
+      "id": 157,
+      "img": "assets/pc-hen-gio-tat-may-shutdown.jpg"
     }
   ],
   "subs": {
