@@ -4866,6 +4866,44 @@
       "title": "PC Windows 11: hẹn giờ tắt máy tự động bằng lệnh shutdown — tải file, render video xong là máy tự tắt, khỏi ngồi chờ",
       "id": 157,
       "img": "assets/pc-hen-gio-tat-may-shutdown.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Sơ đồ mạch IC sạc (Charging Protocol IC) BQ25895: chân SYS, VIN, BAT, GND, PG, TS, STAT, ISET nối với cổng USB, pin và cảm biến nhiệt độ như thế nào, cùng các mức áp quan trọng cần biết khi đo kiểm.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài tra cứu theo sơ đồ thật, dành cho thợ sửa chữa. Các mức áp trong bài lấy đúng theo sơ đồ trong ảnh. Đo kiểm và thay IC sạc cần dụng cụ chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết khi nào cần xem sơ đồ IC sạc: điện thoại cắm sạc không vào pin, sạc chập chờn, máy báo sạc nhưng pin không lên %, hoặc sạc vào rất chậm dù đã đổi củ sạc và cáp khác. Nếu chân sạc và pin đã kiểm tra bình thường thì lỗi có thể nằm ở IC sạc trên main hoặc bo sạc.",
+        "IC sạc nằm ở đâu: trên bo sạc hoặc main, nằm giữa cổng USB và socket pin. Trong ảnh, IC sạc BQ25895 (TI 3A1 A7F9) nằm giữa cổng USB bên trái và socket pin bên phải, có 8 chân.",
+        "Sơ đồ chân IC sạc BQ25895 theo ảnh: chân 1 SYS, chân 2 VIN, chân 3 BAT, chân 4 GND, chân 5 PG, chân 6 TS, chân 7 STAT, chân 8 ISET.",
+        "Đường vào từ cổng USB: cổng USB cấp 5V vào chân VIN (chân 2) qua cầu chì F1, đường VBUS; hai đường dữ liệu DM/DP đi vào IC. Nếu đo chân VIN không có 5V khi cắm sạc thì kiểm tra cổng USB, cầu chì F1 và đường VBUS trước.",
+        "Đường ra tới pin và hệ thống: chân BAT (chân 3) nối với pin, chân SYS (chân 1) cấp nguồn cho hệ thống. Theo sơ đồ, cả BAT và SYS đều ở mức 3.7V–4.2V khi sạc bình thường.",
+        "Chân ISET đặt dòng sạc: chân 8 ISET nối qua điện trở Rset 10kΩ để đặt dòng sạc (Current Set). Theo sơ đồ, điện áp chân ISET ở mức 0.1V–1.2V tùy theo Rset. Dòng sạc yếu hay mạnh phụ thuộc vào điện trở này.",
+        "Chân STAT báo trạng thái sạc: chân 7 STAT nối với đèn báo sạc (Charging Indicator). Khi máy đang sạc, chân này điều khiển đèn báo sáng; sạc đầy thì IC tự ngắt.",
+        "Chân TS cảm biến nhiệt độ: chân 6 TS nối với cảm biến nhiệt NTC. IC sạc đọc nhiệt độ pin qua chân này; nếu đường TS lỗi, máy có thể báo lỗi nhiệt độ dù pin không nóng thật.",
+        "Chân PG báo nguồn tốt: chân 5 PG (Power Good) là tín hiệu từ IC báo nguồn vào đã ổn định. Chân 4 GND là mass chung của toàn mạch.",
+        "Các IC sạc thường gặp theo sơ đồ: BQ25895, BQ25790, BQ25890, IC sạc của MTK và IC sạc của Qualcomm. Mỗi máy dùng một mã IC khác nhau, tra cứu đúng mã trên main trước khi thay.",
+        "Kiểm tra và xử lý: đo điện áp tại các chân theo bảng trong ảnh — VIN 5V (USB), SYS 3.7V–4.2V, BAT 3.7V–4.2V, ISET 0.1V–1.2V. Chân nào mất áp thì đo ngược về đường đó: mất VIN thì kiểm tra cổng USB và cầu chì F1; mất BAT thì kiểm tra socket pin; mất TS thì kiểm tra cảm biến nhiệt. IC sạc lỗi thì thay IC đúng mã.",
+        "Test lại: lắp pin, cắm sạc test xem máy nhận sạc ổn định không, pin lên % đều không, sạc đầy thì máy có tự ngắt không. Test thêm một lúc để chắc lỗi không quay lại.",
+        "Mang máy ra tiệm khi: đã đo đủ các chân theo sơ đồ mà vẫn không tìm ra điểm lỗi, IC sạc cần thay mà không có linh kiện đúng mã, hoặc main có dấu hiệu chập cháy quanh khu vực IC sạc."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "ic sac",
+        "bq25895",
+        "mach sac",
+        "charging ic",
+        "so do sac",
+        "vin",
+        "iset",
+        "ts"
+      ],
+      "title": "Sơ đồ mạch IC sạc điện thoại BQ25895: các chân SYS, VIN, BAT, TS, STAT, ISET nối như thế nào",
+      "id": 158,
+      "img": "assets/mach-ic-sac-bq25895-so-do.jpg"
     }
   ],
   "subs": {
