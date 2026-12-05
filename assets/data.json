@@ -4804,6 +4804,37 @@
       "title": "Laptop Windows 11: kết nối điện thoại Android với laptop bằng Phone Link — nhắn tin, xem ảnh, nghe gọi ngay trên máy tính",
       "id": 155,
       "img": "assets/laptop-phone-link-ket-noi-dien-thoai.jpg"
+    },
+    {
+      "brand": "OPPO",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "OPPO Reno 13F 5G sạc báo nhiệt pin bất thường dù pin không nóng thật: thử thay điện trở 47K được khoanh đỏ trên main, nằm dưới chip PM7250B.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài sửa phần cứng theo ảnh thật, dành cho thợ sửa chữa. Thay linh kiện trên main cần dụng cụ khò hàn chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: OPPO Reno 13F 5G cắm sạc báo nhiệt pin bất thường, sạc chập chờn hoặc không vào pin dù máy không nóng thật khi sờ vào.",
+        "Thử bước đơn giản trước: để máy nguội, gỡ ốp lưng, đổi sạc và cáp khác, vệ sinh sạch chân sạc, khởi động lại máy. Nếu vẫn báo nhiệt pin bất thường thì lỗi nằm trên main.",
+        "Tháo máy, ngắt pin trước khi chạm vào main. Kiểm tra sơ bộ: xem main có dấu hiệu chạm chập, linh kiện cháy, hay vết nước quanh khu vực IC nguồn và đường nhiệt pin không.",
+        "Vị trí trong ảnh: điện trở 47K được khoanh đỏ ở góc dưới trái của main, nằm trong cụm linh kiện nhỏ phía dưới chip xanh PM7250B, cạnh cuộn cảm ghi 002. Trên main còn có chip Qualcomm SDR735 ở phía trên.",
+        "Thử thay điện trở 47K được khoanh đỏ đó: gỡ điện trở cũ ra, vệ sinh chân hàn, thay điện trở 47K cùng loại vào đúng vị trí, hàn chắc chân.",
+        "Lắp pin lại, cắm sạc test trước khi ráp máy: máy phải nhận sạc bình thường, không còn báo nhiệt pin bất thường, sạc lên pin ổn định. Test thêm một lúc để chắc lỗi không quay lại.",
+        "Nếu thay trở 47K mà máy vẫn báo nhiệt pin bất thường, mang máy ra tiệm để đo đường nhiệt pin trên main, kiểm tra tiếp IC nguồn PM7250B."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "oppo",
+        "reno 13f 5g",
+        "sac bao nhiet",
+        "nhiet pin",
+        "tro 47k",
+        "pm7250b",
+        "main"
+      ],
+      "title": "OPPO Reno 13F 5G sạc báo nhiệt pin bất thường: thử thay điện trở 47K được khoanh",
+      "id": 156,
+      "img": "assets/oppo-reno-13f-5g-sac-bao-nhiet-pin-thay-tro-47k.jpg"
     }
   ],
   "subs": {
