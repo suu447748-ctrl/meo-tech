@@ -4769,6 +4769,41 @@
       "title": "Điện thoại Android: quay màn hình có tiếng bằng tính năng có sẵn — ghi lại thao tác, quay game, khỏi cài thêm app",
       "id": 154,
       "img": "assets/dien-thoai-quay-man-hinh.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Đang làm việc trên laptop mà điện thoại cứ rung tin nhắn, phải cầm lên xem liên tục. Phone Link của Windows 11 kết nối điện thoại Android với laptop để bạn đọc và trả lời tin nhắn, xem ảnh, nghe gọi ngay trên màn hình lớn — khỏi cầm điện thoại lên.",
+      "mins": 4,
+      "note": "Phone Link là tính năng có sẵn của Windows 11 nên không cần mang máy ra tiệm. Nếu quét mã QR mãi không được, kiểm tra cả 2 máy có cùng một mạng Wi-Fi không, tắt VPN trên điện thoại, cập nhật app Link to Windows lên bản mới nhất trên Google Play rồi thử lại. Nếu mục Apps không hiện thì do mẫu điện thoại chưa được hỗ trợ tính năng mở app Android trên PC (chỉ một số máy Samsung, HONOR, OPPO, ASUS, vivo được hỗ trợ) — các tính năng tin nhắn, ảnh, cuộc gọi và thông báo vẫn dùng bình thường. Muốn ngắt kết nối, vào Phone Link > Settings > My Devices, chọn thiết bị rồi bấm Remove; nội dung cá nhân không lưu lại trên PC sau khi gỡ.",
+      "steps": [
+        "Nhận biết lúc nào cần Phone Link: bạn đang làm việc trên laptop mà điện thoại cứ rung tin nhắn, phải cầm lên xem rồi lại đặt xuống; ảnh vừa chụp trên điện thoại muốn chèn vào Word hay gửi đi mà phải gửi qua Zalo rồi tải về máy. Kết nối điện thoại với laptop một lần, mọi thứ hiện ngay trên màn hình lớn.",
+        "Kiểm tra điều kiện trước khi bắt đầu: laptop chạy Windows 11 (Phone Link cài sẵn trên hầu hết máy), điện thoại Android 10 trở lên (Microsoft khuyến nghị; một số tính năng cơ bản vẫn chạy từ Android 7 trở lên), cả 2 máy cùng kết nối một mạng Wi-Fi, dùng tài khoản Microsoft cá nhân (không dùng tài khoản công việc hoặc trường học), và bật Bluetooth trên cả 2 máy nếu muốn nghe gọi từ laptop.",
+        "Mở Phone Link trên laptop: bấm vào ô tìm kiếm trên thanh tác vụ, gõ Phone Link rồi chọn ứng dụng Phone Link trong kết quả. Nếu tìm không thấy, mở Cài đặt, gõ Phone Link vào ô tìm kiếm, chọn Enable or disable Phone Link, bật công tắc Phone Link sang On rồi bấm Install trong cửa sổ hiện ra.",
+        "Chọn Android và đăng nhập: trong Phone Link, chọn Android khi máy hỏi bạn dùng loại điện thoại nào, rồi đăng nhập bằng tài khoản Microsoft cá nhân nếu máy hỏi. Nhớ tài khoản này, vì lát nữa trên điện thoại bạn phải đăng nhập đúng cùng một tài khoản.",
+        "Cài app Link to Windows trên điện thoại: mở trình duyệt trên điện thoại, gõ aka.ms/yourpc để mở trang tải app Link to Windows trên Google Play rồi bấm Cài đặt. Máy Samsung hoặc HONOR có thể đã cài sẵn app này với tên Liên kết với Windows trong mục Cài đặt > Tính năng nâng cao. Mở app lên và đăng nhập bằng đúng tài khoản Microsoft đã dùng trên laptop.",
+        "Ghép nối bằng mã QR: quay lại laptop, tích vào ô I have the Link to Windows app ready (Tôi đã có ứng dụng Link to Windows) rồi bấm nút Pair with QR code (Ghép nối bằng mã QR). Trên điện thoại, trong app Link to Windows chọn Link your phone and PC (Liên kết điện thoại và PC), khi máy hỏi Is the QR code on your PC ready? thì chọn Continue, rồi đưa camera của app quét mã QR đang hiện trên màn hình laptop. Quét không được thì bấm Pair manually trên laptop rồi nhập mã hiện trên màn hình vào điện thoại.",
+        "Cấp quyền trên điện thoại: sau khi ghép nối, điện thoại hỏi lần lượt các quyền — truy cập thông báo, danh bạ, tin nhắn, ảnh và quyền thực hiện cuộc gọi — bạn bấm Cho phép từng quyền. Từ Android 13 trở lên, quyền thông báo phải bật riêng trong Cài đặt điện thoại. Không cấp quyền nào thì tính năng đó không dùng được, nhưng các tính năng khác vẫn chạy.",
+        "Dùng thử các tính năng chính: mục Messages (Tin nhắn) để đọc và trả lời SMS ngay trên laptop; mục Photos (Ảnh) xem 2.000 ảnh gần nhất trong cuộn camera, kéo-thả ảnh vào Word hoặc PowerPoint, hoặc bấm chuột phải vào ảnh rồi chọn Save as để lưu về máy; mục Calls (Cuộc gọi) bấm Get Started, đối chiếu mã PIN Bluetooth hiện trên cả 2 máy rồi bấm xác nhận để nghe và gọi từ laptop; mục Notifications xem, ghim hoặc xóa thông báo, bật tắt thông báo theo từng app trong Phone Link > Settings > Features.",
+        "Bật gọi điện nếu lúc đầu bạn bỏ qua bước này: trong Phone Link vào Settings > Features > Calls rồi bật công tắc Allow this app to make and manage calls from my phone. Kiểm tra Bluetooth trên laptop đang bật: mở Cài đặt > Bluetooth & thiết bị, công tắc Bluetooth phải ở vị trí Bật.",
+        "Test lại: nhờ người khác gửi 1 tin nhắn SMS tới điện thoại của bạn, xem thông báo có hiện lên laptop không; mở mục Photos, kéo 1 ảnh vừa chụp trên điện thoại thả vào cửa sổ Word — ảnh hiện trong Word và tin nhắn trả lời được từ laptop là bạn đã kết nối đúng.",
+        "Hướng dẫn từng bước chính thức của Microsoft: https://www.microsoft.com/en-za/windows/sync-across-your-devices — trang Use Phone Link to Sync Your Android or iPhone to Your Windows Computer, đã kiểm tra còn mở được, có đủ các bước ghép nối bằng mã QR, cấp quyền trên điện thoại và danh sách tính năng tin nhắn, ảnh, cuộc gọi, thông báo."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "phone link",
+        "link to windows",
+        "ket noi dien thoai",
+        "android",
+        "windows 11",
+        "laptop",
+        "nhan tin",
+        "xem anh"
+      ],
+      "title": "Laptop Windows 11: kết nối điện thoại Android với laptop bằng Phone Link — nhắn tin, xem ảnh, nghe gọi ngay trên máy tính",
+      "id": 155,
+      "img": "assets/laptop-phone-link-ket-noi-dien-thoai.jpg"
     }
   ],
   "subs": {
