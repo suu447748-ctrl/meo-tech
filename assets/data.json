@@ -4904,6 +4904,40 @@
       "title": "Sơ đồ mạch IC sạc điện thoại BQ25895: các chân SYS, VIN, BAT, TS, STAT, ISET nối như thế nào",
       "id": 158,
       "img": "assets/mach-ic-sac-bq25895-so-do.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Điện thoại báo bộ nhớ đầy, không chụp được ảnh, không cập nhật được app? Mở Files by Google, bấm tab Dọn dẹp rồi xóa file rác, file trùng và ảnh mờ theo từng thẻ — chỉ vài phút là lấy lại được vài GB, khỏi cài thêm app dọn rác lạ.",
+      "mins": 4,
+      "note": "Dọn bộ nhớ chỉ giải quyết máy đầy do file rác và app ngốn dung lượng. Nếu bạn đã dọn sạch mà máy vẫn báo đầy, bộ nhớ trong chỉ còn dưới 1 GB trống, hoặc máy vẫn chậm và lag dù đã dọn, hãy mang ra tiệm kiểm tra — có thể bộ nhớ trong đã lỗi hoặc cần sao lưu rồi khôi phục cài đặt gốc. Đừng tự cài app dọn rác lạ ngoài CH Play vì nhiều app chứa quảng cáo và thu thập dữ liệu.",
+      "steps": [
+        "Nhận biết máy đầy bộ nhớ: máy báo \"Bộ nhớ đầy\", chụp ảnh thì báo không lưu được, cập nhật app thì báo không đủ dung lượng. Kiểm tra trước: vào Cài đặt > Bộ nhớ, xem còn bao nhiêu GB trống và mục nào chiếm nhiều nhất (Ứng dụng, Ảnh và video, Tệp tải xuống...). Ghi nhớ con số trống lúc đầu để lát so sánh.",
+        "Cài Files by Google nếu máy bạn chưa có: mở CH Play, gõ \"Files by Google\", bấm Cài đặt. Đây là app quản lý file miễn phí của chính Google, dung lượng khoảng 30 MB, không cần cài thêm app dọn rác của bên thứ ba.",
+        "Mở Files by Google rồi bấm tab Dọn dẹp (Clean) ở dưới cùng màn hình. Màn hình hiện thanh dung lượng đã dùng/còn trống và các thẻ gợi ý bên dưới: File rác, Xóa file lớn, File trùng lặp, Ảnh mờ, Ảnh chụp màn hình cũ.",
+        "Dọn file rác trước: bấm vào thẻ \"File rác\" (Junk files), bấm nút Dọn dẹp xx MB (con số MB hiện ngay trên nút), rồi bấm Xóa trên hộp thoại xác nhận. Đây là file tạm của các app, xóa xong không ảnh hưởng cài đặt hay ảnh của bạn.",
+        "Dọn file lớn: bấm thẻ \"Xóa file lớn\", bấm Chọn file, xem kỹ từng file — thường là video quay dài, file APK đã cài xong, file PDF cũ. Tick chọn những file bạn chắc chắn không cần nữa rồi bấm Chuyển vào thùng rác.",
+        "Dọn file trùng: bấm thẻ \"File trùng lặp\", app sẽ đánh dấu 1 bản là \"Bản gốc\" (Original). Chỉ chọn các bản trùng còn lại, bấm Chuyển vào thùng rác — nhớ giữ lại bản gốc, đừng xóa hết cả cụm.",
+        "Dọn ảnh mờ và ảnh chụp màn hình cũ: bấm thẻ \"Ảnh mờ\" hoặc \"Ảnh chụp màn hình cũ\", xem từng ảnh mà app tự nhận diện (ảnh rung, ảnh tối, ảnh chụp màn hình đã gửi đi rồi). Chọn ảnh không cần rồi bấm Chuyển vào thùng rác. Lưu ý: ảnh nào đã sao lưu lên Google Photos thì xóa khỏi máy vẫn còn trên đám mây, bạn có thể tải lại bất cứ lúc nào.",
+        "Đổ thùng rác để lấy lại dung lượng thật: file chuyển vào thùng rác vẫn chiếm dung lượng cho tới khi xóa hẳn. Bấm biểu tượng Menu (3 gạch ngang ở góc trái trên) > Thùng rác > chọn file > bấm Xóa để xóa vĩnh viễn. Nếu không tự xóa, file trong thùng rác sẽ tự biến mất sau 30 ngày.",
+        "Dọn thêm bộ nhớ đệm của app ngốn nhiều dung lượng: vào Cài đặt > Ứng dụng > Xem tất cả ứng dụng, bấm vào app nặng (thường là Zalo, Facebook, TikTok, Chrome) > Bộ nhớ & bộ nhớ đệm > Xóa bộ nhớ đệm. Chỉ bấm \"Xóa bộ nhớ đệm\" — đừng bấm \"Xóa bộ nhớ\" vì nút đó sẽ đăng xuất app và mất dữ liệu lưu trong app.",
+        "Kiểm tra lại: quay về Cài đặt > Bộ nhớ, xem dung lượng trống đã tăng thêm bao nhiêu GB so với lúc đầu. Thử chụp 1 tấm ảnh và mở 1 app vừa cập nhật để chắc máy không còn báo đầy bộ nhớ. Lặp lại việc dọn này mỗi 1–2 tuần, mỗi lần chỉ mất vài phút.",
+        "Hướng dẫn từng bước chính thức của Google: https://support.google.com/files/answer/9713869 — trang \"Clear your junk files\" của Files by Google Help, hướng dẫn đúng các bước mở Files by Google > Menu > Clean, bấm Clean xx MB trên thẻ Junk files rồi bấm Clear để xác nhận."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "don bo nho",
+        "files by google",
+        "bo nho day",
+        "xoa file rac",
+        "file trung",
+        "android",
+        "giai phong dung luong"
+      ],
+      "title": "Điện thoại Android: dọn bộ nhớ đầy bằng Files by Google — xóa file rác, file trùng, ảnh mờ trong vài phút, khỏi cài app lạ",
+      "id": 159,
+      "img": "assets/dien-thoai-don-bo-nho-files-by-google.jpg"
     }
   ],
   "subs": {
