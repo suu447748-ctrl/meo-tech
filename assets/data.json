@@ -4973,6 +4973,38 @@
       "title": "Laptop Windows 11: bật chế độ tối (Dark mode) — màn hình dịu mắt khi làm việc ban đêm, đỡ mỏi mắt",
       "id": 160,
       "img": "assets/laptop-che-do-toi-dark-mode.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Xóa nhầm file Word, sửa hỏng bản báo cáo hay ổ cứng lỗi đều có thể lấy lại nếu bạn đã bật File History: chỉ cần 1 ổ cứng ngoài và 2 phút bấm Turn on, Windows sẽ tự sao lưu các thư mục quan trọng mỗi giờ.",
+      "mins": 4,
+      "note": "File History chỉ sao lưu file và thư mục trong thư viện, không sao lưu ứng dụng đã cài hay cài đặt Windows — muốn sao lưu cả hệ thống thì dùng Windows Backup hoặc tạo Recovery Drive riêng. Khi ổ sao lưu đầy, File History sẽ báo và bạn cần đổi ổ khác hoặc dọn bớt bản cũ trong mục Advanced settings > Clean up versions. Đây là tính năng có sẵn của Windows 11 nên không cần mang máy ra tiệm. Chỉ mang máy đi kiểm tra khi bạn bấm Turn on mà Windows báo không nhận ổ, hoặc File History báo lỗi dù đã thử đổi sang ổ cứng ngoài khác — đó có thể là lỗi cổng USB hoặc lỗi hệ thống. Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history",
+      "steps": [
+        "Nhận biết lúc nào cần bật File History: bạn từng xóa nhầm file, ghi đè nhầm bản Word/Excel đang làm dở, hoặc lo ổ cứng hỏng thì mất hết ảnh, tài liệu. File History là tính năng có sẵn trên Windows 11, tự động sao lưu các thư mục Documents, Pictures, Videos, Music và Desktop vào ổ cứng ngoài hoặc ổ mạng, để bạn khôi phục lại phiên bản cũ của file bất cứ lúc nào.",
+        "Chuẩn bị ổ để chứa bản sao lưu: cắm 1 ổ cứng ngoài hoặc USB vào PC. Ổ này cần còn trống ít nhất bằng tổng dung lượng các thư mục cần sao lưu — ví dụ thư mục Documents của bạn nặng 20 GB thì ổ cần trống ít nhất 20 GB, và nên chọn ổ trống gấp đôi (khoảng 40 GB trở lên) để Windows giữ được nhiều phiên bản cũ của cùng 1 file. Lưu ý: File History không sao lưu được vào chính ổ C: của máy, bắt buộc phải có ổ ngoài hoặc ổ mạng.",
+        "Bật File History: bấm nút Start, gõ Control Panel rồi mở ứng dụng này lên. Trong Control Panel, bấm vào System and Security, rồi bấm Save backup copies of your files with File History. Bấm nút Turn on để bật. Nếu Windows chưa chọn sẵn ổ nào, bạn bấm Select drive, chọn ổ cứng ngoài vừa cắm trong cửa sổ Select a File History drive, rồi bấm OK.",
+        "Sao lưu ngay lần đầu, khỏi chờ lịch tự động: trong cửa sổ File History vừa bật, bấm nút Run now để Windows sao lưu toàn bộ thư mục ngay lúc đó. Từ nay, mặc định cứ mỗi giờ File History sẽ tự quét và sao lưu những file nào vừa thay đổi — bạn không cần bấm gì thêm, chỉ cần thỉnh thoảng cắm ổ cứng ngoài vào máy là được.",
+        "Muốn sao lưu thêm thư mục nằm ngoài thư viện mặc định: File History chỉ sao lưu các thư mục thuộc thư viện (Libraries). Nếu file quan trọng của bạn nằm ở thư mục khác, ví dụ D:\\Du an, hãy mở File Explorer, chuột phải vào thư mục đó, chọn Show more options, rồi chọn Include in library và chọn 1 thư viện có sẵn (ví dụ Documents). Từ lần sao lưu sau, thư mục đó sẽ được sao lưu cùng.",
+        "Khôi phục file đã xóa nhầm hoặc sửa hỏng: mở File Explorer, vào đúng thư mục từng chứa file đó. Chuột phải vào khoảng trống trong thư mục (hoặc chuột phải vào tên thư mục), chọn Restore previous versions. Ở cửa sổ hiện ra, bấm vào tab Previous Versions, chọn 1 phiên bản theo ngày giờ — ví dụ file bị xóa hôm nay thì chọn phiên bản của hôm qua, lúc file còn nguyên. Bấm Restore để đưa file về chỗ cũ. Nếu sợ ghi đè lên bản hiện tại, bấm vào mũi tên nhỏ cạnh nút Restore rồi chọn Restore to... và chọn 1 thư mục khác, ví dụ Desktop.",
+        "Test lại cho chắc trước khi tin tưởng hoàn toàn: tạo 1 file thử tên test.txt trong thư mục Documents, gõ vài dòng chữ vào rồi lưu lại. Bấm Run now trong cửa sổ File History để sao lưu ngay. Xóa file test.txt đi, rồi làm lại bước khôi phục ở trên — nếu file hiện lại đúng nội dung bạn vừa gõ thì File History đang chạy tốt trên máy bạn, lần sau lỡ xóa file thật cứ làm y như vậy.",
+        "Đổi ổ sao lưu hoặc xem lại lịch sử khi cần: nếu ổ cứng ngoài cũ đầy hoặc hỏng, cắm ổ mới vào, mở lại cửa sổ File History rồi bấm Select drive để chọn ổ mới, bấm OK là xong. Muốn xem toàn bộ các phiên bản đã sao lưu, bấm Restore personal files ở cột bên trái của cửa sổ File History, rồi dùng 2 nút mũi tên trái/phải ở cuối cửa sổ để lật qua từng thời điểm sao lưu."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "file history",
+        "sao luu file",
+        "windows 11",
+        "khoi phuc file",
+        "sao luu tu dong",
+        "o cung ngoai",
+        "pc",
+        "meo pc"
+      ],
+      "title": "PC Windows 11: bật File History để tự động sao lưu file — lỡ xóa nhầm hay ổ lỗi vẫn khôi phục được bản cũ",
+      "id": 161,
+      "img": "assets/pc-file-history-sao-luu.jpg"
     }
   ],
   "subs": {
