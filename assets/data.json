@@ -5005,6 +5005,37 @@
       "title": "PC Windows 11: bật File History để tự động sao lưu file — lỡ xóa nhầm hay ổ lỗi vẫn khôi phục được bản cũ",
       "id": 161,
       "img": "assets/pc-file-history-sao-luu.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bật Phụ đề trực tiếp để mọi video, podcast, cuộc gọi trên điện thoại Android đều hiện chữ chạy theo lời nói — xem video nơi đông người, nghe gọi khi tai nghe hết pin vẫn hiểu rõ từng câu.",
+      "mins": 3,
+      "note": "Nếu trong Cài đặt không có mục Phụ đề trực tiếp thì máy bạn chưa được hãng trang bị tính năng này — đây không phải lỗi phần cứng, không cần mang ra tiệm sửa. Hãy cập nhật Android lên bản mới nhất (Cài đặt > Hệ thống > Cập nhật hệ thống) rồi kiểm tra lại. Hướng dẫn từng bước chính thức của Google: https://support.google.com/accessibility/android/answer/9350862",
+      "steps": [
+        "Nhận biết khi nào cần dùng: bạn xem video, nghe tin nhắn thoại hay nghe gọi mà không bật được loa — ở chỗ đông người, buổi tối sợ làm phiền người khác, hoặc tai nghe hết pin. Phụ đề trực tiếp tự tạo chữ chạy theo lời nói trong mọi âm thanh phát trên máy: video, podcast, cuộc gọi thường, gọi video và tin nhắn thoại.",
+        "Kiểm tra máy có hỗ trợ không: tính năng có trên Pixel 2, Pixel 3 trở lên (tiếng Anh); Pixel 4, Pixel 5 và một số máy Android khác (tiếng Anh, Pháp, Đức, Ý, Nhật, Hindi, Tây Ban Nha); Pixel 6 trở lên và một số máy Android 14 trở lên hỗ trợ thêm cả tiếng Việt. Mở Cài đặt, gõ vào ô tìm kiếm chữ \"Phụ đề trực tiếp\" — nếu không thấy mục này thì hãng máy của bạn chưa trang bị tính năng, đó không phải lỗi hỏng. Lần đầu bật, máy cần kết nối Wi-Fi để tải gói ngôn ngữ mặc định về.",
+        "Bật nhanh bằng nút âm lượng: bấm nút Tăng âm lượng hoặc Giảm âm lượng một lần, thanh âm lượng hiện ra. Bên dưới thanh âm lượng, bấm vào nút \"Thêm\" (biểu tượng 3 chấm hoặc chữ More), gạt bật công tắc \"Phụ đề trực tiếp\" (Live Caption), rồi bấm \"Xong\" (Done). Từ lúc này, cứ có tiếng nói trong video hay cuộc gọi là chữ chạy hiện ngay trên màn hình.",
+        "Bật qua Cài đặt nếu cách trên không được: mở Cài đặt, gõ \"Phụ đề trực tiếp\" vào ô tìm kiếm ở đầu màn hình rồi bấm vào kết quả, gạt bật công tắc. Hoặc vào Cài đặt > Trợ năng (Accessibility) > Phụ đề trực tiếp rồi gạt bật. Mọi phụ đề đều được xử lý ngay trên máy của bạn, không lưu lại và không gửi đi đâu.",
+        "Tùy chỉnh cho dễ đọc: vào Cài đặt > Trợ năng > Phụ đề trực tiếp, bấm \"Phụ đề biểu cảm\" (Expressive captions) để bật — máy sẽ hiện thêm tông giọng và âm thanh xung quanh như tiếng cười, tiếng vỗ tay, tiếng nhạc (có trên Android 14 trở lên với tiếng Anh Mỹ; Android 15 thêm 10 nhãn như hắng giọng, huýt sáo, thì thầm). Trong cùng màn hình này bạn có thể bấm \"Thêm kiểu chữ cho phụ đề\" để chữ đậm khi người nói nhấn mạnh, và bật \"Hiển thị nhãn âm thanh\" để thấy ghi chú [tiếng cười], [nhạc].",
+        "Di chuyển và tắt khung phụ đề: khung chữ mặc định nằm ở phía dưới màn hình. Muốn dời chỗ, chạm giữ khung phụ đề rồi kéo lên hoặc kéo xuống vị trí khác. Muốn xem nhiều dòng hơn, chạm đúp vào khung để mở rộng từ 2 dòng lên nhiều dòng. Muốn tắt nhanh, kéo khung phụ đề xuống khỏi mép dưới màn hình là xong, không cần vào lại Cài đặt.",
+        "Dùng cho cuộc gọi: bật Phụ đề trực tiếp trước khi nghe hoặc gọi, lời của người bên kia sẽ hiện thành chữ ngay trong lúc gọi. Nếu bạn đang ở chỗ ồn và không nói được, bấm vào khung phụ đề rồi gõ câu trả lời — máy sẽ đọc câu bạn gõ cho người bên kia nghe. Tính năng này dùng được cho cả cuộc gọi thường và gọi video.",
+        "Test lại: mở một video YouTube hoặc TikTok, tắt loa hẳn, xem chữ có chạy khớp với lời nói trong video không. Thử bật một tin nhắn thoại trong Zalo hoặc Messenger để kiểm tra phụ đề có hiện không. Nếu chữ chạy chậm hoặc sai nhiều, vào Cài đặt > Trợ năng > Phụ đề trực tiếp kiểm tra lại ngôn ngữ đã tải, và kết nối Wi-Fi để máy tải đủ gói ngôn ngữ."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "phu-de-truc-tiep",
+        "live-caption",
+        "android",
+        "tro-nang",
+        "phu-de",
+        "video",
+        "cuoc-goi"
+      ],
+      "title": "Điện thoại Android: bật Phụ đề trực tiếp (Live Caption) — xem video, nghe gọi đều có chữ chạy, khỏi cần bật loa",
+      "id": 162,
+      "img": "assets/dien-thoai-phu-de-truc-tiep-live-caption.jpg"
     }
   ],
   "subs": {
