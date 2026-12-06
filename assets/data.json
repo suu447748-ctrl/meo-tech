@@ -4938,6 +4938,41 @@
       "title": "Điện thoại Android: dọn bộ nhớ đầy bằng Files by Google — xóa file rác, file trùng, ảnh mờ trong vài phút, khỏi cài app lạ",
       "id": 159,
       "img": "assets/dien-thoai-don-bo-nho-files-by-google.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Chỉ mất 30 giây trong Cài đặt > Cá nhân hóa > Màu sắc: chọn Tối ở mục Chọn chế độ của bạn là Start, thanh tác vụ và File Explorer chuyển sang nền tối ngay, không cần khởi động lại máy.",
+      "mins": 3,
+      "note": "Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/article/d26ef4d6-819a-581c-1581-493cfcc005fe — trang 'Personalize your Colors in Windows' xác nhận đúng các bước Cá nhân hóa > Màu sắc > Chọn chế độ của bạn và cách chọn màu nhấn. Lưu ý: Windows 11 không có sẵn tính năng hẹn giờ tự đổi chế độ tối theo giờ; nếu bạn muốn máy tự tối vào buổi tối và sáng lại vào ban ngày, hãy cài PowerToys miễn phí của Microsoft, mở PowerToys Settings > Light Switch > bật Enable Light Switch rồi chọn Schedule Mode là Sunset to Sunrise hoặc Fixed hours. Nếu mục Chọn chế độ của bạn bị mờ hoặc bấm chọn mà màn hình không đổi, hãy vào Cài đặt > Windows Update > Kiểm tra cập nhật, cập nhật Windows rồi thử lại; nếu vẫn không được mới cần mang máy ra tiệm để kỹ thuật viên kiểm tra.",
+      "steps": [
+        "Nhận biết: bạn hay làm việc buổi tối, màn hình trắng sáng làm bạn chói mắt, mỏi mắt hoặc khó ngủ sau khi dùng máy. Đó là lúc nên bật chế độ tối (Dark mode) của Windows 11 — toàn bộ Start, thanh tác vụ, Cài đặt và File Explorer chuyển sang nền tối, chữ sáng, dịu mắt hơn hẳn.",
+        "Bước 1 — Mở Cài đặt: bấm tổ hợp phím Win + I. Hoặc bấm nút Start rồi bấm biểu tượng bánh răng Cài đặt (Settings) trong menu Start.",
+        "Bước 2 — Vào trang Màu sắc: ở cột bên trái của cửa sổ Cài đặt, chọn Cá nhân hóa (Personalization), rồi chọn Màu sắc (Colors) ở khung bên phải.",
+        "Bước 3 — Bật chế độ tối: tại mục Chọn chế độ của bạn (Choose your mode), bấm vào danh sách đang hiển thị Sáng (Light) rồi chọn Tối (Dark). Ngay lập tức cửa sổ Cài đặt, menu Start, thanh tác vụ và File Explorer chuyển sang nền tối — không cần bấm Lưu, không cần khởi động lại máy.",
+        "Bước 4 — Muốn thanh tác vụ tối nhưng ứng dụng sáng (hoặc ngược lại): ở cùng mục Chọn chế độ của bạn, chọn Tùy chỉnh (Custom). Hai mục mới hiện ra: Chọn chế độ Windows mặc định (quyết định Start, thanh tác vụ) và Chọn chế độ ứng dụng mặc định (quyết định Cài đặt, File Explorer và ứng dụng theo hệ thống) — bạn đặt riêng từng mục là Tối hoặc Sáng tùy ý.",
+        "Bước 5 — Chọn màu nhấn cho hợp mắt: vẫn ở trang Màu sắc, kéo xuống mục Màu nhấn (Accent color). Chọn Tự động để Windows tự lấy màu theo hình nền của bạn, hoặc chọn Thủ công rồi bấm 1 màu trong bảng Windows colors. Muốn màu riêng, bấm Xem màu sắc (View colors) để nhập mã màu theo ý bạn.",
+        "Bước 6 — Tô màu nhấn lên thanh tác vụ: ngay dưới mục Màu nhấn, gạt công tắc Hiển thị màu nhấn trên Start và thanh tác vụ sang Bật. Lưu ý: công tắc này chỉ bật được khi chế độ Windows của bạn đang là Tối hoặc Tùy chỉnh, ở chế độ Sáng thì nó bị mờ và không bấm được.",
+        "Bước 7 — Bật/tắt hiệu ứng trong suốt: cùng trang Màu sắc, tìm mục Hiệu ứng trong suốt (Transparency effects). Nếu máy bạn hơi yếu, gạt sang Tắt để cửa sổ bớt hiệu ứng mờ, máy chạy nhẹ hơn.",
+        "Bước 8 — Cách nhanh khác bằng Chủ đề: vào Cài đặt > Cá nhân hóa > Chủ đề (Themes), bấm vào hình thu nhỏ Windows (tối) trong hàng Chủ đề hiện tại. Một cú bấm là cả chế độ tối lẫn hình nền tối được áp dụng cùng lúc.",
+        "Bước 9 — Kiểm tra lại: bấm nút Start rồi mở File Explorer (bấm Win + E). Nếu nền đã tối, chữ sáng rõ thì bạn đã bật thành công. Thử mở thêm 1–2 ứng dụng quen thuộc để xem ứng dụng nào đã theo chế độ tối, ứng dụng nào chưa.",
+        "Bước 10 — Ứng dụng vẫn sáng thì chỉnh riêng trong app: Microsoft lưu ý không phải ứng dụng nào cũng theo chế độ của Windows. Ví dụ Microsoft Edge: bấm dấu ba chấm (...) góc phải trên > Cài đặt > Giao diện > chọn Tối. Các ứng dụng khác bạn cũng tìm mục Giao diện hoặc Chủ đề trong phần Cài đặt của chính ứng dụng đó.",
+        "Muốn quay lại chế độ sáng: lặp lại bước 2–3, ở mục Chọn chế độ của bạn chọn Sáng (Light) là xong."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "che do toi",
+        "dark mode",
+        "windows 11",
+        "laptop",
+        "ca nhan hoa",
+        "man hinh",
+        "moi mat"
+      ],
+      "title": "Laptop Windows 11: bật chế độ tối (Dark mode) — màn hình dịu mắt khi làm việc ban đêm, đỡ mỏi mắt",
+      "id": 160,
+      "img": "assets/laptop-che-do-toi-dark-mode.jpg"
     }
   ],
   "subs": {
