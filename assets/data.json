@@ -5068,6 +5068,38 @@
       "title": "OPPO A94 5G nhiệt độ pin bất thường: gỡ linh kiện rồi thay trở 47K theo ảnh",
       "id": 163,
       "img": "assets/oppo-a94-5g-nhiet-do-pin-go-linh-kien-thay-tro-47k.jpg"
+    },
+    {
+      "brand": "Apple",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "iPhone 14 / 14 Plus lỗi loa trong khi nghe gọi: kiểm tra giá trị 3 tụ điện tại socket loa trong, nếu sai khác nhiều so với main mẫu thì thay thế, đặc biệt là tụ điện tăng áp hay lỗi.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài sửa phần cứng theo sơ đồ thật, dành cho thợ sửa chữa. Đo và thay tụ điện trên main iPhone cần dụng cụ chuyên dụng và kinh nghiệm sửa main, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: iPhone 14 / 14 Plus nghe gọi bằng loa trong bị rè, nghe nhỏ, lúc được lúc mất, hoặc mất hẳn tiếng loa trong trong khi loa ngoài vẫn phát bình thường.",
+        "Thử bước đơn giản trước: khởi động lại máy, vệ sinh nhẹ lưới loa thoại ở cạnh trên máy, kiểm tra xem máy có đang kết nối tai nghe Bluetooth hay AirPods không, thử gọi lại. Nếu loa trong vẫn lỗi thì vấn đề nằm ở phần cứng trên main.",
+        "Tháo máy, ngắt pin trước khi chạm vào main. Kiểm tra socket loa trong và cáp loa thoại: xem socket có lỏng, oxy hóa hay đứt cáp không, vệ sinh sạch điểm tiếp xúc trước khi đo kiểm.",
+        "Vị trí trong ảnh: khu vực socket loa trong trên main iPhone 14 / 14 Plus, gồm tụ điện tăng áp được khoanh đỏ ở phía trên và 3 tụ điện được khoanh đỏ ở phía dưới, cạnh chip 3BS0S37 / 3C6C337.",
+        "Kiểm tra 3 tụ điện theo ảnh: đo giá trị của 3 tụ điện được khoanh đỏ tại socket loa trong, so sánh với main mẫu. Nếu giá trị sai khác nhiều so với main mẫu thì thay thế chúng.",
+        "Kiểm tra tụ điện tăng áp: tụ điện tăng áp trong ảnh là linh kiện thường hay lỗi gây ra lỗi loa trong. Đo kiểm và thay thế tụ này nếu giá trị của nó bất thường.",
+        "Lắp pin lại, test loa trong trước khi ráp máy: gọi thử, nghe xem tiếng loa trong đã rõ, đủ lớn và ổn định chưa. Test thêm vài cuộc gọi để chắc lỗi không quay lại.",
+        "Nếu đã thay tụ mà loa trong vẫn lỗi, mang máy ra tiệm để đo tiếp đường loa trong trên main, kiểm tra socket và chip âm thanh."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "iphone 14",
+        "iphone 14 plus",
+        "loa trong",
+        "tu dien",
+        "tu tang ap",
+        "socket loa",
+        "main"
+      ],
+      "title": "iPhone 14 / 14 Plus lỗi loa trong: kiểm tra và thay tụ điện tăng áp theo ảnh",
+      "id": 164,
+      "img": "assets/iphone-14-plus-loi-loa-trong-thay-tu-tang-ap.jpg"
     }
   ],
   "subs": {
