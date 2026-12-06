@@ -5036,6 +5036,38 @@
       "title": "Điện thoại Android: bật Phụ đề trực tiếp (Live Caption) — xem video, nghe gọi đều có chữ chạy, khỏi cần bật loa",
       "id": 162,
       "img": "assets/dien-thoai-phu-de-truc-tiep-live-caption.jpg"
+    },
+    {
+      "brand": "OPPO",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "OPPO A94 5G sạc báo nhiệt độ pin bất thường dù máy không nóng thật: gỡ linh kiện được khoanh rồi thay điện trở 47K trên main, theo đúng 2 bước ghi trong ảnh.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài sửa phần cứng theo ảnh thật, dành cho thợ sửa chữa. Gỡ và thay linh kiện trên main cần dụng cụ khò hàn chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: OPPO A94 5G cắm sạc báo nhiệt độ pin bất thường, sạc chập chờn hoặc không vào pin dù máy không nóng thật khi sờ vào.",
+        "Thử bước đơn giản trước: để máy nguội, gỡ ốp lưng, đổi sạc và cáp khác, vệ sinh sạch chân sạc, khởi động lại máy. Nếu vẫn báo nhiệt độ pin bất thường thì lỗi nằm trên main.",
+        "Tháo máy, ngắt pin trước khi chạm vào main. Kiểm tra sơ bộ: xem main có dấu hiệu chạm chập, linh kiện cháy, hay vết nước quanh khu vực chip MediaTek MT6833 và đường nhiệt pin không.",
+        "Vị trí trong ảnh: main OPPO A94 5G với chip lớn MediaTek MT6833 ở phía trên. Hai linh kiện cần xử lý nằm ở cụm linh kiện phía dưới tấm chắn kim loại dài: linh kiện khoanh đỏ bên trái và điện trở 47K khoanh đỏ bên phải.",
+        "Bước 1 theo ảnh — gỡ bỏ: gỡ linh kiện được khoanh đỏ bên trái ra khỏi main, vệ sinh sạch chân hàn.",
+        "Bước 2 theo ảnh — thay trở 47K: thay điện trở 47K được khoanh đỏ bên phải bằng điện trở 47K cùng loại, hàn chắc chân đúng vị trí.",
+        "Lắp pin lại, cắm sạc test trước khi ráp máy: máy phải nhận sạc bình thường, không còn báo nhiệt độ pin bất thường, sạc lên pin ổn định. Test thêm một lúc để chắc lỗi không quay lại.",
+        "Nếu đã gỡ linh kiện và thay trở 47K mà máy vẫn báo nhiệt độ pin bất thường, mang máy ra tiệm để đo đường nhiệt pin trên main, kiểm tra tiếp khu vực chip MT6833."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "oppo",
+        "a94 5g",
+        "nhiet do pin",
+        "bao nhiet",
+        "tro 47k",
+        "mt6833",
+        "main"
+      ],
+      "title": "OPPO A94 5G nhiệt độ pin bất thường: gỡ linh kiện rồi thay trở 47K theo ảnh",
+      "id": 163,
+      "img": "assets/oppo-a94-5g-nhiet-do-pin-go-linh-kien-thay-tro-47k.jpg"
     }
   ],
   "subs": {
