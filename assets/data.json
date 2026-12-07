@@ -5251,6 +5251,39 @@
       "title": "Realme 13 5G mất hiển thị: đo linh kiện được khoanh, sai thì thay",
       "id": 169,
       "img": "assets/realme-13-5g-mat-hien-thi-do-linh-kien.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Chỉ cần vài thao tác trong Google Maps là người thân thấy được vị trí, giờ đến và mức pin của bạn theo thời gian thực — kèm cách dừng chia sẻ khi không cần nữa.",
+      "mins": 4,
+      "note": "Chỉ chia sẻ vị trí cho người bạn thật sự tin tưởng, vì người nhận thấy cả vị trí gần nhất, mức pin và trạng thái sạc của bạn. Luôn đặt thời gian ngắn nhất đủ dùng (ví dụ 1 giờ cho một chuyến đi), và nhớ bấm Dừng khi đã về tới nơi. Nếu có người lạ gửi yêu cầu xin vị trí của bạn trong Maps mà bạn không muốn chia sẻ, bạn bấm Không để từ chối, hoặc bấm Chặn để người đó không xin lại được nữa.",
+      "steps": [
+        "Nhận biết khi nào cần dùng: bạn đi đường xa, đi chơi về khuya, đi công tác lạ đường hoặc cha mẹ muốn biết con đã về tới đâu — thay vì nhắn tin hỏi liên tục, bạn chia sẻ vị trí trực tiếp 1 lần, người nhà tự mở Maps lên xem. Trước khi làm, bạn cần: đã đăng nhập tài khoản Google trong app Google Maps, đã lưu địa chỉ Gmail của người thân vào Danh bạ Google (người nhận cũng cần có tài khoản Gmail), và máy đang có mạng.",
+        "Bật vị trí cho Maps trước: vào Cài đặt > Vị trí, gạt công tắc Vị trí sang Bật. Sau đó vào Cài đặt > Vị trí > Quyền truy cập vị trí của ứng dụng > Google Maps, chọn Luôn cho phép và để Vị trí chính xác ở trạng thái Bật — như vậy vị trí của bạn mới cập nhật liên tục ngay cả khi bạn không mở app.",
+        "Mở app Google Maps, bấm vào ảnh đại diện (hoặc chữ cái đầu tên bạn) ở góc phải trên màn hình, rồi bấm Chia sẻ vị trí. Ở màn hình hiện ra, bấm Chia sẻ mới (New share).",
+        "Chọn thời gian chia sẻ: dùng nút dấu cộng (+) và dấu trừ (−) để đặt thời gian, từ 15 phút đến tối đa 1 ngày. Nếu chia sẻ cho người thân trong nhà và muốn để lâu dài, bạn chọn dòng Cho đến khi bạn tắt tính năng này (Until you turn this off) — nhớ là chọn mục này thì bạn phải tự tắt tay khi không cần nữa.",
+        "Chọn người nhận: bấm vào hồ sơ của người thân trong danh sách gợi ý (nếu máy hỏi, bạn bấm Cho phép để Maps được truy cập danh bạ), rồi bấm nút Chia sẻ. Người nhận sẽ thấy tên, ảnh đại diện, vị trí gần nhất, mức pin và máy của bạn có đang sạc không; nếu họ bật thông báo vị trí thì còn thấy cả giờ bạn đến hoặc rời khỏi một địa điểm.",
+        "Nếu người nhận không có tài khoản Google: ở màn hình Chia sẻ mới, bạn bấm Sao chép vào bảng tạm (Copy to clipboard), rồi dán đường link đó vào Zalo hoặc tin nhắn SMS gửi cho họ. Lưu ý: link kiểu này chỉ dùng được tối đa 24 giờ rồi tự hết hạn, và không chia sẻ dài hạn được như cách chọn người ở bước trên.",
+        "Chia sẻ giờ đến khi đang đi đường: bạn nhập điểm đến vào ô tìm kiếm, bấm Chỉ đường rồi bấm Bắt đầu để chạy điều hướng. Sau đó vuốt lên trên thẻ thông tin ở dưới màn hình, bấm Chia sẻ tiến trình chuyến đi, chọn người rồi bấm Chia sẻ — người nhận sẽ thấy cả điểm đến, giờ đến dự kiến và vị trí hiện tại của bạn. Khi bạn tới nơi hoặc dừng điều hướng thì máy tự ngừng chia sẻ; muốn dừng sớm thì vuốt lên thẻ thông tin rồi bấm Dừng chia sẻ.",
+        "Test lại: nhờ người thân mở Google Maps trên máy họ, bấm ảnh đại diện > Chia sẻ vị trí — nếu thấy tên và chấm vị trí của bạn đang di chuyển đúng đường bạn đang đi thì đã thành công. Nếu họ không thấy, bạn kiểm tra lại 3 thứ: vị trí máy bạn đã bật chưa, Maps đã được cấp quyền Luôn cho phép chưa, và máy bạn còn mạng không.",
+        "Dừng chia sẻ khi không cần nữa: mở Google Maps, bấm ảnh đại diện > Chia sẻ vị trí, bấm vào tên người đó rồi bấm Dừng. Muốn tắt hết một lượt cho mọi người, bạn vào Cài đặt > Vị trí > Dịch vụ vị trí > Chia sẻ vị trí của Google rồi tắt công tắc Sử dụng tính năng Chia sẻ vị trí.",
+        "Hướng dẫn từng bước chính thức của Google: https://support.google.com/maps/answer/7300880 (trang Share your real-time location with others in Google Maps) và trang quản lý cài đặt: https://support.google.com/maps/answer/7326816"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "chia se vi tri",
+        "google maps",
+        "dinh vi",
+        "vi tri truc tiep",
+        "android",
+        "gia dinh",
+        "an toan"
+      ],
+      "title": "Điện thoại Android: chia sẻ vị trí trực tiếp cho người thân bằng Google Maps — đi xa người nhà vẫn biết bạn đang ở đâu",
+      "id": 170,
+      "img": "assets/dien-thoai-chia-se-vi-tri-google-maps.jpg"
     }
   ],
   "subs": {
