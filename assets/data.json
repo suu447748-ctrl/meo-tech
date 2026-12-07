@@ -5100,6 +5100,39 @@
       "title": "iPhone 14 / 14 Plus lỗi loa trong: kiểm tra và thay tụ điện tăng áp theo ảnh",
       "id": 164,
       "img": "assets/iphone-14-plus-loi-loa-trong-thay-tu-tang-ap.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Laptop đang vào mạng là có thể phát Wi-Fi cho điện thoại, máy tính bảng dùng chung: chỉ cần bật Điểm phát sóng di động trong Cài đặt, đặt tên và mật khẩu rồi kết nối như Wi-Fi bình thường.",
+      "mins": 4,
+      "note": "Lưu ý: nếu bạn chia sẻ mạng di động 4G/5G của laptop thì sẽ tốn dữ liệu gói cước. Tối đa 8 thiết bị cùng kết nối một lúc. Nếu điểm phát sóng tự tắt sau một lúc không có thiết bị nào kết nối, đó là mục Tiết kiệm điện trong cùng trang Điểm phát sóng di động — tắt mục này đi nếu bạn muốn giữ sóng luôn bật. Nếu điện thoại không thấy tên mạng, đổi băng tần sang 2.4 GHz ở bước 6 rồi thử lại. Mang laptop ra tiệm khi: công tắc Điểm phát sóng di động bị mờ không gạt được dù đã cập nhật Windows, hoặc laptop bắt Wi-Fi bình thường nhưng bật điểm phát sóng lên là mất mạng. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/windows/use-your-pc-as-a-mobile-hotspot-c89b0fad-72d5-41e8-f7ea-406ad9036b85",
+      "steps": [
+        "Kiểm tra trước: laptop phải đang vào mạng — hoặc đang bắt Wi-Fi, hoặc đang cắm dây mạng. Bấm tổ hợp phím Win + I để mở Cài đặt.",
+        "Trong Cài đặt, chọn Mạng & Internet ở cột bên trái, rồi chọn Điểm phát sóng di động (Mobile hotspot). Muốn mở nhanh, bấm Win + R, gõ ms-settings:network-mobilehotspot rồi bấm Enter.",
+        "Ở mục Chia sẻ kết nối internet của tôi từ, chọn đúng nguồn mạng đang dùng: chọn Wi-Fi nếu laptop đang bắt Wi-Fi nhà bạn, chọn Ethernet nếu laptop đang cắm dây mạng.",
+        "Ở mục Chia sẻ qua, chọn Wi-Fi. Đây là lựa chọn mặc định và nhanh hơn Bluetooth — chỉ chọn Bluetooth khi thiết bị cần kết nối không có Wi-Fi.",
+        "Đổi tên mạng và mật khẩu cho dễ nhớ: kéo xuống mục Thuộc tính (Properties), bấm nút Chỉnh sửa (Edit), gõ tên mạng mới vào ô Tên mạng, gõ mật khẩu mới vào ô Mật khẩu mạng (ít nhất 8 ký tự), rồi bấm Lưu (Save).",
+        "Chọn băng tần trong cùng hộp thoại Chỉnh sửa: chọn 2.4 GHz nếu điện thoại cũ không thấy tên mạng (băng tần này sóng xa hơn, tương thích rộng hơn), chọn 5 GHz nếu muốn tốc độ cao hơn và thiết bị ở gần laptop.",
+        "Gạt công tắc Điểm phát sóng di động ở đầu trang sang Bật. Tên mạng và mật khẩu hiện trong mục Thuộc tính, kèm mã QR để quét.",
+        "Trên điện thoại cần dùng mạng: mở Cài đặt > Wi-Fi, tìm đúng tên mạng vừa tạo, bấm vào, nhập mật khẩu rồi bấm Kết nối — hoặc mở camera quét mã QR hiển thị trên laptop để vào mạng ngay, khỏi gõ mật khẩu.",
+        "Test lại: trên điện thoại mở trình duyệt vào thử một trang web bất kỳ. Vào được là xong. Nếu điện thoại báo đã kết nối mà không vào được mạng, kiểm tra lại xem laptop còn mạng không, rồi tắt công tắc Điểm phát sóng di động và bật lại.",
+        "Tắt nhanh khi không dùng nữa: bấm Win + A để mở Cài đặt nhanh, bấm ô Điểm phát sóng di động để tắt; hoặc quay lại trang Cài đặt > Mạng & Internet > Điểm phát sóng di động và gạt công tắc về Tắt."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "phat wifi",
+        "diem phat song",
+        "mobile hotspot",
+        "chia se mang",
+        "wifi",
+        "windows 11",
+        "laptop"
+      ],
+      "title": "Laptop Windows 11: phát Wi-Fi từ laptop bằng Điểm phát sóng di động — chia sẻ mạng cho điện thoại, khỏi cần router",
+      "id": 165,
+      "img": "assets/laptop-phat-wifi-diem-phat-song-di-dong.jpg"
     }
   ],
   "subs": {
