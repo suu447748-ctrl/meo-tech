@@ -5164,6 +5164,35 @@
       "title": "PC Windows 11: chữ nhỏ khó đọc, mắt kém — phóng to màn hình bằng Kính lúp (Magnifier), khỏi cài thêm phần mềm",
       "id": 166,
       "img": "assets/pc-kinh-lup-phong-to-man-hinh.jpg"
+    },
+    {
+      "brand": "Xiaomi",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Redmi Note 14 5G gắn SIM lúc nhận lúc không, máy nóng lên thì không nhận luôn: thay linh kiện nhỏ được khoanh đỏ cạnh chip MediaTek trên main theo ảnh.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài sửa phần cứng theo ảnh thật, dành cho thợ sửa chữa. Thay linh kiện trên main cần dụng cụ khò hàn chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: Redmi Note 14 5G gắn SIM lúc nhận lúc không, sóng chập chờn; khi máy nóng lên thì SIM không nhận luôn, máy báo không có SIM dù SIM vẫn gắn trong máy.",
+        "Thử bước đơn giản trước: tháo SIM ra lau nhẹ mặt tiếp xúc rồi gắn lại cho đúng chiều, thử một SIM khác mà bạn biết là còn hoạt động, thử SIM ở khe còn lại, khởi động lại máy. Nếu máy vẫn lúc nhận lúc không thì lỗi nằm trên main.",
+        "Tháo máy, ngắt pin trước khi chạm vào main. Kiểm tra sơ bộ: xem khay SIM có cong, gãy chân tiếp xúc không, socket SIM có lỏng hay oxy hóa không, main có dấu hiệu chạm chập hay vết nước quanh khu vực chip không.",
+        "Vị trí trong ảnh: linh kiện nhỏ được khoanh đỏ nằm trong hàng linh kiện dọc theo cạnh trái của chip MediaTek lớn trên main, ngay dưới dòng chữ đỏ trong ảnh. Đây là linh kiện cần thay theo hướng dẫn trong ảnh.",
+        "Thay linh kiện được khoanh đỏ: gỡ linh kiện cũ ra, vệ sinh chân hàn, thay linh kiện cùng loại vào đúng vị trí, hàn chắc chân.",
+        "Lắp pin lại, gắn SIM test trước khi ráp máy: máy phải nhận SIM ổn định, hiện sóng và gọi được. Test thêm lúc máy nóng lên để chắc lỗi lúc nhận lúc không không quay lại.",
+        "Nếu thay linh kiện mà máy vẫn lúc nhận lúc không, mang máy ra tiệm để đo đường SIM trên main, kiểm tra tiếp socket SIM và khu vực chip."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "redmi note 14 5g",
+        "sim luc nhan luc khong",
+        "khong nhan sim",
+        "mat song",
+        "main"
+      ],
+      "title": "Redmi Note 14 5G SIM lúc nhận lúc không, máy nóng thì không nhận luôn: thay linh kiện được khoanh",
+      "id": 167,
+      "img": "assets/redmi-note-14-5g-sim-luc-nhan-luc-khong-thay-linh-kien.jpg"
     }
   ],
   "subs": {
