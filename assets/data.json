@@ -5133,6 +5133,37 @@
       "title": "Laptop Windows 11: phát Wi-Fi từ laptop bằng Điểm phát sóng di động — chia sẻ mạng cho điện thoại, khỏi cần router",
       "id": 165,
       "img": "assets/laptop-phat-wifi-diem-phat-song-di-dong.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Chữ trên màn hình PC nhỏ quá, đọc lâu mỏi mắt? Windows 11 có sẵn Kính lúp (Magnifier): bấm phím Windows + dấu cộng là phóng to ngay, không cần cài thêm phần mềm.",
+      "mins": 4,
+      "note": "Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-us/kb/4028566 — trang này xác nhận các phím tắt Windows + dấu cộng/trừ/Esc và đường dẫn Cài đặt > Trợ năng > Cỡ chữ. Mang máy ra tiệm nếu chữ vẫn mờ, nhòe dù đã phóng to, hoặc màn hình có điểm chết, sọc, nhấp nháy — đó là lỗi phần cứng màn hình, không sửa được bằng cài đặt.",
+      "steps": [
+        "Nhận biết: chữ trên màn hình nhỏ, bạn phải ghé sát mới đọc được, đọc lâu thì mỏi mắt, nhức đầu. Trước hết loại trừ lỗi màn hình mờ do sai độ phân giải: bấm Start > Cài đặt > Hệ thống > Màn hình, kiểm tra mục Độ phân giải màn hình phải đang để ở mức Khuyến nghị. Nếu độ phân giải đã đúng mà chữ vẫn nhỏ thì dùng Kính lúp theo các bước dưới đây.",
+        "Phóng to ngay bằng phím tắt: bấm phím Windows + dấu cộng (+). Mỗi lần bấm, màn hình phóng thêm 100% theo mặc định. Muốn thu nhỏ lại thì bấm Windows + dấu trừ (-). Muốn tắt hẳn Kính lúp thì bấm Windows + Esc.",
+        "Đổi kiểu phóng cho hợp việc đang làm: bấm Ctrl + Alt + M để chuyển giữa 3 chế độ — Toàn màn hình (phóng cả màn hình), Ống kính (chỉ phóng vùng quanh con trỏ chuột, phần còn lại giữ nguyên) và Gắn (phần phóng to nằm cố định thành một dải trên màn hình). Khi đang ở chế độ Ống kính, bấm Ctrl + Alt + R để đổi kích cỡ của ống kính.",
+        "Chỉnh mức phóng từng nấc nhỏ: bấm Windows + Ctrl + M để mở Cài đặt Kính lúp, mở mục Mức thu phóng rồi chọn mức tăng nhỏ hơn (ví dụ 25% hoặc 50%) thay vì 100% mặc định, để mỗi lần bấm phím Windows + dấu cộng chỉ phóng thêm một chút, không bị nhảy quá to. Trong cùng trang này bạn có thể bật thêm Đảo ngược màu nếu nền trắng làm chói mắt.",
+        "Nghe máy đọc văn bản thành tiếng (Windows 11 bản 22H2 trở lên): mở Kính lúp rồi bấm Ctrl + Alt + Enter để máy bắt đầu đọc đoạn chữ đang hiển thị trên màn hình. Bấm Ctrl + Alt + K để đọc câu tiếp theo, Ctrl + Alt + H để đọc lại câu trước. Bấm phím bất kỳ để dừng đọc.",
+        "Nếu muốn chữ to luôn thay vì phóng tạm từng lúc: bấm Start > Cài đặt > Trợ năng > Cỡ chữ, kéo thanh trượt sang phải tới mức bạn đọc thoải mái rồi bấm Áp dụng. Muốn cả biểu tượng và cửa sổ to theo thì vào Cài đặt > Hệ thống > Màn hình, ở mục Tỉ lệ chọn 125% hoặc 150%.",
+        "Test lại: mở 1 trang web hoặc 1 file Word bất kỳ, bấm Windows + dấu cộng 2–3 lần rồi di chuột tới đoạn chữ cần đọc — chữ phải to rõ, không bị vỡ. Bấm Windows + Esc để tắt Kính lúp và kiểm tra màn hình trở lại bình thường."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "kinh lup",
+        "magnifier",
+        "phong to man hinh",
+        "chu nho",
+        "windows 11",
+        "tro nang",
+        "doc van ban",
+        "mat kem"
+      ],
+      "title": "PC Windows 11: chữ nhỏ khó đọc, mắt kém — phóng to màn hình bằng Kính lúp (Magnifier), khỏi cài thêm phần mềm",
+      "id": 166,
+      "img": "assets/pc-kinh-lup-phong-to-man-hinh.jpg"
     }
   ],
   "subs": {
