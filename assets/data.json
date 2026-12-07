@@ -5222,6 +5222,35 @@
       "title": "Vivo X70 Pro+ mất cảm ứng: thử thay linh kiện được khoanh",
       "id": 168,
       "img": "assets/vivo-x70-pro-plus-mat-cam-ung-thay-linh-kien.jpg"
+    },
+    {
+      "brand": "Realme",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Realme 13 5G mất hiển thị, màn hình không lên hình: đo linh kiện nhỏ được khoanh đỏ trên main, đo thấy sai thì thay linh kiện đó theo ảnh.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài sửa phần cứng theo ảnh thật, dành cho thợ sửa chữa. Đo và thay linh kiện trên main cần dụng cụ chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: Realme 13 5G bật nguồn máy vẫn rung, vẫn có chuông khi gọi đến nhưng màn hình không lên hình, mất hiển thị hoàn toàn.",
+        "Thử bước đơn giản trước: cắm sạc 30 phút rồi thử bật lại, giữ nút nguồn 10–15 giây để khởi động lại, thử một màn hình tốt khác nếu có. Nếu thay màn tốt mà máy vẫn không lên hình thì lỗi nằm ở đường hiển thị trên main.",
+        "Tháo máy, ngắt pin trước khi chạm vào main. Kiểm tra sơ bộ: xem socket màn hình và cáp màn hình có lỏng, oxy hóa hay đứt không, main có dấu hiệu chạm chập hay vết nước quanh khu vực đường hiển thị không.",
+        "Vị trí trong ảnh: linh kiện nhỏ được khoanh đỏ nằm ở mép phải của khu vực main được che chắn, cạnh chip ghi 0X 5C, phía trên socket màn hình. Đây là linh kiện cần đo theo hướng dẫn trong ảnh.",
+        "Đo linh kiện được khoanh đỏ: dùng đồng hồ đo kiểm tra giá trị của linh kiện này, đối chiếu với main mẫu hoặc giá trị chuẩn. Nếu đo thấy sai thì thay linh kiện cùng loại vào đúng vị trí, hàn chắc chân.",
+        "Lắp pin lại, lắp tạm màn hình test trước khi ráp máy: màn hình phải lên hình ổn định, test thêm cảm ứng, độ sáng và sạc rồi mới ráp kín máy.",
+        "Nếu đo và thay linh kiện mà màn hình vẫn không lên, mang máy ra tiệm để đo tiếp đường hiển thị trên main, kiểm tra socket màn hình và chip hiển thị."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "realme",
+        "realme 13 5g",
+        "mat hien thi",
+        "khong len hinh",
+        "main"
+      ],
+      "title": "Realme 13 5G mất hiển thị: đo linh kiện được khoanh, sai thì thay",
+      "id": 169,
+      "img": "assets/realme-13-5g-mat-hien-thi-do-linh-kien.jpg"
     }
   ],
   "subs": {
