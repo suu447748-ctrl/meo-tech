@@ -5193,6 +5193,35 @@
       "title": "Redmi Note 14 5G SIM lúc nhận lúc không, máy nóng thì không nhận luôn: thay linh kiện được khoanh",
       "id": 167,
       "img": "assets/redmi-note-14-5g-sim-luc-nhan-luc-khong-thay-linh-kien.jpg"
+    },
+    {
+      "brand": "Vivo",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Vivo X70 Pro+ mất cảm ứng, chạm không nhận: thử thay linh kiện nhỏ được khoanh đỏ ở góc dưới phải khu vực main theo ảnh.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài sửa phần cứng theo ảnh thật, dành cho thợ sửa chữa. Thay linh kiện trên main cần dụng cụ khò hàn chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: Vivo X70 Pro+ màn hình vẫn hiển thị bình thường nhưng chạm không nhận, cảm ứng liệt hoàn toàn hoặc liệt một vùng, bấm gì cũng không ăn.",
+        "Thử bước đơn giản trước: khởi động lại máy, gỡ miếng dán cường lực ra rồi thử lại, lau sạch màn hình, thử chạm ở nhiều vị trí khác nhau. Nếu cảm ứng vẫn không nhận thì lỗi nằm ở phần cứng bên trong.",
+        "Tháo máy, ngắt pin trước khi chạm vào main. Kiểm tra sơ bộ: xem socket màn hình và cáp cảm ứng có lỏng, oxy hóa hay đứt không, main có dấu hiệu chạm chập hay vết nước quanh khu vực đường cảm ứng không.",
+        "Vị trí trong ảnh: linh kiện nhỏ được khoanh đỏ nằm ở góc dưới phải của khu vực main được che chắn, phía dưới chip lớn, gần mép dưới của tấm chắn. Đây là linh kiện cần thay thử theo hướng dẫn trong ảnh.",
+        "Thay linh kiện được khoanh đỏ: gỡ linh kiện cũ ra, vệ sinh chân hàn, thay linh kiện cùng loại vào đúng vị trí, hàn chắc chân.",
+        "Lắp pin lại, test cảm ứng trước khi ráp máy: chạm thử khắp màn hình, test kéo, vuốt, gõ bàn phím, mở ứng dụng. Cảm ứng phải nhận đều mọi vị trí mới được ráp kín máy.",
+        "Nếu thay linh kiện mà cảm ứng vẫn không nhận, mang máy ra tiệm để đo đường cảm ứng trên main, kiểm tra tiếp socket màn hình và cáp cảm ứng."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "vivo",
+        "x70 pro plus",
+        "mat cam ung",
+        "liet cam ung",
+        "main"
+      ],
+      "title": "Vivo X70 Pro+ mất cảm ứng: thử thay linh kiện được khoanh",
+      "id": 168,
+      "img": "assets/vivo-x70-pro-plus-mat-cam-ung-thay-linh-kien.jpg"
     }
   ],
   "subs": {
