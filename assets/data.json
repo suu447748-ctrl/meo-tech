@@ -5349,6 +5349,39 @@
       "title": "PC Windows 11: ổ C: sắp đầy — dùng Cleanup recommendations xóa file tạm, file lớn và app không dùng trong vài phút",
       "id": 172,
       "img": "assets/pc-cleanup-recommendations-don-o-cung.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Chỉ cần app Google Drive có sẵn trên máy là bạn quét được giấy tờ, hóa đơn thành file PDF rõ nét, tìm được theo chữ trong file — khỏi cài thêm app scan lạ.",
+      "mins": 4,
+      "note": "Chỉ quét giấy tờ của chính bạn, hoặc khi được người khác nhờ. Đừng quét CMND/CCCD của người khác rồi gửi lung tung, và đừng lưu bản scan giấy tờ tùy thân vào thư mục Drive đang chia sẻ công khai — bạn bấm dấu ba chấm … bên cạnh file > Quản lý quyền truy cập để chắc chắn chỉ mình bạn xem được. Giấy tờ gốc quan trọng như hợp đồng, sổ đỏ vẫn cần giữ bản giấy; bản scan chỉ để nộp online hoặc tra cứu nhanh.",
+      "steps": [
+        "Nhận biết khi nào cần dùng: bạn cần nộp giấy tờ online, lưu hóa đơn, giữ bản sao CMND/CCCD, hợp đồng hay bảng kê thanh toán. Chụp ảnh thường bằng camera hay bị nghiêng, mờ, lóa; Google Drive có sẵn tính năng quét tài liệu, lưu thẳng thành file PDF và có thể tìm kiếm được theo chữ trong file.",
+        "Chuẩn bị trước: cài app Google Drive (mở CH Play, tìm \"Google Drive\", bấm Cài đặt) rồi đăng nhập tài khoản Google của bạn. Kiểm tra dung lượng còn trống: mở Drive, bấm ảnh đại diện ở góc phải trên, bấm Quản lý tài khoản Google > Dung lượng — tài khoản miễn phí có 15 GB dùng chung cho Drive, Gmail và Google Photos.",
+        "Đặt giấy tờ lên mặt phẳng, trên nền tương phản (giấy trắng đặt lên bàn gỗ tối sẽ dễ nhận viền hơn), đủ sáng, vuốt phẳng tờ giấy và tránh để bóng đèn phản chiếu lên mặt giấy.",
+        "Mở app Google Drive, bấm biểu tượng Camera ở góc dưới bên phải màn hình. Nếu máy hỏi quyền, bạn bấm Cho phép để Drive được dùng camera.",
+        "Hướng camera vào tờ giấy: khi Drive nhận ra tài liệu, một đường viền màu xanh dương sẽ hiện quanh tờ giấy — bạn giữ máy yên khoảng 1–2 giây để máy tự chụp. Nếu muốn tự bấm chụp, bạn bấm vào chữ Chụp tự động để chuyển sang Chụp thủ công, rồi bấm nút chụp tròn ở giữa màn hình.",
+        "Chỉnh lại bản quét: bấm biểu tượng Cắt và xoay để kéo 4 góc cho khớp đúng mép giấy; bấm biểu tượng Bộ lọc để chọn Màu, Thang độ xám hoặc Đen trắng cho dễ đọc; bấm biểu tượng Làm sạch để xóa vết ố, ngón tay lọt vào khung. Muốn chụp lại thì bấm Chụp lại, muốn bỏ trang này thì bấm biểu tượng Xóa.",
+        "Quét thêm trang: bấm biểu tượng Thêm (dấu +) rồi chụp trang tiếp theo. Hợp đồng nhiều trang bạn nên quét hết vào cùng 1 file PDF, đừng lưu mỗi trang thành 1 file riêng sẽ khó tìm.",
+        "Bấm Xong, đặt tên file rõ ràng (ví dụ \"Hop-dong-thue-nha-2026\" hoặc \"Hoa-don-dien-12-2026\"), chọn thư mục lưu trong Drive rồi bấm Lưu. File được lưu dưới dạng PDF và có thể tìm theo chữ trong nội dung.",
+        "Test lại: mở file vừa lưu trong Drive, phóng to kiểm tra chữ có rõ không, rồi thử dùng ô Tìm kiếm trong Drive gõ một từ có trong giấy tờ — nếu file hiện ra thì bản scan đã nhận diện chữ thành công. Nếu chữ mờ, bạn quét lại từ bước 5 với ánh sáng mạnh hơn và giữ máy chắc tay hơn.",
+        "Hướng dẫn từng bước chính thức của Google: https://support.google.com/drive/answer/3145835 (trang \"Quét tài liệu bằng Google Drive\", đã mở thử còn dùng được)."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "quet tai lieu",
+        "google drive",
+        "scan",
+        "pdf",
+        "android",
+        "hoa don",
+        "giay to"
+      ],
+      "title": "Điện thoại Android: quét giấy tờ, hóa đơn, CMND bằng Google Drive — scan rõ, lưu PDF, khỏi cài app lạ",
+      "id": 173,
+      "img": "assets/dien-thoai-quet-tai-lieu-google-drive.jpg"
     }
   ],
   "subs": {
