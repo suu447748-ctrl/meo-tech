@@ -5284,6 +5284,39 @@
       "title": "Điện thoại Android: chia sẻ vị trí trực tiếp cho người thân bằng Google Maps — đi xa người nhà vẫn biết bạn đang ở đâu",
       "id": 170,
       "img": "assets/dien-thoai-chia-se-vi-tri-google-maps.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Mua laptop về gõ tiếng Việt cứ ra chữ không dấu, gõ \"xin chao\" mãi không thành \"xin chào\". Windows 11 đã có sẵn bàn phím Telex — bạn chỉ cần thêm ngôn ngữ Tiếng Việt trong Cài đặt là gõ có dấu được ngay, khỏi cài thêm phần mềm.",
+      "mins": 4,
+      "note": "Gõ tiếng Việt bằng bàn phím Telex là tính năng có sẵn của Windows 11 nên không cần mang máy ra tiệm. Nếu bạn đã chuyển đúng sang bàn phím VIE mà bấm phím vẫn không ra chữ, hoặc một phím bấm lúc được lúc không, thì đó là lỗi phím vật lý — thử vệ sinh phím theo bài laptop bàn phím liệt (id 76), vẫn không được thì mang ra tiệm kiểm tra bàn phím. Hướng dẫn từng bước chính thức của Microsoft: https://learn.microsoft.com/en-us/globalization/input/vietnamese-ime — trang Vietnamese IME của Microsoft Learn, đã kiểm tra còn mở được, có đủ các bước thêm ngôn ngữ, thêm bàn phím Telex và bảng phím gõ dấu.",
+      "steps": [
+        "Nhận biết lúc nào cần bàn phím tiếng Việt: bạn gõ \"xin chao\" mà màn hình hiện đúng \"xin chao\" không dấu, hoặc gõ trong Word, Zalo, Facebook đều không có dấu. Lúc này laptop đang dùng bàn phím tiếng Anh (khay hệ thống góc phải dưới hiện chữ ENG) nên cần thêm bàn phím Tiếng Việt.",
+        "Mở Cài đặt ngôn ngữ: bấm tổ hợp phím Win + I để mở Cài đặt, chọn Thời gian & ngôn ngữ (Time & language) ở cột bên trái, rồi chọn Ngôn ngữ & khu vực (Language & region).",
+        "Thêm ngôn ngữ Tiếng Việt: trong mục Ngôn ngữ ưa thích (Preferred languages), bấm nút Thêm ngôn ngữ (Add a language), gõ Vietnamese vào ô tìm kiếm, chọn Tiếng Việt trong danh sách rồi bấm Tiếp theo (Next).",
+        "Bỏ chọn đổi ngôn ngữ hiển thị nếu bạn muốn giữ giao diện Windows bằng tiếng Anh: trong màn hình cài đặt, bỏ dấu tích ở ô Đặt làm ngôn ngữ hiển thị Windows của tôi (Set as my Windows display language) — các tính năng tùy chọn khác không cần tích thêm — rồi bấm Cài đặt (Install). Đợi khoảng 1–2 phút cho Windows tải xong, Tiếng Việt sẽ xuất hiện trong danh sách Ngôn ngữ ưa thích.",
+        "Thêm bàn phím Telex: vẫn ở trang Ngôn ngữ & khu vực, bấm dấu ba chấm (…) ngay cạnh dòng Tiếng Việt rồi chọn Tùy chọn ngôn ngữ (Language options). Kéo xuống mục Bàn phím (Keyboards), bấm Thêm bàn phím (Add a keyboard) rồi chọn Vietnamese Telex. Bình thường khi cài Tiếng Việt, Windows đã tự thêm sẵn bàn phím Vietnamese Telex cho bạn — nếu đã thấy nó trong danh sách thì bỏ qua bước này.",
+        "Chuyển sang bàn phím tiếng Việt: bấm tổ hợp phím Win + phím cách (Windows + Space) để chuyển qua lại giữa ENG và VIE, hoặc bấm trực tiếp vào chữ ENG ở khay hệ thống góc phải dưới (gần đồng hồ) rồi chọn Vietnamese Telex. Khi khay hệ thống hiện chữ VIE là bạn đã ở chế độ gõ tiếng Việt.",
+        "Gõ dấu bằng quy tắc Telex: gõ thêm 1 phím sau nguyên âm để thêm dấu — phím s là dấu sắc, f là dấu huyền, r là dấu hỏi, x là dấu ngã, j là dấu nặng. Ví dụ gõ \"xin chaof\" sẽ ra \"xin chào\" (f thêm dấu huyền vào chữ a). Gõ chữ w sau nguyên âm để thêm mũ: aw ra ă, aa ra â, ow ra ơ, uw ra ư; gõ dd để ra đ; ee ra ê, oo ra ô.",
+        "Gõ thử một từ khó để kiểm tra: mở Notepad bằng cách bấm Start, gõ Notepad rồi bấm Enter. Gõ \"vuwofwn\" theo đúng thứ tự phím v – uw (ư) – ofw (ờ) – n, màn hình sẽ hiện chữ \"vườn\". Gõ đúng là bạn đã cài thành công, gõ sai chỗ nào thì xem lại bảng phím ở bước 7.",
+        "Xử lý lỗi hay gặp: đang gõ tiếng Anh mà chữ cứ ra dấu (ví dụ gõ \"was\" thành \"wá\"), nghĩa là bạn đang quên chuyển về bàn phím ENG — bấm Win + phím cách để chuyển về ENG rồi gõ tiếp. Nếu máy tự nhảy bàn phím khi đổi cửa sổ, vào Cài đặt > Thời gian & ngôn ngữ > Nhập (Typing) > Cài đặt bàn phím nâng cao (Advanced keyboard settings) và tắt mục \"Cho phép tôi dùng phương thức nhập khác nhau cho từng cửa sổ ứng dụng\" (Let me use a different input method for each app window).",
+        "Test lại: mở Word hoặc Zalo, chuyển bàn phím sang VIE rồi gõ câu \"Toofi yeefu Vieetj Nam\" — màn hình phải hiện \"Tôi yêu Việt Nam\". Bấm Win + phím cách chuyển về ENG, gõ lại câu tiếng Anh — chữ hiện đúng không dấu là xong. Từ nay muốn gõ tiếng Việt thì bấm Win + phím cách sang VIE, gõ tiếng Anh thì bấm lại về ENG."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "go tieng viet",
+        "telex",
+        "ban phim tieng viet",
+        "windows 11",
+        "laptop",
+        "go dau",
+        "cai dat ngon ngu"
+      ],
+      "title": "Laptop Windows 11: gõ tiếng Việt có dấu bằng bàn phím Telex có sẵn — cài một lần, gõ được mọi nơi",
+      "id": 171,
+      "img": "assets/laptop-go-tieng-viet-telex.jpg"
     }
   ],
   "subs": {
