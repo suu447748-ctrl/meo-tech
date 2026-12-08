@@ -5317,6 +5317,38 @@
       "title": "Laptop Windows 11: gõ tiếng Việt có dấu bằng bàn phím Telex có sẵn — cài một lần, gõ được mọi nơi",
       "id": 171,
       "img": "assets/laptop-go-tieng-viet-telex.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Ổ C: báo đầy, Windows không cài được cập nhật? Dùng ngay công cụ Cleanup recommendations có sẵn trong Cài đặt để xóa file tạm, file lớn và app không dùng — xem trước được bao nhiêu GB sẽ giải phóng trước khi bấm xóa.",
+      "mins": 4,
+      "note": "Dọn xong mà ổ C: vẫn gần đầy (ổ chỉ 128 GB), ổ báo lỗi, hoặc máy chậm bất thường sau khi dọn thì có thể ổ đĩa đã lỗi hoặc quá nhỏ — bạn mang ra tiệm để kiểm tra sức khỏe ổ và tư vấn nâng cấp. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/windows/disk-cleanup-in-windows-8a96ff42-5751-39ad-23d6-434b4d5b9a68",
+      "steps": [
+        "Nhận biết lỗi: bấm vào biểu tượng File Explorer trên thanh tác vụ, chọn This PC ở cột trái, xem dung lượng trống của ổ C: dưới mục Devices and drives. Khi ổ C: còn dưới 10 GB trống, hoặc Windows báo không đủ chỗ để cài cập nhật, thì bạn cần dọn dẹp ngay.",
+        "Mở công cụ dọn dẹp có sẵn: bấm Start > Cài đặt (Settings) > Hệ thống (System) > Bộ nhớ (Storage) > Cleanup recommendations (Đề xuất dọn dẹp).",
+        "Xóa file tạm: ở mục Temporary files, tick chọn các loại file tạm bạn muốn xóa (file tạm của hệ thống, nội dung trong thùng rác...). Windows hiện sẵn số MB hoặc GB sẽ giải phóng được, rồi bạn bấm nút Clean up.",
+        "Xóa file lớn, lâu không dùng: ở mục Large or unused files, xem danh sách file lớn hoặc đã lâu không mở, tick chọn những file bạn chắc chắn không cần nữa rồi bấm Clean up.",
+        "Gỡ app không dùng: ở mục Unused apps, chọn app đã lâu không mở rồi bấm Gỡ cài đặt (Uninstall) để lấy lại dung lượng.",
+        "Giải phóng file OneDrive: ở mục Files synced to the cloud, với những file OneDrive đã đồng bộ xong, bạn chọn chỉ giữ bản online (Files On-Demand) để ổ C: nhẹ đi mà file vẫn mở được khi có mạng.",
+        "Lưu ý về Windows.old: nếu bạn mới nâng cấp Windows chưa tới 10 ngày, mục Previous version of Windows sẽ hiện trong danh sách. Chỉ xóa khi bạn chắc chắn không cần quay lại bản Windows cũ, vì xóa rồi thì không quay lại được.",
+        "Kiểm tra lại: mở lại File Explorer > This PC xem dung lượng trống ổ C: đã tăng lên chưa, rồi vào Cài đặt > Windows Update > Kiểm tra cập nhật để thử cài lại bản cập nhật từng bị kẹt vì thiếu chỗ.",
+        "Đổi chỗ lưu file mới để khỏi đầy lại: vào Cài đặt > Hệ thống > Bộ nhớ > Cài đặt lưu trữ nâng cao > Nơi lưu nội dung mới, chọn ổ khác cho Tài liệu và Tải xuống thay vì ổ C:."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "don o cung",
+        "cleanup recommendations",
+        "windows 11",
+        "file tam",
+        "o c day",
+        "giai phong dung luong",
+        "bo nho"
+      ],
+      "title": "PC Windows 11: ổ C: sắp đầy — dùng Cleanup recommendations xóa file tạm, file lớn và app không dùng trong vài phút",
+      "id": 172,
+      "img": "assets/pc-cleanup-recommendations-don-o-cung.jpg"
     }
   ],
   "subs": {
