@@ -5536,6 +5536,37 @@
       "title": "Điện thoại Android: dịch chữ trên biển hiệu, menu, tài liệu bằng camera của Google Dịch — chụp là ra nghĩa, khỏi gõ tay",
       "id": 178,
       "img": "assets/dien-thoai-dich-camera-google-dich.jpg"
+    },
+    {
+      "brand": "Vivo",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Vivo Y29 4G mất nguồn, cắm nguồn ngoài thấy treo kim, hoặc báo lỗi dữ liệu (fall data): kiểm tra theo các bước dưới đây rồi câu tắt linh kiện được khoanh đỏ phía dưới chip Qualcomm trên main.",
+      "mins": 4,
+      "note": "Sửa trên main là việc của thợ có tay nghề và đủ đồ nghề — bạn không nên tự khò, câu tắt linh kiện nếu chưa quen, hãy mang ra tiệm.",
+      "steps": [
+        "Nhận biết lỗi: máy mất nguồn hoàn toàn, bấm nút nguồn không lên; hoặc cắm nguồn DC ngoài thì kim dòng treo một chỗ không dao động; hoặc máy báo lỗi dữ liệu (fall data).",
+        "Kiểm tra nhanh trước khi mở máy: thử pin khác còn tốt, vệ sinh chân tiếp xúc pin và socket pin trên main, cắm sạc kiểm tra xem máy có nhận sạc không.",
+        "Mở máy và ngắt pin: tháo nắp lưng, ngắt socket pin khỏi main trước khi đo hay chạm vào linh kiện để tránh chập thêm.",
+        "Tìm đúng vị trí sửa: trên main, phía dưới con chip Qualcomm SM6225 có một linh kiện nhỏ được khoanh đỏ trong ảnh — đó chính là điểm cần xử lý.",
+        "Câu tắt linh kiện được khoanh: dùng mỏ hàn và dây câu nối tắt hai đầu linh kiện đó lại với nhau (câu tắt) như mũi tên đỏ trong ảnh chỉ.",
+        "Test lại trước khi ráp: gắn pin lại, bấm nút nguồn kiểm tra máy lên nguồn bình thường, kim dòng khi cấp nguồn ngoài dao động bình thường và không còn báo lỗi dữ liệu.",
+        "Nếu máy vẫn mất nguồn hoặc vẫn treo kim sau khi câu tắt, đừng câu thêm linh kiện khác bừa bãi — mang main ra tiệm để thợ đo và kiểm tra tiếp."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "vivo",
+        "y29",
+        "y29 4g",
+        "mat nguon",
+        "treo kim",
+        "fall data",
+        "cau tat",
+        "sm6225"
+      ],
+      "title": "Vivo Y29 4G mất nguồn, treo kim hoặc lỗi fall data: câu tắt linh kiện được khoanh",
+      "id": 179,
+      "img": "assets/vivo-y29-4g-mat-nguon-treo-kim-cau-tat-linh-kien.jpg"
     }
   ],
   "subs": {
