@@ -5505,6 +5505,37 @@
       "title": "PC Windows 11: nén và giải nén file ZIP bằng tính năng có sẵn — gom nhiều file thành 1 file, khỏi cài WinRAR",
       "id": 177,
       "img": "assets/pc-nen-giai-nen-file-zip.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Đi du lịch gặp biển hiệu, menu toàn chữ nước ngoài, bạn chỉ cần mở app Google Dịch, bấm nút Máy ảnh rồi chĩa vào chữ là đọc được nghĩa tiếng Việt ngay — không cần gõ từng chữ, thậm chí dùng được cả khi không có mạng nếu đã tải ngôn ngữ trước.",
+      "mins": 3,
+      "note": "Bài này chỉ dùng tính năng có sẵn của app Google Dịch, không cần cài thêm app lạ, không mở máy. Lưu ý: độ chính xác của bản dịch phụ thuộc vào độ rõ của chữ — chữ nhỏ, mờ hoặc kiểu chữ lạ có thể dịch sai, nên với giấy tờ quan trọng như hợp đồng, đơn thuốc, bạn chỉ dùng bản dịch để tham khảo rồi nhờ người biết tiếng kiểm tra lại. Hướng dẫn từng bước chính thức của Google: https://support.google.com/translate/answer/6142483 (trang Translate images, đã mở thử còn dùng được).",
+      "steps": [
+        "Nhận biết khi nào dùng: bạn gặp biển hiệu, menu quán ăn, bảng hướng dẫn, nhãn hàng hoặc tài liệu toàn chữ tiếng Anh, tiếng Trung, tiếng Thái... mà không đọc được. Cách này dịch ngay trên ảnh chụp bằng camera, bạn không cần gõ lại từng chữ vào ô dịch.",
+        "Chuẩn bị: cài app Google Dịch (Google Translate) trên CH Play nếu máy chưa có, rồi mở app lên. Lần đầu mở app, bạn cấp quyền cho app dùng camera khi app hỏi — bấm Cho phép (Allow) thì nút Máy ảnh mới chụp được.",
+        "Chọn đúng chiều dịch: trên màn hình chính của app, ở ô ngôn ngữ bên trái (Từ), bạn chọn ngôn ngữ gốc của tấm biển — nếu không biết đó là tiếng gì thì chọn Phát hiện ngôn ngữ (Detect language). Ở ô bên phải (Sang), bạn chọn Tiếng Việt.",
+        "Bật chế độ dịch bằng camera: bấm vào biểu tượng Máy ảnh (Camera) ngay dưới ô nhập chữ. App mở khung camera. Bạn chĩa camera vào dòng chữ cần dịch, giữ máy yên 1-2 giây để chữ hiện rõ trong khung hình.",
+        "Đóng băng bản dịch để đọc: khi bản dịch tiếng Việt đã hiện đè lên chữ gốc, bạn bấm nút Chụp (nút tròn Shutter) để giữ yên hình và đọc cho kỹ. Nếu chữ quá dài, bạn kéo tấm thẻ kết quả lên trên để xem hết đoạn dịch.",
+        "Dịch một phần chữ hoặc dùng tiếp bản dịch: bạn chạm vào một đoạn chữ đã dịch để chọn, rồi ở thanh tùy chọn phía dưới, bạn bấm Sao chép để dán sang Zalo, ghi chú; bấm biểu tượng Loa để nghe đọc thành tiếng; hoặc bấm Gửi về Trang chủ (Send to Translate Home) để xem lại đoạn đó với cỡ chữ lớn hơn.",
+        "Dùng khi không có mạng: trước chuyến đi, bạn mở app Google Dịch, bấm biểu tượng Máy ảnh, bấm vào ô chọn Ngôn ngữ (Language picker), rồi bấm nút Tải xuống (Download) bên cạnh ngôn ngữ bạn cần, ví dụ Tiếng Anh và Tiếng Việt. Tải xong, bạn dịch bằng camera được ngay cả khi đã tắt Wi-Fi và 4G.",
+        "Test lại: bạn thử chĩa camera vào một tấm biển tiếng Anh gần nhà, ví dụ biển cửa hàng, rồi đối chiếu nghĩa tiếng Việt hiện ra với nghĩa bạn đoán được. Nếu bản dịch khớp và đọc trôi chảy thì máy đã dịch đúng. Bạn thử thêm một tấm biển chữ nhỏ hơn để biết giới hạn của máy.",
+        "Mẹo chụp cho dịch chuẩn: kiểm tra lại ô Từ và ô Sang đã đúng ngôn ngữ chưa; giữ mạng Wi-Fi hoặc 4G mạnh khi dịch trực tuyến; chỗ tối thì bấm biểu tượng Đèn flash (Camera Flash) trong khung camera; chữ càng rõ nét, phông chữ càng phổ thông thì dịch càng chính xác — chữ quá nhỏ, chữ mờ hoặc chữ viết tay kiểu cách có thể dịch sai."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "google dich",
+        "dich bang camera",
+        "dich anh",
+        "android",
+        "du lich",
+        "google translate"
+      ],
+      "title": "Điện thoại Android: dịch chữ trên biển hiệu, menu, tài liệu bằng camera của Google Dịch — chụp là ra nghĩa, khỏi gõ tay",
+      "id": 178,
+      "img": "assets/dien-thoai-dich-camera-google-dich.jpg"
     }
   ],
   "subs": {
