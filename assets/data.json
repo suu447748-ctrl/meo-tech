@@ -5567,6 +5567,42 @@
       "title": "Vivo Y29 4G mất nguồn, treo kim hoặc lỗi fall data: câu tắt linh kiện được khoanh",
       "id": 179,
       "img": "assets/vivo-y29-4g-mat-nguon-treo-kim-cau-tat-linh-kien.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bảng tra cứu điện áp chuẩn cho tất cả các khối trên main: nguồn, PMIC, CPU, RAM, UFS, màn hình, sạc, âm thanh, camera, sóng/RF, cảm biến và các tín hiệu quan trọng — đo đúng điểm, so đúng số là bắt đúng bệnh.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bảng này dùng cho thợ sửa chữa, cần đồng hồ đo điện và kiến thức đo mạch trên main — bạn không nên tự đo nếu chưa quen, hãy mang ra tiệm.",
+      "steps": [
+        "Chuẩn bị đo: để đồng hồ ở thang đo điện áp DC 20V, que đen chạm mass (GND), que đỏ chạm điểm cần đo. Bảng này đo điện áp DC, sai số cho phép dưới 16%.",
+        "Đo khối nguồn trước: pin VBAT 3.70–4.40V, đường nguồn chính VPH_PWR 3.70–4.40V, VSYS 3.70–4.40V; phím nguồn Power Key Line 1.80V, Battery ID 0.60V.",
+        "Đo nguồn ra của PMIC: VDD_CORE 0.80V, VDD_CPU 0.90V, VDD_G3D 0.95V, VDD_MEM 1.05V, VDDQ 1.10V, các đường VIO 1.80V và 2.80V.",
+        "Đo RAM và bộ nhớ: RAM VDD1/VDD2 0.85V, VDDQ 1.10V; UFS VCC 2.80V, VCCQ và VCCQ2 1.20V, UFS REF_CLK 1.80V, RESET_N 1.80V.",
+        "Đo khối màn hình: LCD VDD 3.00V, LCD AVDD 6.00V, VGH 15.00V, VGL -10.00V, MIPI IOVDD 1.80V; màn AMOLED thì AVDD 5.50V, ELVDD 6.00V, ELVSS -6.00V.",
+        "Đo khối sạc và các khối còn lại: USB VBUS 5.00V, CHG IC SYS 4.20V; loa SPK AMP VDD 6.00V; camera CAM AVDD 2.80V, CAM DVDD 1.20V, đèn flash 6.00V; SIM VCC, SIM CLK, SIM RESET đều 1.80V.",
+        "Đo tín hiệu quan trọng: PWRKEY, RESET_N, AP_PS_HOLD, SYS_OK, PON, INT_N, SPMI CLK/DATA, I2C SDA/SCL — các tín hiệu này bình thường đều ở mức 1.80V.",
+        "Đọc kết quả: điểm nào sai số nhiều so với bảng (vượt quá 16%) thì khoanh vùng khối đó rồi đo tiếp các linh kiện quanh nó; đo đúng điểm, đúng mạch để tránh nhầm lẫn giữa các khối."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "dien ap",
+        "voltage",
+        "bang tra",
+        "mat nguon",
+        "do mach",
+        "pmic",
+        "cpu",
+        "ufs",
+        "man hinh",
+        "sac",
+        "camera"
+      ],
+      "title": "Bảng tra cứu điện áp chuẩn tất cả các khối trên main: nguồn, CPU, RAM, UFS, màn hình, sạc, loa, camera, sóng, cảm biến",
+      "id": 180,
+      "img": "assets/bang-tra-dien-ap-tat-ca-cac-khoi-master-chart.jpg"
     }
   ],
   "subs": {
