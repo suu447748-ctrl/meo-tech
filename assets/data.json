@@ -5443,6 +5443,36 @@
       "title": "Redmi 13C mất nguồn, treo kim: thay con trở được chỉ theo ảnh",
       "id": 175,
       "img": "assets/redmi-13c-mat-nguon-treo-kim-thay-tro.jpg"
+    },
+    {
+      "brand": "Dell",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Laptop Dell khi khởi động hiện màn hình Dell SupportAssist báo lỗi 2000-0511, quạt CPU không phản hồi: kiểm tra quạt, vệ sinh khe tản nhiệt, cập nhật BIOS, thay quạt nếu vẫn lỗi.",
+      "mins": 5,
+      "note": "Bài viết theo ảnh màn hình lỗi thật. Mã Service Tag và mã QR trong ảnh đã được làm mờ để bảo mật. Thay quạt CPU cần tháo máy, nên mang ra tiệm nếu bạn chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: laptop Dell khi khởi động hiện màn hình Dell SupportAssist Pre-Boot System Performance Check với thông báo Critical Error Message, mã lỗi 2000-0511, ghi rõ Fan - The (Processor Fan) fan failed to respond correctly, tức quạt CPU không phản hồi đúng. Máy có thể quạt không quay, nóng lên nhanh hoặc tự tắt.",
+        "Không dùng máy tiếp khi quạt CPU không quay: quạt dừng đồng nghĩa CPU không được làm mát, dùng tiếp dễ gây quá nhiệt, tự tắt đột ngột và có thể hỏng linh kiện. Tắt máy và rút sạc trước khi kiểm tra.",
+        "Kiểm tra quạt có quay không: bật máy lên và nghe xem quạt có quay không, đặt tay gần khe gió xem có hơi nóng thổi ra không. Nếu quạt hoàn toàn không quay thì lỗi nằm ở quạt hoặc cáp quạt.",
+        "Vệ sinh khe tản nhiệt: tắt máy, rút sạc, dùng chổi lông mềm quét bụi ở khe gió và dùng bóng thổi bụi thổi sạch. Bụi bám dày có thể làm quạt kẹt không quay được. Không dùng máy sấy thổi hơi nóng vào máy.",
+        "Kiểm tra cáp quạt: nếu bạn có kinh nghiệm tháo máy, mở nắp đáy, kiểm tra cáp nối quạt với main có lỏng hay tuột không, cắm chặt lại. Nếu không quen tháo máy thì mang ra tiệm, đừng cố mở.",
+        "Cập nhật BIOS: vào trang hỗ trợ của Dell tại supportassist.dell.com, nhập mã lỗi 2000-0511 để xem hướng dẫn của hãng. Nếu máy còn vào được Windows, kiểm tra bản BIOS mới nhất cho đúng model máy trên trang hỗ trợ Dell và cập nhật theo hướng dẫn.",
+        "Thay quạt CPU: nếu đã vệ sinh, cắm lại cáp và cập nhật BIOS mà máy vẫn báo lỗi 2000-0511 thì quạt CPU đã hỏng, cần thay quạt đúng model máy. Thay quạt cần tháo máy, nên mang ra tiệm uy tín.",
+        "Còn bảo hành thì liên hệ Dell: nếu máy còn bảo hành, liên hệ trung tâm bảo hành Dell, cung cấp mã lỗi 2000-0511 để được kiểm tra và thay quạt miễn phí theo điều khoản bảo hành."
+      ],
+      "sub": "Lỗi thường gặp",
+      "tags": [
+        "dell",
+        "2000-0511",
+        "quat cpu",
+        "supportassist",
+        "loi quat",
+        "nong may"
+      ],
+      "title": "Laptop Dell báo lỗi 2000-0511, quạt CPU không phản hồi: kiểm tra và thay quạt",
+      "id": 176,
+      "img": "assets/laptop-dell-loi-2000-0511-quat-cpu.jpg"
     }
   ],
   "subs": {
