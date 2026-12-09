@@ -5414,6 +5414,35 @@
       "title": "Laptop Windows 11: tập trung làm việc với Focus sessions trong ứng dụng Đồng hồ — hẹn giờ 25 phút, tự tắt thông báo, khỏi cài thêm app",
       "id": 174,
       "img": "assets/laptop-focus-sessions-dong-ho.jpg"
+    },
+    {
+      "brand": "Xiaomi",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Redmi 13C mất nguồn, kẹp nguồn thấy kim dòng treo ở một giá trị không đổi: thay con trở nhỏ được khoanh đỏ trên main theo ảnh.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài sửa phần cứng theo ảnh thật, dành cho thợ sửa chữa. Thay linh kiện trên main cần dụng cụ khò hàn chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: Redmi 13C mất nguồn hoàn toàn, cắm sạc không lên, bấm nút nguồn không có phản hồi. Khi kẹp nguồn kiểm tra, kim dòng (kim ampe) treo ở một giá trị không đổi, không dao động như máy bình thường.",
+        "Thử bước đơn giản trước: cắm sạc 30 phút rồi thử bật lại, giữ nút nguồn 10–15 giây, thử pin khác mà bạn biết là còn tốt. Nếu máy vẫn không lên nguồn và kim vẫn treo thì lỗi nằm trên main.",
+        "Tháo máy, ngắt pin trước khi chạm vào main. Kiểm tra sơ bộ: xem main có dấu hiệu chạm chập, linh kiện cháy, hay vết nước quanh khu vực IC nguồn và IC sạc không.",
+        "Vị trí trong ảnh: con trở nhỏ được khoanh đỏ nằm trên main, gần socket SIM, phía dưới chip MediaTek MT6631N. Ảnh phóng to trong vòng tròn đỏ cho thấy rõ con trở cần thay. Trên main còn có chip MediaTek MT6769V và IC sạc BQ2589THL.",
+        "Thay con trở được chỉ: gỡ con trở cũ ra, vệ sinh chân hàn, thay con trở cùng loại vào đúng vị trí, hàn chắc chân.",
+        "Lắp pin lại, kẹp nguồn test trước khi ráp máy: kim dòng phải dao động bình thường và máy lên nguồn. Test thêm sạc, sóng, cảm ứng rồi mới ráp kín máy.",
+        "Nếu thay trở mà máy vẫn mất nguồn, kim vẫn treo, mang máy ra tiệm để đo đường nguồn trên main, kiểm tra tiếp IC nguồn và IC sạc."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "redmi 13c",
+        "mat nguon",
+        "treo kim",
+        "thay tro",
+        "main"
+      ],
+      "title": "Redmi 13C mất nguồn, treo kim: thay con trở được chỉ theo ảnh",
+      "id": 175,
+      "img": "assets/redmi-13c-mat-nguon-treo-kim-thay-tro.jpg"
     }
   ],
   "subs": {
