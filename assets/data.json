@@ -5382,6 +5382,38 @@
       "title": "Điện thoại Android: quét giấy tờ, hóa đơn, CMND bằng Google Drive — scan rõ, lưu PDF, khỏi cài app lạ",
       "id": 173,
       "img": "assets/dien-thoai-quet-tai-lieu-google-drive.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Đang làm việc mà thông báo Zalo, email, Teams cứ nhảy lên liên tục thì khó tập trung. Windows 11 có sẵn tính năng Focus sessions trong ứng dụng Đồng hồ — bạn hẹn giờ 25 phút, máy tự tắt thông báo và ẩn biểu tượng nhấp nháy, hết giờ lại báo cho bạn nghỉ, khỏi cài thêm phần mềm.",
+      "mins": 4,
+      "note": "Focus sessions chỉ tắt thông báo, âm báo và biểu tượng nhấp nháy trên thanh tác vụ — nó không chặn ứng dụng hay trang web, nên nếu bạn vẫn mở YouTube hay game thì vẫn bị xao nhãng, hãy tự đóng các tab gây mất tập trung trước khi bắt đầu phiên. Nếu ứng dụng Đồng hồ đã bị gỡ khỏi máy thì Focus không chạy được — bạn cài lại từ Microsoft Store (gõ tìm \"Windows Clock\") rồi làm lại các bước trên. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/windows/81ed1b25-809b-741d-549c-7696474d15d3 — trang \"Focus: Stay on Task Without Distractions in Windows\", đã kiểm tra còn mở được, có đủ 3 cách bắt đầu phiên và các mục cài đặt trong Hệ thống > Focus.",
+      "steps": [
+        "Nhận biết lúc nào cần Focus sessions: bạn đang soạn văn bản hay học bài mà thông báo Zalo, email, Teams cứ hiện banner và kêu \"tinh\" liên tục, hoặc biểu tượng ứng dụng trên thanh tác vụ cứ nhấp nháy vàng khiến bạn bấm sang xem. Lúc này bạn cần một khoảng thời gian không ai làm phiền — Windows 11 đã có sẵn tính năng Focus sessions trong ứng dụng Đồng hồ, không cần cài thêm phần mềm.",
+        "Cách nhanh nhất — bắt đầu từ thanh tác vụ: bấm tổ hợp phím Win + N (hoặc bấm vào đồng hồ ở góc phải dưới màn hình) để mở trung tâm thông báo và lịch. Nhìn xuống dưới ô lịch, bạn sẽ thấy dòng Focus với thời gian mặc định là 30 mins cùng nút dấu trừ (–) và dấu cộng (+). Bấm nút – hoặc + cho đến khi hiện 25 mins, rồi bấm nút Focus (nút hình tam giác phát). Ngay lập tức một đồng hồ đếm ngược nhỏ hiện trên màn hình, chế độ Không làm phiền (Do not disturb) tự bật và biểu tượng ứng dụng trên thanh tác vụ ngừng nhấp nháy, ngừng hiện số lượng tin chưa đọc.",
+        "Cách đầy đủ nhất — bắt đầu từ ứng dụng Đồng hồ: bấm nút Start, gõ chữ Clock rồi bấm vào ứng dụng Đồng hồ trong kết quả tìm kiếm. Ở cột bên trái, chọn mục Focus sessions. Lần đầu mở, bấm nút Get started nếu máy hỏi. Dùng nút mũi tên lên/xuống trong khung \"Get ready to focus\" để đặt thời lượng phiên — ví dụ 25 phút — rồi bấm nút Start focus session. Nếu phiên đủ dài, máy sẽ tự chèn giờ nghỉ giữa phiên; muốn làm một mạch không nghỉ thì tích vào ô Skip breaks trước khi bấm bắt đầu.",
+        "Tùy chỉnh những gì Focus sẽ tắt: bấm tổ hợp phím Win + I để mở Cài đặt, chọn Hệ thống (System) ở cột bên trái rồi chọn Focus. Tại đây bạn đặt Session duration mặc định (con số này cũng là thời lượng hiện ở trung tâm thông báo trong bước 2), rồi tích hoặc bỏ tích 4 ô: Show the timer in the Clock app (hiện đồng hồ đếm ngược), Hide badges on taskbar apps (ẩn số tin chưa đọc trên biểu tượng), Hide flashing on taskbar apps (tắt nhấp nháy biểu tượng) và Turn on do not disturb (tự bật Không làm phiền khi vào phiên). Bốn ô này mặc định đều được tích sẵn — bạn chỉ cần xem lại một lần rồi bấm Start focus session ngay tại trang này nếu muốn.",
+        "Đổi thời gian làm việc và nghỉ theo ý bạn: trong ứng dụng Đồng hồ, bấm nút Cài đặt (hình bánh răng) ở góc trái dưới, rồi chọn mục Focus periods. Chỉnh Focus period thành 25 phút và Break period thành 5 phút để làm theo kiểu 25 phút làm việc, 5 phút nghỉ. Bật thêm End of session sound để máy phát một tiếng báo khi hết phiên, khỏi phải nhìn đồng hồ suốt.",
+        "Thêm việc cần làm và nhạc nền (tùy chọn, không bắt buộc): vẫn trong mục Focus sessions của ứng dụng Đồng hồ, ở ô Tasks bạn bấm dấu cộng (+) để thêm việc cần làm trong phiên (cần cài ứng dụng Microsoft To Do từ Microsoft Store nếu máy chưa có). Ở ô Spotify, bấm Link your Spotify rồi đăng nhập tài khoản Spotify để chọn một playlist nhạc tập trung — nhạc sẽ phát trong suốt phiên và tự dừng khi hết giờ.",
+        "Tạm dừng hoặc kết thúc sớm: đang trong phiên mà có việc gấp cần trả lời tin nhắn, bạn bấm nút tạm dừng (hình hai vạch dọc) trên đồng hồ đếm ngược, trả lời xong rồi bấm Resume để chạy tiếp — đồng hồ sẽ đếm tiếp từ chỗ đã dừng. Muốn dừng hẳn thì bấm nút End session (hoặc nút dừng) trên đồng hồ đếm ngược. Hết giờ, máy hiện một thông báo báo phiên đã kết thúc và tự tắt chế độ Không làm phiền — lưu ý: nếu bạn đã bật Không làm phiền từ trước khi vào phiên thì nó vẫn bật sau khi phiên kết thúc.",
+        "Test lại: đặt một phiên ngắn 5 phút bằng cách ở bước 2 (Win + N, bấm nút – đến khi hiện 5 mins rồi bấm Focus). Trong 5 phút đó, nhờ người khác nhắn 1 tin Zalo cho bạn hoặc tự gửi 1 email cho chính mình: màn hình sẽ không hiện banner, không kêu tiếng. Hết 5 phút, máy báo phiên kết thúc; bấm Win + N để mở trung tâm thông báo — tin nhắn Zalo hay email vừa gửi vẫn nằm nguyên trong danh sách, chỉ là lúc đang tập trung nó không nhảy lên làm phiền bạn. Vậy là Focus sessions đã hoạt động đúng."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "focus sessions",
+        "tap trung lam viec",
+        "dong ho",
+        "windows 11",
+        "laptop",
+        "khong lam phien",
+        "do not disturb",
+        "pomodoro"
+      ],
+      "title": "Laptop Windows 11: tập trung làm việc với Focus sessions trong ứng dụng Đồng hồ — hẹn giờ 25 phút, tự tắt thông báo, khỏi cài thêm app",
+      "id": 174,
+      "img": "assets/laptop-focus-sessions-dong-ho.jpg"
     }
   ],
   "subs": {
