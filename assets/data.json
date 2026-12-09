@@ -5473,6 +5473,38 @@
       "title": "Laptop Dell báo lỗi 2000-0511, quạt CPU không phản hồi: kiểm tra và thay quạt",
       "id": 176,
       "img": "assets/laptop-dell-loi-2000-0511-quat-cpu.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Cần gửi cả chục file qua Zalo hay email mà gửi từng file rất mất thời gian? Bạn chỉ cần bấm chuột phải, chọn Send to > Compressed (zipped) folder là gom tất cả thành 1 file ZIP duy nhất — Windows 11 làm sẵn, không cần cài thêm phần mềm nào.",
+      "mins": 4,
+      "note": "Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-us/help/14200/windows-compress-uncompress-zip-files — trang 'Zip and unzip files' xác nhận các bước Send to > Compressed (zipped) folder, Extract All, kéo thả file vào file ZIP và lưu ý về file mã hóa. Nếu file ZIP báo lỗi sau khi tải lại nhiều lần, hãy nhờ người gửi nén lại file gốc và gửi lại cho bạn.",
+      "steps": [
+        "Khi nào cần nén file: bạn cần gửi nhiều file cùng lúc qua Zalo, Messenger hay email mà gửi từng file rất lâu; hoặc file đính kèm vượt giới hạn dung lượng của email (thường chỉ 20-25 MB); hoặc bạn muốn gom cả một thư mục ảnh, tài liệu thành 1 file duy nhất để lưu trữ, sao lưu cho gọn. Nén file không làm mất nội dung bên trong, giải nén ra là dùng lại như cũ.",
+        "Nén 1 file hoặc 1 thư mục: bấm phím Windows + E để mở File Explorer, tìm đến file hoặc thư mục cần nén. Bấm chuột phải vào file/thư mục đó, chọn Show more options > Send to > Compressed (zipped) folder. Windows tạo ngay 1 file ZIP cùng tên, nằm cùng vị trí với file gốc. Muốn đổi tên cho dễ nhớ: bấm chuột phải vào file ZIP vừa tạo, chọn Rename, gõ tên mới rồi bấm Enter.",
+        "Nén nhiều file cùng lúc: trong File Explorer, giữ phím Ctrl rồi bấm chuột lần lượt vào từng file cần nén để chọn nhiều file (hoặc kéo chuột quét chọn cả một nhóm file liên tiếp). Sau đó bấm chuột phải vào vùng đã chọn, chọn Show more options > Send to > Compressed (zipped) folder. Tất cả các file bạn chọn sẽ gom vào 1 file ZIP duy nhất, gửi đi chỉ cần đính kèm 1 file.",
+        "Thêm file vào file ZIP đã tạo sẵn: bạn không cần nén lại từ đầu. Chỉ cần kéo thả file muốn thêm vào thẳng biểu tượng file ZIP, Windows sẽ tự đưa file đó vào bên trong. Mở file ZIP bằng cách bấm đúp vào nó, bạn sẽ thấy file vừa thêm đã nằm trong đó.",
+        "Giải nén toàn bộ file ZIP: bấm chuột phải vào file ZIP, chọn Extract All... Trong cửa sổ hiện ra, bấm Browse nếu bạn muốn chọn chỗ khác để giải nén, còn không cứ để mặc định (Windows giải nén ngay cùng thư mục với file ZIP). Bấm Extract. Windows tạo 1 thư mục thường chứa toàn bộ file bên trong, bạn mở thư mục đó ra dùng như bình thường.",
+        "Chỉ lấy 1 file trong file ZIP, không cần giải nén hết: bấm đúp vào file ZIP để mở nó như một thư mục thường. Chọn file bạn cần, kéo thả nó ra ngoài (ví dụ kéo ra Desktop) hoặc bấm chuột phải vào file đó chọn Copy rồi Paste vào chỗ bạn muốn. Cách này nhanh khi file ZIP nặng mà bạn chỉ cần 1-2 file bên trong.",
+        "Kiểm tra kết quả: so sánh dung lượng trước và sau khi nén. File văn bản, Word, Excel, PowerPoint nén lại sẽ nhỏ hơn rõ rệt, thường chỉ còn 10-30% dung lượng gốc. Còn ảnh JPEG và video vốn đã được nén sẵn nên dung lượng gần như không đổi — đó là bình thường, không phải bạn làm sai. Sau khi giải nén, thử mở 1-2 file để chắc chắn file không bị lỗi.",
+        "Mẹo thêm trên Windows 11 bản 24H2 trở lên: khi bấm chuột phải vào file, bạn sẽ thấy mục Compress to > Additional options, cho phép chọn định dạng ZIP, RAR, 7z hoặc TAR và chọn mức nén. Tuy nhiên Windows không mở được file nén có đặt mật khẩu (file mã hóa) — nếu bạn cần đặt mật khẩu cho file nén thì mới cần cài thêm 7-Zip hoặc WinRAR, tải từ trang chính thức của hãng.",
+        "Lưu ý quan trọng: đừng nén file đã mã hóa (file có biểu tượng ổ khóa) vì khi giải nén, file sẽ bị mất mã hóa, dễ lộ thông tin nhạy cảm. Nếu file ZIP tải về báo lỗi hoặc mở không được, nhiều khả năng file tải chưa xong hoặc bị lỗi trong lúc tải — hãy tải lại 1 lần nữa, hoặc nhờ người gửi nén và gửi lại. Đây là lỗi của file, không phải lỗi máy, nên bạn không cần mang máy ra tiệm."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "nen file",
+        "giai nen file",
+        "file zip",
+        "windows 11",
+        "file explorer",
+        "gui file",
+        "winrar"
+      ],
+      "title": "PC Windows 11: nén và giải nén file ZIP bằng tính năng có sẵn — gom nhiều file thành 1 file, khỏi cài WinRAR",
+      "id": 177,
+      "img": "assets/pc-nen-giai-nen-file-zip.jpg"
     }
   ],
   "subs": {
