@@ -5666,6 +5666,38 @@
       "title": "Realme Note 70T đơ hoàn toàn cảm ứng: thay 2 con trở 1k được khoanh",
       "id": 182,
       "img": "assets/realme-note-70t-do-cam-ung-thay-2-tro-1k.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Máy lỗi nặng sau khi cài phần mềm hay cập nhật Windows mà sửa mãi không hết? Dùng tính năng Đặt lại PC có sẵn trong Cài đặt để cài lại Windows sạch, vẫn giữ nguyên tài liệu, ảnh và file của bạn.",
+      "mins": 4,
+      "note": "Mang máy ra tiệm khi: đặt lại máy xong vẫn lỗi y như cũ; máy không vào được Windows nên không bấm được nút Đặt lại PC; ổ cứng kêu lạch cạch, máy báo lỗi ổ đĩa hoặc màn hình xanh kèm mã lỗi phần cứng — những dấu hiệu này thường là lỗi phần cứng, đặt lại phần mềm không sửa được. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/windows/experience/backup-recovery/reset-your-pc",
+      "steps": [
+        "Nhận biết lúc nào nên đặt lại máy: bạn đã thử khởi động lại, gỡ phần mềm mới cài, quét virus mà máy vẫn lỗi lặp lại — ví dụ mở app là văng, Windows Update báo lỗi mãi không xong, máy chạy chậm hẳn sau một lần cập nhật. Lúc này đặt lại máy là cách làm sạch triệt để mà không cần USB cài Windows hay mang ra tiệm.",
+        "Sao lưu trước khi làm: cắm USB hoặc ổ cứng ngoài, mở File Explorer bằng phím Windows + E, copy các thư mục quan trọng (Desktop, Documents, Pictures, Downloads) ra ổ ngoài. Nếu bạn dùng OneDrive hoặc Google Drive thì kiểm tra lại xem file đã đồng bộ xong chưa — biểu tượng đám mây bên cạnh tên file phải hiện dấu tích xanh, không còn mũi tên đang tải.",
+        "Kiểm tra mã khôi phục BitLocker (chỉ mất 1 phút, tránh bị kẹt giữa chừng): nếu máy bạn có mã hóa ổ đĩa, lúc đặt lại máy có thể hỏi mã khôi phục. Mở trình duyệt, đăng nhập tài khoản Microsoft của bạn rồi vào mục Thiết bị để xem mã khôi phục BitLocker, chụp ảnh hoặc ghi lại 48 số này ra giấy trước khi tiếp tục.",
+        "Mở đúng chỗ đặt lại máy: bấm phím Windows + I để mở Cài đặt, chọn Hệ thống ở menu bên trái, kéo xuống chọn Khôi phục. Trong mục Tùy chọn khôi phục, bạn sẽ thấy dòng Đặt lại PC — bấm nút Đặt lại PC ở bên phải dòng này.",
+        "Chọn kiểu giữ file: màn hình Chọn một tùy chọn hiện ra với 2 lựa chọn. Bấm Giữ lại tệp của tôi (Keep my files) nếu bạn muốn giữ tài liệu, ảnh, video trong máy — Windows sẽ cài lại hệ điều hành nhưng giữ file cá nhân, chỉ xóa ứng dụng và cài đặt. Chỉ bấm Xóa mọi thứ (Remove everything) khi bạn định bán, cho hoặc tặng máy.",
+        "Chọn nguồn cài lại Windows: màn hình tiếp theo hỏi bạn muốn cài lại Windows bằng cách nào. Bấm Tải xuống từ đám mây (Cloud download) nếu mạng nhà bạn khỏe — máy sẽ tải bản Windows mới nhất từ Microsoft, khoảng 4 GB. Bấm Cài đặt lại cục bộ (Local reinstall) nếu mạng chậm — máy dùng lại file Windows sẵn trong ổ cứng, nhanh hơn nhưng có thể không phải bản mới nhất.",
+        "Xác nhận và bắt đầu: màn hình Sẵn sàng đặt lại PC này liệt kê những gì sẽ xảy ra — đọc kỹ dòng ghi rõ ứng dụng nào sẽ bị xóa. Bấm nút Đặt lại ở dưới cùng. Máy sẽ khởi động lại vài lần, màn hình có lúc đen hoàn toàn tới 15 phút — đây là bình thường, bạn tuyệt đối không bấm nút nguồn, không rút điện giữa chừng vì có thể làm hỏng quá trình cài lại.",
+        "Sau khi máy lên lại: đăng nhập bằng tài khoản Microsoft của bạn, máy sẽ hỏi vài cài đặt ban đầu như ngôn ngữ, múi giờ và quyền riêng tư — cứ bấm Tiếp theo theo gợi ý trên màn hình. Vào Cài đặt > Windows Update > Kiểm tra cập nhật để máy tải hết bản vá mới nhất, rồi cài lại các ứng dụng đã bị xóa (trình duyệt, Zalo, Office...) từ trang chính thức của từng ứng dụng.",
+        "Kiểm tra lại kết quả: mở File Explorer bằng phím Windows + E, vào Desktop, Documents và Pictures xem file cá nhân còn đủ không. Mở thử 2–3 ứng dụng từng hay lỗi trước đây, dùng máy bình thường khoảng 30 phút xem còn văng app hay báo lỗi nữa không. Nếu mọi thứ chạy ổn, bạn đã xong — nhớ bật lại điểm khôi phục hoặc File History để lần sau có sự cố còn đường quay lại."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "pc",
+        "windows 11",
+        "reset this pc",
+        "dat lai may",
+        "cai lai windows",
+        "giu file",
+        "khoi phuc"
+      ],
+      "title": "PC Windows 11: đặt lại máy (Reset this PC) khi máy lỗi nặng mà vẫn giữ được file cá nhân",
+      "id": 183,
+      "img": "assets/pc-dat-lai-may-reset-windows.jpg"
     }
   ],
   "subs": {
