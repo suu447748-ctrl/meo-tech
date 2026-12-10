@@ -5603,6 +5603,38 @@
       "title": "Bảng tra cứu điện áp chuẩn tất cả các khối trên main: nguồn, CPU, RAM, UFS, màn hình, sạc, loa, camera, sóng, cảm biến",
       "id": 180,
       "img": "assets/bang-tra-dien-ap-tat-ca-cac-khoi-master-chart.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Mỗi lần chuyển cửa sổ bạn lại phải với tay lấy chuột, bấm Alt + Tab hay mò nút Task View. Touchpad của laptop Windows 11 đã có sẵn đủ cử chỉ chạm và vuốt bằng 2, 3, 4 ngón — học một lần là dùng được ngay, khỏi mang chuột theo.",
+      "mins": 4,
+      "note": "Các cử chỉ 3 và 4 ngón chỉ chạy trên precision touchpad — hầu hết laptop Windows 11 đời mới đều có. Nếu máy bạn không thấy mục Three-finger gestures trong Cài đặt thì touchpad có thể không hỗ trợ, hoặc driver chưa đúng — cập nhật driver qua Cài đặt > Windows Update > Kiểm tra cập nhật, hoặc tải driver touchpad trên trang hỗ trợ của hãng laptop. Nếu touchpad chạm lúc được lúc không, con trỏ nhảy loạn thì xem bài laptop touchpad không di chuyển (id 65); vẫn không được thì mang ra tiệm kiểm tra touchpad. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/help/17206 — trang \"Touch gestures for Windows\", đã kiểm tra còn mở được, có đủ bảng cử chỉ touchpad và các bước đổi cử chỉ trong Cài đặt.",
+      "steps": [
+        "Nhận biết lúc nào nên dùng cử chỉ touchpad: bạn đang lướt web, soạn văn bản mà cứ phải với tay lấy chuột để chuyển cửa sổ, cuộn trang hay phóng to chữ. Lúc này touchpad đã có sẵn các cử chỉ — bạn chỉ cần kiểm tra máy có hỗ trợ không: bấm tổ hợp phím Win + I để mở Cài đặt, chọn Bluetooth & thiết bị (Bluetooth & devices) ở cột bên trái, rồi chọn Touchpad. Nếu trong trang này bạn thấy mục Three-finger gestures và Four-finger gestures thì máy hỗ trợ đầy đủ.",
+        "Cử chỉ 1 ngón và 2 ngón — dùng hằng ngày: chạm nhẹ 1 lần lên touchpad là chọn (tương đương bấm chuột trái); chạm cùng lúc bằng 2 ngón, hoặc nhấn xuống góc phải dưới của touchpad, là mở menu chuột phải. Muốn cuộn trang web hay tài liệu, đặt 2 ngón lên touchpad rồi trượt lên, xuống, sang trái hoặc sang phải. Muốn phóng to chữ nhỏ trong trình duyệt, ảnh hay file PDF, đặt 2 ngón rồi chụm lại để thu nhỏ hoặc tách ra để phóng to.",
+        "Cử chỉ 3 ngón — chuyển cửa sổ và về màn hình chính: đặt 3 ngón lên touchpad rồi vuốt lên để mở Task View, xem tất cả cửa sổ đang mở rồi chạm vào cửa sổ muốn dùng. Vuốt 3 ngón xuống là thu hết cửa sổ lại để hiện màn hình desktop; vuốt 3 ngón lên lần nữa là đưa các cửa sổ trở lại như cũ. Vuốt 3 ngón sang trái hoặc sang phải để chuyển qua lại giữa các ứng dụng, cửa sổ bạn vừa dùng — tương tự như bấm Alt + Tab nhưng mượt hơn.",
+        "Cử chỉ 4 ngón — đổi màn hình ảo: đặt 4 ngón lên touchpad rồi vuốt sang trái hoặc sang phải để chuyển qua lại giữa các màn hình ảo (Virtual Desktop). Muốn dùng được cử chỉ này thì máy phải có ít nhất 2 màn hình ảo — tạo trước bằng cách bấm Win + Tab rồi bấm nút New desktop, hoặc xem bài dùng Màn hình ảo trên PC (id 152) để biết cách tạo và đặt tên từng màn hình.",
+        "Đổi hướng cuộn và tốc độ con trỏ nếu dùng chưa quen: vẫn ở trang Cài đặt > Bluetooth & thiết bị > Touchpad, kéo xuống mục Scroll & zoom. Nếu trượt 2 ngón xuống mà trang lại chạy lên (ngược với thói quen của bạn), bấm vào menu Scrolling direction và đổi sang hướng còn lại. Kéo thanh trượt Cursor speed sang phải nếu con trỏ chạy chậm, sang trái nếu con trỏ chạy quá nhanh khó điều khiển.",
+        "Tùy chỉnh cử chỉ 3 và 4 ngón theo ý bạn: ở trang Touchpad, bấm mở mục Three-finger gestures rồi bấm vào từng menu thả xuống để chọn hành động cho Swipes (vuốt) và Taps (chạm). Ví dụ bạn có thể đặt vuốt 3 ngón sang trái/phải là Switch apps and show desktop (chuyển ứng dụng), hoặc đổi thành Change audio and volume (chỉnh âm lượng) nếu bạn hay nghe nhạc. Làm tương tự với mục Four-finger gestures — đặt vuốt 4 ngón là Switch desktops and show desktop để chuyển màn hình ảo.",
+        "Cử chỉ nâng cao — gán riêng từng thao tác: ở cuối trang Touchpad, bấm vào mục Advanced gestures. Tại đây bạn gán riêng từng thao tác của 3 ngón và 4 ngón: chạm (tap), vuốt lên, vuốt xuống, vuốt trái, vuốt phải. Ví dụ gán chạm 3 ngón là mở Tìm kiếm (Search), gán vuốt 3 ngón lên là phát/tạm dừng nhạc (Play/pause), gán vuốt 3 ngón sang phải là chuyển bài hát tiếp theo (Next track). Muốn quay về mặc định thì đặt lại các menu này về giá trị ban đầu.",
+        "Test lại: mở 3 cửa sổ cùng lúc — trình duyệt, Word và File Explorer (bấm Win + E để mở File Explorer). Vuốt 3 ngón lên để mở Task View, chạm vào cửa sổ Word. Vuốt 3 ngón sang trái rồi sang phải để chuyển qua lại giữa Word và trình duyệt. Vuốt 3 ngón xuống để về màn hình desktop, vuốt 3 ngón lên để đưa các cửa sổ trở lại. Nếu đã tạo 2 màn hình ảo, vuốt 4 ngón sang phải để đổi sang màn hình còn lại. Làm được cả 4 thao tác này trong 1 phút là bạn đã dùng thành thạo cử chỉ touchpad."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "cu chi touchpad",
+        "touchpad",
+        "windows 11",
+        "laptop",
+        "vuot 3 ngon",
+        "vuot 4 ngon",
+        "task view",
+        "man hinh ao"
+      ],
+      "title": "Laptop Windows 11: dùng cử chỉ touchpad (chạm, vuốt 2–3–4 ngón) — lướt web, chuyển cửa sổ, đổi màn hình ảo không cần chuột",
+      "id": 181,
+      "img": "assets/laptop-cu-chi-touchpad.jpg"
     }
   ],
   "subs": {
