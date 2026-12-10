@@ -5698,6 +5698,34 @@
       "title": "PC Windows 11: đặt lại máy (Reset this PC) khi máy lỗi nặng mà vẫn giữ được file cá nhân",
       "id": 183,
       "img": "assets/pc-dat-lai-may-reset-windows.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Cho người khác mượn điện thoại mà không sợ họ mở lung tung: bật Ghim ứng dụng, ghim đúng 1 app rồi đưa máy — muốn thoát ra phải nhập đúng mã mở khóa của bạn.",
+      "mins": 3,
+      "note": "Ghim màn hình chỉ khóa ở mức ứng dụng: người mượn vẫn xem được mọi nội dung trong app đã ghim, nên đừng ghim app chứa tin nhắn, ảnh hay tài khoản riêng tư. Nếu máy bạn không có mục Ghim ứng dụng thì đó là máy đã bị hãng lược bỏ tính năng này, không có cách bật thêm. Hướng dẫn từng bước chính thức của Google: https://support.google.com/android/answer/9455138",
+      "steps": [
+        "Nhận biết: bạn cần đưa điện thoại cho người khác xem 1 thứ duy nhất — ví dụ cho con xem YouTube, cho bạn xem ảnh — nhưng không muốn họ bấm vào tin nhắn, Zalo, ngân hàng hay thư viện ảnh của bạn. Tính năng Ghim ứng dụng (App pinning) có sẵn trên hầu hết máy Android (từ Android 5.0 trở lên) sẽ khóa màn hình ở đúng 1 app.",
+        "Bật tính năng ghim: mở Cài đặt, bấm vào Bảo mật (một số máy ghi là Bảo mật và vị trí), bấm Nâng cao, bấm Ghim ứng dụng, rồi gạt công tắc Ghim ứng dụng sang Bật. Trên máy Samsung, đường dẫn có thể là Cài đặt > Bảo mật và riêng tư > Cài đặt bảo mật khác > Ghim ứng dụng. Nếu tìm mãi không thấy, bấm vào ô tìm kiếm ngay trong Cài đặt rồi gõ 'Ghim ứng dụng'.",
+        "Bật thêm lớp khóa khi gỡ ghim: ngay trong màn hình Ghim ứng dụng, nếu thấy dòng 'Yêu cầu mã PIN trước khi bỏ ghim' (Ask for PIN before unpinning) thì bật luôn. Nhờ đó, người mượn máy không thể tự gỡ ghim mà phải có mã mở khóa của bạn.",
+        "Ghim 1 app: mở đúng app bạn muốn cho mượn, ví dụ YouTube. Vuốt từ dưới màn hình lên giữa rồi giữ tay khoảng 1 giây để mở màn hình Tổng quan (Recent apps). Máy nào dùng điều hướng 3 nút thì bấm nút hình vuông Tổng quan ở thanh dưới. Bấm vào biểu tượng của app ở phía trên ảnh xem trước, rồi bấm Ghim (biểu tượng hình cái ghim).",
+        "Kiểm tra lại: thử bấm nút Home và nút Quay lại — cả hai đều không thoát được khỏi app đang ghim. Lúc này bạn yên tâm đưa máy cho người khác, họ chỉ dùng được đúng app đó.",
+        "Gỡ ghim khi lấy lại máy: vuốt từ dưới màn hình lên rồi giữ tay khoảng 1 giây (máy dùng điều hướng 3 nút thì bấm và giữ đồng thời nút Quay lại và nút Tổng quan). Máy sẽ hỏi mã PIN, mẫu hình hoặc mật khẩu mở khóa của bạn — nhập đúng mã thì màn hình mới được gỡ ghim và trở lại bình thường."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "ghim man hinh",
+        "app pinning",
+        "android",
+        "bao mat",
+        "cho muon dien thoai",
+        "khoa ung dung"
+      ],
+      "title": "Điện thoại Android: ghim màn hình khi cho người khác mượn máy — chỉ dùng được đúng 1 app, khỏi lo bị mở lung tung",
+      "id": 184,
+      "img": "assets/dien-thoai-ghim-man-hinh.jpg"
     }
   ],
   "subs": {
