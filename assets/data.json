@@ -5635,6 +5635,37 @@
       "title": "Laptop Windows 11: dùng cử chỉ touchpad (chạm, vuốt 2–3–4 ngón) — lướt web, chuyển cửa sổ, đổi màn hình ảo không cần chuột",
       "id": 181,
       "img": "assets/laptop-cu-chi-touchpad.jpg"
+    },
+    {
+      "brand": "Realme",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Realme Note 70T đơ hoàn toàn cảm ứng, chạm không nhận: thay 2 con trở 1k được khoanh đỏ ở mép dưới main theo ảnh.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Bài sửa phần cứng theo ảnh thật, dành cho thợ sửa chữa. Thay trở trên main cần dụng cụ khò hàn chuyên dụng, không nên tự làm nếu chưa có kinh nghiệm.",
+      "steps": [
+        "Nhận biết: Realme Note 70T màn hình vẫn hiển thị bình thường nhưng cảm ứng đơ hoàn toàn, chạm chỗ nào cũng không nhận.",
+        "Thử bước đơn giản trước: khởi động lại máy, gỡ miếng dán cường lực ra rồi thử lại, lau sạch màn hình, thử chạm ở nhiều vị trí khác nhau. Nếu cảm ứng vẫn đơ hoàn toàn thì lỗi nằm ở phần cứng bên trong.",
+        "Tháo máy, ngắt pin trước khi chạm vào main. Kiểm tra sơ bộ: xem socket màn hình và cáp cảm ứng có lỏng, oxy hóa hay đứt không, main có dấu hiệu chạm chập hay vết nước quanh khu vực đường cảm ứng không.",
+        "Vị trí trong ảnh: 2 con trở được khoanh đỏ nằm ở mép dưới của main, vị trí khoanh đỏ ở cạnh dưới tấm main (xem hình phóng to trong ảnh). Đây là 2 con trở cần thay theo hướng dẫn trong ảnh.",
+        "Thay 2 con trở được khoanh đỏ: gỡ 2 con trở cũ ra, vệ sinh chân hàn, thay vào mỗi vị trí 1 con trở 1k, hàn chắc chân.",
+        "Lắp pin lại, test cảm ứng trước khi ráp máy: chạm thử khắp màn hình, test kéo, vuốt, gõ bàn phím, mở ứng dụng. Cảm ứng phải nhận đều mọi vị trí mới được ráp kín máy.",
+        "Nếu thay 2 con trở 1k mà cảm ứng vẫn đơ, mang máy ra tiệm để đo đường cảm ứng trên main, kiểm tra tiếp socket màn hình và cáp cảm ứng."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "realme",
+        "note 70t",
+        "do cam ung",
+        "liet cam ung",
+        "thay tro",
+        "tro 1k",
+        "main"
+      ],
+      "title": "Realme Note 70T đơ hoàn toàn cảm ứng: thay 2 con trở 1k được khoanh",
+      "id": 182,
+      "img": "assets/realme-note-70t-do-cam-ung-thay-2-tro-1k.jpg"
     }
   ],
   "subs": {
