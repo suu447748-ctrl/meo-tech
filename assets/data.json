@@ -5726,6 +5726,38 @@
       "title": "Điện thoại Android: ghim màn hình khi cho người khác mượn máy — chỉ dùng được đúng 1 app, khỏi lo bị mở lung tung",
       "id": 184,
       "img": "assets/dien-thoai-ghim-man-hinh.jpg"
+    },
+    {
+      "brand": "Xiaomi",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Mi 11T 5G mất đèn màn hình, máy vẫn chạy nhưng màn tối đen: câu tắt con linh kiện to và gỡ bỏ con nhỏ ở vị trí khoanh đỏ gần socket màn hình theo ảnh.",
+      "fit": "contain",
+      "mins": 5,
+      "note": "Đây là lỗi phần cứng trên main, cần tháo máy và hàn câu tắt trên mạch — bạn nên mang ra thợ sửa chữa có kinh nghiệm, không tự làm nếu chưa quen tay hàn.",
+      "steps": [
+        "Nhận biết lỗi: Mi 11T 5G mất đèn màn hình — máy vẫn lên nguồn, vẫn có tiếng, vẫn rung nhưng màn hình tối đen không hiện gì; soi đèn pin vào màn vẫn thấy mờ mờ hình thì đúng là mất đèn nền (backlight), khác với màn chết hẳn hay máy sập nguồn.",
+        "Thử bước đơn giản trước: khởi động lại máy, tăng độ sáng màn hình lên mức cao nhất, thử màn hình khác còn tốt để loại trừ lỗi màn. Nếu màn khác vẫn tối thì lỗi nằm trên main, ở mạch đèn nền.",
+        "Tháo máy và ngắt pin trước khi làm việc trên main để tránh chập mạch trong lúc hàn.",
+        "Xác định vị trí theo ảnh: 2 con linh kiện được khoanh đỏ nằm ngay phía trên socket màn hình (cổng cắm cáp màn), xem hình phóng to trong ảnh — con to ở bên trái, con nhỏ ở bên phải.",
+        "Câu tắt con to: nối tắt (câu dây) qua con linh kiện to được khoanh đỏ như ảnh chỉ, hàn chắc chân.",
+        "Gỡ bỏ con nhỏ: gỡ con linh kiện nhỏ bên cạnh ra khỏi main, vệ sinh sạch chân hàn.",
+        "Lắp pin lại, lắp màn hình vào và bật máy thử: đèn màn hình sáng lại bình thường thì test thêm cảm ứng, hiển thị và độ sáng trước khi ráp máy hoàn chỉnh.",
+        "Nếu làm xong mà màn vẫn tối thì mang ra tiệm để đo kiểm đường đèn nền trên main."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "xiaomi",
+        "mi 11t",
+        "mi 11t 5g",
+        "mat den man hinh",
+        "backlight",
+        "cau tat",
+        "sua chua"
+      ],
+      "title": "Xiaomi Mi 11T 5G mất đèn màn hình: câu tắt con to, gỡ bỏ con nhỏ theo ảnh",
+      "id": 185,
+      "img": "assets/mi-11t-5g-mat-den-cau-tat-go-bo.jpg"
     }
   ],
   "subs": {
