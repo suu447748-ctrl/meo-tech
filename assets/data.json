@@ -5853,6 +5853,34 @@
       "title": "Vivo Y02t sạc báo cổng USB có tinh thể lạ: thay con trở được khoanh theo ảnh",
       "id": 188,
       "img": "assets/vivo-y02t-sac-bao-cong-usb-tinh-the-la-thay-tro.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Nhà có khách xin Wi-Fi mà mật khẩu dài, khó đọc: mở mã QR ngay trong Cài đặt, khách giơ camera quét là kết nối, bạn không cần nhớ hay đọc từng ký tự.",
+      "mins": 3,
+      "note": "Lưu ý bảo mật: mã QR này chứa nguyên mật khẩu Wi-Fi, ai chụp lại được mã là vào được mạng nhà bạn bất cứ lúc nào — đừng đăng ảnh chụp mã QR lên Facebook, Zalo công khai hay dán ở nơi người lạ qua lại. Nếu lỡ để lộ, hãy đổi mật khẩu Wi-Fi trên router (đăng nhập trang quản trị router, mục Wireless/Wi-Fi > đổi mật khẩu, lưu lại) rồi kết nối lại các máy trong nhà bằng mật khẩu mới. Chỉ cần mang máy ra tiệm khi Wi-Fi bật không lên, không thấy bất kỳ mạng nào xung quanh dù đứng cạnh router — đó có thể là lỗi phần cứng, không còn là chuyện cài đặt. Hướng dẫn từng bước chính thức của Google: https://support.google.com/pixelphone/answer/2819519",
+      "steps": [
+        "Nhận biết: điện thoại của bạn đang kết nối sẵn vào Wi-Fi nhà, nhưng bạn không nhớ mật khẩu hoặc mật khẩu có nhiều ký tự hoa, thường, số, dấu gạch dưới rất khó đọc cho người khác gõ đúng. Từ Android 10 trở lên, máy tự tạo mã QR chứa tên mạng và mật khẩu — người kia quét mã là vào mạng, không cần gõ gì.",
+        "Cách nhanh nhất (máy Android gần gốc như Pixel, Nokia, Motorola): vuốt từ cạnh trên màn hình xuống 2 lần để mở Cài đặt nhanh, bấm ô Internet, kiểm tra máy đang kết nối đúng mạng Wi-Fi muốn chia sẻ, rồi bấm Chia sẻ Wi-Fi (Share Wi-Fi) ở góc dưới bên trái. Máy hỏi vân tay, khuôn mặt hoặc mã PIN mở khóa thì xác thực, mã QR sẽ hiện ra giữa màn hình.",
+        "Cách qua Cài đặt (áp dụng được cả khi muốn chia sẻ mạng đã lưu nhưng chưa kết nối): mở Cài đặt > Mạng & Internet > Internet, bấm biểu tượng bánh răng cạnh tên mạng Wi-Fi, rồi bấm Chia sẻ (Share) và xác thực bằng vân tay hoặc mã PIN. Trên máy Samsung: mở Cài đặt > Kết nối > Wi-Fi, bấm biểu tượng bánh răng cạnh mạng đang kết nối, rồi bấm Mã QR ở cuối màn hình. Nhiều máy còn hiện luôn mật khẩu dạng chữ ngay dưới mã QR, tiện khi bạn cần đọc lại.",
+        "Máy của người nhận quét mã: cách 1 — mở ứng dụng Camera, hướng vào mã QR trên máy bạn, giữ yên 1–2 giây, khi hiện thông báo tên mạng Wi-Fi thì bấm vào thông báo, rồi bấm Kết nối (Tham gia mạng). Cách 2 trên Android — mở Cài đặt > Mạng & Internet > Internet, kéo xuống cuối danh sách, bấm biểu tượng mã QR cạnh dòng Thêm mạng, rồi hướng camera vào mã QR. iPhone cũng quét được bằng Camera như cách 1.",
+        "Kiểm tra lại: trên máy người nhận, vuốt xuống mở Cài đặt nhanh, ô Wi-Fi/Internet phải hiện tên mạng nhà bạn và chữ Đã kết nối. Mở thử một trang web hoặc video bất kỳ — tải được là xong. Nếu quét mãi không nhận, tăng độ sáng màn hình máy bạn lên mức cao nhất, lau sạch camera máy người nhận và đưa 2 máy cách nhau khoảng 15–20 cm, đừng để bóng tay che mã QR.",
+        "Nếu máy bạn không có nút Chia sẻ/Mã QR: kiểm tra phiên bản Android tại Cài đặt > Giới thiệu về điện thoại > Phiên bản Android — máy dưới Android 10 không có tính năng này. Máy Android 10 trở lên mà vẫn không thấy nút thì thử tìm trong ô tìm kiếm của Cài đặt với từ khóa 'Wi-Fi', hoặc cập nhật phần mềm tại Cài đặt > Hệ thống > Cập nhật phần mềm rồi thử lại."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "chia se wifi",
+        "ma qr wifi",
+        "mat khau wifi",
+        "android",
+        "quet ma qr",
+        "ket noi wifi"
+      ],
+      "title": "Điện thoại Android: chia sẻ Wi-Fi bằng mã QR — khách quét 1 lần là vào mạng, khỏi đọc mật khẩu dài",
+      "id": 189,
+      "img": "assets/dien-thoai-chia-se-wifi-ma-qr.jpg"
     }
   ],
   "subs": {
