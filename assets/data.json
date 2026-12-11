@@ -5786,6 +5786,40 @@
       "sub": "Phần mềm",
       "id": 186,
       "img": "assets/laptop-xem-mat-khau-wifi.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Bạn hay quên việc vặt vì ghi ra giấy rồi thất lạc? Sticky Notes có sẵn trên Windows 11 giúp bạn ghi chú nhanh trong 3 giây, ghim lên màn hình, đổi màu phân loại và đồng bộ sang điện thoại bằng tài khoản Microsoft — khỏi cài thêm app nào.",
+      "mins": 3,
+      "note": "Sticky Notes là ứng dụng có sẵn của Windows 10 và 11, không cần cài thêm app lạ. Nếu mở app mà không thấy nút Sign in hoặc ghi chú không đồng bộ sang máy khác, hãy mở Microsoft Store cập nhật Sticky Notes lên bản mới nhất rồi đăng nhập lại bằng đúng 1 tài khoản Microsoft trên mọi thiết bị. Nếu app báo lỗi không mở được sau khi cập nhật Windows, hãy gỡ app trong Cài đặt > Ứng dụng > Ứng dụng đã cài đặt rồi cài lại từ Microsoft Store — ghi chú đã đồng bộ sẽ tự tải về lại khi bạn đăng nhập. Mang máy ra tiệm chỉ khi app lỗi liên tục sau khi đã gỡ và cài lại, vì đó có thể là lỗi hệ thống Windows chứ không phải lỗi của Sticky Notes.",
+      "steps": [
+        "Nhận biết khi nào cần dùng: bạn hay quên việc vặt trong ngày (gọi điện cho khách, mua đồ, deadline nộp file), ghi ra giấy thì thất lạc, mở Word hay Notepad thì chậm. Sticky Notes là app ghi chú có sẵn trên Windows 10 và 11, mở lên là gõ được ngay, ghi chú tự lưu và vẫn nằm trên màn hình sau khi bạn tắt máy rồi mở lại.",
+        "Mở Sticky Notes: bấm nút Start (biểu tượng Windows ở góc dưới bên trái màn hình), gõ chữ \"Sticky Notes\" rồi bấm Enter. Nếu gõ mà không thấy app, mở Microsoft Store, gõ tìm \"Microsoft Sticky Notes\" rồi bấm Cài đặt (Install) — app miễn phí của Microsoft.",
+        "Tạo ghi chú mới: trong cửa sổ danh sách ghi chú, bấm dấu cộng (+) ở góc trên bên trái, hoặc bấm tổ hợp phím Ctrl + N trên bàn phím. Gõ nội dung vào ghi chú — ví dụ \"18h đón con, mua sữa và bánh mì\". Bạn không cần bấm nút Lưu: ghi chú tự lưu ngay khi bạn gõ.",
+        "Định dạng cho dễ đọc: bôi đen đoạn chữ cần nhấn mạnh rồi dùng thanh công cụ ở dưới cùng của ghi chú, hoặc dùng phím tắt: Ctrl + B để in đậm, Ctrl + I để in nghiêng, Ctrl + U để gạch chân, Ctrl + Shift + L để thêm gạch đầu dòng, Ctrl + T để gạch ngang chữ. Ví dụ: in đậm dòng \"GẤP: nộp báo cáo trước 17h\".",
+        "Đổi màu để phân loại: mở ghi chú, bấm dấu ba chấm (...) ở góc trên bên phải rồi chọn 1 trong 6 màu có sẵn. Gợi ý cách dùng: màu vàng cho việc gấp, màu hồng cho việc cá nhân, màu xanh lá cho việc đã xong, màu xanh dương cho việc công việc. Màu giúp bạn liếc mắt là biết ghi chú nào quan trọng.",
+        "Tìm lại ghi chú cũ: trong cửa sổ danh sách ghi chú, bấm vào ô tìm kiếm ở phía trên cùng rồi gõ từ khóa — ví dụ gõ \"báo cáo\" — hoặc bấm Ctrl + F. Danh sách sẽ chỉ hiện những ghi chú có chứa từ đó. Muốn về lại danh sách đầy đủ, xóa từ khóa trong ô tìm kiếm hoặc bấm dấu X trong ô tìm kiếm.",
+        "Ghim Sticky Notes lên thanh tác vụ để mở nhanh lần sau: khi app đang mở, chuột phải vào biểu tượng Sticky Notes trên thanh tác vụ (dải ngang dưới cùng màn hình) rồi chọn \"Pin to taskbar\". Từ nay mỗi lần cần ghi chú, bạn chỉ cần bấm 1 cái vào biểu tượng đó. Muốn tạo ghi chú mới ngay mà không cần mở danh sách, chuột phải vào biểu tượng trên thanh tác vụ rồi chọn \"New note\".",
+        "Đồng bộ ghi chú sang máy khác và điện thoại: trong cửa sổ danh sách ghi chú, bấm biểu tượng bánh răng Cài đặt (Settings) ở góc trên bên phải, bấm \"Sign in\" rồi đăng nhập bằng tài khoản Microsoft của bạn, sau đó bấm \"Continue\". Từ nay ghi chú sẽ tự đồng bộ: mở trên máy tính khác đăng nhập cùng tài khoản là thấy, trên điện thoại thì mở app OneNote rồi bấm mục \"Sticky Notes\" ở góc dưới bên phải, trên trình duyệt thì vào onenote.com/stickynotes.",
+        "Xóa ghi chú đã làm xong: mở ghi chú đó, bấm dấu ba chấm (...) ở góc trên bên phải rồi chọn Delete, hoặc bấm Ctrl + D rồi bấm xác nhận. Lưu ý: ghi chú bị xóa là mất hẳn, không có thùng rác để khôi phục, nên chỉ xóa những việc bạn đã làm xong chắc chắn.",
+        "Test lại: tạo 1 ghi chú thử ghi \"Mua sữa, 18h đón con\", đóng app rồi bấm lại biểu tượng Sticky Notes trên thanh tác vụ — ghi chú vẫn còn nguyên, đúng vị trí và đúng màu bạn đã chọn. Sau đó thử mở OneNote trên điện thoại, vào mục Sticky Notes: nếu thấy ghi chú thử đó hiện ra thì đồng bộ đã chạy đúng.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-us/topic/86b36182-fdf5-4f9b-af7a-2846f83263f5 — trang \"Get started with Sticky Notes\", có đủ các bước mở app, đăng nhập đồng bộ, tạo ghi chú, tìm kiếm và đổi màu."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "sticky notes",
+        "ghi chu",
+        "windows 11",
+        "dong bo",
+        "microsoft",
+        "ghi chu nhanh",
+        "pc"
+      ],
+      "title": "PC Windows 11: ghi chú nhanh bằng Sticky Notes — mở trong 3 giây, ghim lên màn hình, đồng bộ sang điện thoại",
+      "id": 187,
+      "img": "assets/pc-ghi-chu-nhanh-sticky-notes.jpg"
     }
   ],
   "subs": {
