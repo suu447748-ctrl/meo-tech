@@ -5820,6 +5820,39 @@
       "title": "PC Windows 11: ghi chú nhanh bằng Sticky Notes — mở trong 3 giây, ghim lên màn hình, đồng bộ sang điện thoại",
       "id": 187,
       "img": "assets/pc-ghi-chu-nhanh-sticky-notes.jpg"
+    },
+    {
+      "brand": "Vivo",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Vivo Y02t cắm sạc bị báo trong cổng USB có tinh thể lạ, vệ sinh cổng và đổi cáp sạc vẫn không hết. Ảnh sửa chữa chỉ rõ cách khắc phục: thay con trở được khoanh đỏ ở mép dưới main.",
+      "fit": "contain",
+      "mins": 3,
+      "note": "Lưu ý: ảnh không ghi trị số của con trở nên bạn không tự đoán trị số — hãy lấy con trở cùng loại từ main xác hoặc đo kiểm trước khi thay. Nếu thay xong máy vẫn báo tinh thể lạ, cần kiểm tra tiếp cổng sạc và các linh kiện quanh khu vực đó bằng kính hiển vi; nếu không có đồ nghề hàn khò và kính hiển vi, bạn nên mang máy ra tiệm sửa chữa main để tránh làm hỏng mạch.",
+      "steps": [
+        "Nhận biết lỗi: cắm sạc vào Vivo Y02t, máy báo cảnh báo trong cổng USB có tinh thể lạ (vật lạ) và không nhận sạc bình thường, dù cổng sạc nhìn bên ngoài không thấy bẩn hay vật lạ rõ ràng.",
+        "Thử bước đơn giản trước khi tháo máy: rút sạc, soi đèn kiểm tra cổng USB, vệ sinh nhẹ cổng sạc, rồi thử lại bằng cáp và củ sạc khác còn tốt. Nếu máy vẫn báo tinh thể lạ thì lỗi nằm trên main, chuyển sang bước dưới.",
+        "Tháo máy và ngắt kết nối pin trước khi thao tác trên main để tránh chập mạch. Đặt main lên bàn sửa, xác định khu vực ở mép dưới main như trong ảnh.",
+        "Tìm đúng con trở được khoanh đỏ trong ảnh: vị trí của nó được đánh dấu vòng đỏ trên ảnh main và có hình phóng to khoanh rõ con trở cần thay. Đối chiếu kỹ vị trí trên main thật với hình phóng to trước khi khò, tránh thay nhầm con bên cạnh.",
+        "Thay con trở được khoanh bằng con trở cùng loại, cùng kích thước (lấy từ main xác cùng dòng hoặc linh kiện tương đương). Hàn lại chắc chắn hai đầu, kiểm tra không bị chập, không lệch chân và không làm bong mạch xung quanh.",
+        "Lắp lại máy, nối pin và cắm sạc test: máy không còn báo cổng USB có tinh thể lạ, nhận sạc ổn định và không nóng bất thường ở khu vực vừa thay. Test đạt rồi mới ráp máy hoàn chỉnh."
+      ],
+      "sub": "Sửa chữa",
+      "tags": [
+        "vivo",
+        "y02t",
+        "sac",
+        "cong usb",
+        "tinh the la",
+        "vat la",
+        "thay tro",
+        "dien tro",
+        "loi sac",
+        "bao loi sac"
+      ],
+      "title": "Vivo Y02t sạc báo cổng USB có tinh thể lạ: thay con trở được khoanh theo ảnh",
+      "id": 188,
+      "img": "assets/vivo-y02t-sac-bao-cong-usb-tinh-the-la-thay-tro.jpg"
     }
   ],
   "subs": {
