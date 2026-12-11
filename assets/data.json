@@ -5758,6 +5758,34 @@
       "title": "Xiaomi Mi 11T 5G mất đèn màn hình: câu tắt con to, gỡ bỏ con nhỏ theo ảnh",
       "id": 185,
       "img": "assets/mi-11t-5g-mat-den-cau-tat-go-bo.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Khách đến nhà hỏi mật khẩu Wi-Fi, hay mua điện thoại mới cần nhập lại mật khẩu mà bạn quên mất. Laptop Windows 11 đã lưu sẵn mật khẩu của mọi mạng Wi-Fi từng kết nối — xem lại chỉ mất 30 giây, khỏi gọi nhà mạng hay reset router.",
+      "mins": 4,
+      "note": "Cách này chỉ xem được mật khẩu của những mạng Wi-Fi mà chính chiếc laptop này đã từng kết nối. Nếu laptop chưa từng kết nối mạng đó thì không xem được — lúc này bạn xem mật khẩu mặc định in trên tem dán dưới đáy router, hoặc đăng nhập trang quản trị của router theo hướng dẫn của nhà mạng. Đừng gửi mật khẩu Wi-Fi cho người lạ qua tin nhắn. Nếu bấm Show mà Windows hỏi quyền quản trị thì bạn phải đăng nhập bằng tài khoản administrator của máy; nếu tài khoản đang dùng là tài khoản khách (Guest) thì không xem được. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/windows/experience/connectivity-networking/connect-to-a-wi-fi-network-in-windows — mục \"Find your Wi-Fi network password in Windows\", đã kiểm tra còn mở được, có đủ các bước xem mật khẩu trong Cài đặt và trang Manage known networks.",
+      "steps": [
+        "Nhận biết khi nào cần xem lại mật khẩu Wi-Fi: khách đến nhà hỏi mật khẩu để vào mạng, bạn mua điện thoại hoặc máy tính bảng mới cần nhập lại mật khẩu, hay bạn vừa đổi điện thoại mà không nhớ mật khẩu Wi-Fi nhà mình. Chỉ cần chiếc laptop này đã từng kết nối mạng đó một lần, mật khẩu vẫn còn lưu trong máy — bạn xem lại được ngay, không cần reset router, không cần gọi nhà mạng.",
+        "Cách 1 — xem mật khẩu của mạng đang kết nối (nhanh nhất, 30 giây): bấm tổ hợp phím Win + I để mở Cài đặt, chọn Network & internet (Mạng & Internet) ở cột bên trái. Ở đầu trang, bạn sẽ thấy tên mạng Wi-Fi đang kết nối — bấm nút Properties (Thuộc tính) ngay bên cạnh tên mạng. Trong trang thuộc tính, kéo xuống tìm dòng Wi-Fi network password (Mật khẩu mạng Wi-Fi) rồi bấm nút Show (Hiển thị) bên cạnh. Mật khẩu hiện ra ngay trong ô, bạn gõ lại hoặc sao chép để nhập sang thiết bị khác.",
+        "Cách 2 — xem mật khẩu của mạng đã lưu nhưng hiện không kết nối: trong Cài đặt, chọn Network & internet > Wi-Fi > Manage known networks (Quản lý mạng đã biết). Bạn sẽ thấy danh sách mọi mạng Wi-Fi laptop từng kết nối. Bấm vào tên mạng cần xem, rồi bấm nút Show (Hiển thị) bên cạnh dòng Wi-Fi network password. Cách này dùng được cho cả mạng ở nhà, mạng ở cơ quan hay mạng quán cà phê bạn từng vào — miễn là laptop đã lưu mạng đó. Trên cùng trang này, Windows còn hiện mã QR của mạng: mở camera điện thoại quét mã là vào mạng ngay, khỏi gõ mật khẩu.",
+        "Cách 3 — dùng lệnh netsh để xem mật khẩu của bất kỳ mạng nào đã lưu (dùng khi 2 cách trên không có nút Show vì bản Windows 11 cũ): bấm chuột phải vào nút Start ở góc dưới bên trái màn hình, chọn Terminal (Admin) rồi bấm Yes khi Windows hỏi quyền. Trong cửa sổ đen hiện ra, gõ lệnh netsh wlan show profiles rồi bấm Enter — màn hình liệt kê toàn bộ mạng Wi-Fi đã lưu, bạn ghi đúng tên mạng cần xem, kể cả chữ hoa, chữ thường và dấu cách. Sau đó gõ lệnh netsh wlan show profile name=\"Tên mạng\" key=clear rồi bấm Enter, nhớ thay \"Tên mạng\" bằng đúng tên vừa thấy (ví dụ: netsh wlan show profile name=\"Wifi Nha Minh\" key=clear). Kéo lên tìm dòng Key Content trong mục Security settings — dãy ký tự bên cạnh chính là mật khẩu Wi-Fi.",
+        "Test lại ngay: lấy điện thoại hoặc máy tính bảng khác, mở Cài đặt > Wi-Fi, chọn đúng tên mạng rồi nhập mật khẩu vừa xem được. Nếu máy kết nối được và vào mạng bình thường là mật khẩu đúng. Còn nếu bạn dùng mã QR ở Cách 2 thì mở camera điện thoại, quét mã trên màn hình laptop, điện thoại sẽ tự hỏi có kết nối mạng này không — bấm Kết nối là xong, không cần gõ gì.",
+        "Lưu ý khi không xem được: nếu bấm Show mà ô mật khẩu trống trơn, hoặc lệnh netsh không hiện dòng Key Content, nghĩa là mạng đó là mạng mở không đặt mật khẩu — bạn cứ kết nối thẳng, không cần nhập gì. Nếu danh sách Manage known networks không có tên mạng bạn cần, nghĩa là laptop chưa từng kết nối mạng đó — lúc này chỉ còn cách xem tem dán dưới đáy router hoặc nhờ người đã kết nối mạng đó xem giúp. Sau khi chia sẻ xong, bạn nên cất mật khẩu vào một chỗ an toàn (ví dụ ghi vào ứng dụng ghi chú có khóa), để lần sau khỏi phải xem lại."
+      ],
+      "tags": [
+        "wifi",
+        "mat khau wifi",
+        "windows 11",
+        "mang khong day",
+        "netsh",
+        "chia se wifi"
+      ],
+      "title": "Laptop Windows 11: quên mật khẩu Wi-Fi — xem lại mật khẩu đã lưu trong 30 giây, khỏi gọi nhà mạng",
+      "sub": "Phần mềm",
+      "id": 186,
+      "img": "assets/laptop-xem-mat-khau-wifi.jpg"
     }
   ],
   "subs": {
