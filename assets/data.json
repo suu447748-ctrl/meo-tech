@@ -5912,6 +5912,38 @@
       "title": "Laptop Windows 11: bật Tìm thiết bị (Find My Device) hôm nay — lỡ để quên hay mất máy vẫn xem được vị trí và khóa máy từ xa",
       "id": 190,
       "img": "assets/laptop-find-my-device-tim-may-that-lac.jpg"
+    },
+    {
+      "cat": "pc",
+      "catLabel": "PC",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "PC Windows 11: nghi máy dính virus, quảng cáo lạ — quét bằng Microsoft Defender có sẵn, khỏi cài thêm phần mềm diệt virus",
+      "excerpt": "Máy tự mở trang quảng cáo, chậm bất thường hoặc vừa tải file lạ về? Bạn quét ngay bằng Microsoft Defender có sẵn trong Windows 11: quét nhanh vài phút, quét toàn bộ khi nghi ngờ nặng, và quét ngoại tuyến khi virus cứ quay lại.",
+      "tags": [
+        "pc",
+        "windows 11",
+        "microsoft defender",
+        "quet virus",
+        "windows security",
+        "bao mat"
+      ],
+      "mins": 4,
+      "steps": [
+        "Nhận biết dấu hiệu đáng nghi: trình duyệt tự mở trang quảng cáo lạ, máy chậm hẳn dù không mở nhiều chương trình, xuất hiện chương trình bạn không hề cài, hoặc bạn vừa tải file .exe/.zip từ nguồn không rõ và bấm mở. Thấy 1 trong các dấu hiệu này thì quét ngay, đừng đăng nhập ngân hàng hay nhập mật khẩu quan trọng trên máy lúc này.",
+        "Mở ứng dụng bảo mật có sẵn: bấm nút Start ở góc dưới màn hình, gõ Windows Security rồi bấm mở ứng dụng Windows Security. Ở cột bên trái, bấm Virus & threat protection (Chống vi-rút và mối đe dọa). Nếu thấy dấu tích xanh và dòng No actions needed thì bảo vệ đang bật; nếu có dấu chấm than vàng hoặc chữ đỏ, bấm vào để xem Windows đang nhắc việc gì.",
+        "Kiểm tra bảo vệ thời gian thực còn bật không: trong Virus & threat protection, bấm Manage settings (Quản lý cài đặt) ở mục Virus & threat protection settings, chắc chắn công tắc Real-time protection đang On. Nếu đang Off, bật lại ngay — khi tắt, file bạn mở hay tải về sẽ không được quét.",
+        "Quét nhanh trước (khoảng vài phút): quay lại màn hình Virus & threat protection, bấm nút Quick scan (Quét nhanh). Windows sẽ quét những nơi virus hay ẩn nhất. Chờ thanh tiến trình chạy xong, đừng tắt máy giữa chừng; kết quả hiện ngay trên màn hình, ví dụ No current threats (không có mối đe dọa nào).",
+        "Quét riêng 1 file vừa tải về nếu bạn chỉ nghi file đó: mở File Explorer, bấm chuột phải vào file hoặc thư mục cần kiểm tra, chọn Show more options (Hiển thị thêm tùy chọn) rồi bấm Scan with Microsoft Defender. Quét xong Windows hiện kết quả ngay; file sạch thì dùng tiếp, file bị báo độc thì đừng mở, để Windows xử lý ở bước sau.",
+        "Nếu quét nhanh không thấy gì mà máy vẫn lạ, quét toàn bộ: trong Virus & threat protection bấm Scan options (Tùy chọn quét), chọn Full scan (Quét toàn bộ) rồi bấm Scan now. Cách này quét mọi file trên máy nên lâu hơn — có thể từ 30 phút đến vài giờ tùy ổ đĩa lớn hay nhỏ, máy cũng chậm hơn khi đang quét. Bạn nên cắm điện, đóng bớt chương trình nặng và để máy chạy lúc không cần dùng gấp.",
+        "Nếu virus bị xóa rồi lại xuất hiện, dùng quét ngoại tuyến: lưu hết file đang mở trước, vào Virus & threat protection > Scan options, chọn Microsoft Defender Offline scan rồi bấm Scan now. Máy sẽ khởi động lại và quét trước khi Windows chạy hẳn, nên bắt được cả virus ẩn khi Windows đang mở. Quá trình này mất khoảng 15 phút, trong lúc quét bạn không dùng máy được.",
+        "Xem lại kết quả và lịch sử xử lý: vào Virus & threat protection > Protection history (Lịch sử bảo vệ) để xem Windows đã chặn hay cách ly (quarantine) file nào. File bị cách ly đã bị khóa, không chạy được nữa nên bạn cứ để nguyên đó; chỉ bấm Restore (Khôi phục) khi bạn chắc chắn 100% file đó an toàn, ví dụ phần mềm bạn tự mua từ hãng.",
+        "Test lại sau khi quét: khởi động lại máy, mở trình duyệt dùng thử 10–15 phút xem còn tự mở trang quảng cáo không, mở vài chương trình quen thuộc xem máy còn chậm bất thường không. Nếu mọi thứ bình thường và Protection history không báo thêm mối đe dọa mới, máy của bạn đã sạch.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): http://support.microsoft.com/en-au/windows/security/windows-security/stay-protected-with-the-windows-security-app — trang này chỉ cách mở Windows Security, chạy Quick scan, quét riêng 1 file bằng chuột phải và bật/tắt Real-time protection."
+      ],
+      "note": "Mang ra tiệm khi: quét toàn bộ và quét ngoại tuyến xong mà quảng cáo lạ, chương trình lạ vẫn quay lại; Windows Security không mở được hoặc Real-time protection tự tắt không bật lại được; máy không vào được Windows sau khi quét. Lúc đó đừng tự cài thêm nhiều phần mềm diệt virus chồng lên nhau, cũng đừng nhập mật khẩu ngân hàng trên máy — mang máy ra tiệm uy tín để kiểm tra và sao lưu dữ liệu trước khi cài lại Windows.",
+      "id": 191,
+      "img": "assets/pc-quet-virus-microsoft-defender.jpg"
     }
   ],
   "subs": {
