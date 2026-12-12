@@ -5944,6 +5944,38 @@
       "note": "Mang ra tiệm khi: quét toàn bộ và quét ngoại tuyến xong mà quảng cáo lạ, chương trình lạ vẫn quay lại; Windows Security không mở được hoặc Real-time protection tự tắt không bật lại được; máy không vào được Windows sau khi quét. Lúc đó đừng tự cài thêm nhiều phần mềm diệt virus chồng lên nhau, cũng đừng nhập mật khẩu ngân hàng trên máy — mang máy ra tiệm uy tín để kiểm tra và sao lưu dữ liệu trước khi cài lại Windows.",
       "id": 191,
       "img": "assets/pc-quet-virus-microsoft-defender.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Cài sẵn SOS khẩn cấp trên Android 12 trở lên: khi gặp sự cố, bạn chỉ cần nhấn nút nguồn 5 lần, chạm giữ vòng đỏ 3 giây để máy gọi số khẩn cấp và chia sẻ vị trí với liên hệ đã chọn.",
+      "mins": 4,
+      "note": "Nếu máy không có mục An toàn và khẩn cấp > SOS khẩn cấp, có thể hãng/mẫu máy của bạn không hỗ trợ Personal Safety; bạn hãy cập nhật phần mềm rồi kiểm tra lại, vẫn không có thì hỏi hãng hoặc tiệm quen về tính năng SOS riêng của máy, đừng cài app lạ tự xưng gọi cứu hộ. Nếu lỡ gọi nhầm số khẩn cấp, đừng cúp máy ngay: hãy nói rõ với tổng đài là bạn gọi nhầm và không cần trợ giúp. Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/android/answer/9319337?hl=en-GB&ref_topic=7313240",
+      "steps": [
+        "Nhận biết khi cần dùng: bạn gặp sự cố, bị ngã, bị đe dọa hoặc không kịp mở khóa máy, mở danh bạ rồi bấm số. SOS khẩn cấp giúp bạn kích hoạt cuộc gọi cứu hộ ngay bằng nút nguồn, đồng thời có thể gửi vị trí cho người thân đã cài sẵn.",
+        "Kiểm tra điều kiện trước: vào Cài đặt > Giới thiệu điện thoại > Phiên bản Android để xem máy có từ Android 12 trở lên không. Tính năng này chỉ có trên một số máy Android có mục An toàn và khẩn cấp/ứng dụng Personal Safety; tên menu có thể hơi khác theo hãng.",
+        "Lưu ý quan trọng của Google: SOS khẩn cấp không hoạt động khi máy đang bật Chế độ máy bay hoặc Tiết kiệm pin. Nếu đang bật một trong hai chế độ này, bạn hãy tắt đi trước khi trông chờ vào SOS.",
+        "Mở Cài đặt > An toàn và khẩn cấp (Safety and emergency) > SOS khẩn cấp (Emergency SOS). Ở góc dưới bên phải, chạm Bắt đầu thiết lập (Start setup).",
+        "Thiết lập số khẩn cấp: chạm Bắt đầu (Start), kiểm tra kỹ số khẩn cấp máy đang hiển thị. Nếu số chưa đúng với nơi bạn đang sống, chạm Thay đổi số (Change number) để sửa; khi đã đúng, chạm Tiếp theo (Next). Đừng tự đổi thành số của người thân ở bước này nếu máy đang hỏi số cứu hộ.",
+        "Thêm người thân nhận cảnh báo: ở phần chia sẻ vị trí, chạm Bắt đầu thiết lập > Thiết lập (Set up) > Thêm liên hệ (Add contact), chọn 1 người thân hay nghe máy nhất, chọn loại thông tin bạn muốn chia sẻ khi khẩn cấp rồi chạm Tiếp theo (Next).",
+        "Cấp quyền vị trí khi máy hỏi: chạm Tiếp theo (Next) > Khi sử dụng ứng dụng (While using the app). Nếu không cấp quyền này, máy có thể gọi cứu hộ nhưng không gửi được vị trí cho liên hệ khẩn cấp; muốn gửi vị trí cũng cần có Wi-Fi hoặc mạng di động.",
+        "Chọn cách kích hoạt: nên chọn Chạm và giữ để bắt đầu hành động (Use touch and hold to start actions) để tránh gọi nhầm khi máy cấn nút trong túi. Nếu muốn máy tự chạy sau đếm ngược, chọn Bắt đầu hành động ngay sau khi đếm ngược (Start actions immediately after countdown) và cân nhắc bật Phát âm thanh báo động (Play alarm sound). Cuối cùng chạm Xong (Done).",
+        "Cách dùng khi gặp sự cố thật: nhấn nút nguồn 5 lần trở lên. Nếu bạn chọn chạm giữ, hãy chạm và giữ bên trong vòng tròn đỏ trong 3 giây; nếu bạn chọn tự động, hãy chờ hết đếm ngược khoảng 5 giây để cuộc gọi khẩn cấp bắt đầu.",
+        "Test lại an toàn, tuyệt đối không nhấn thử 5 lần để gọi thật: vào lại Cài đặt > An toàn và khẩn cấp > SOS khẩn cấp để kiểm tra số khẩn cấp và liên hệ đã lưu. Sau đó khóa màn hình, vuốt lên, chạm Khẩn cấp (Emergency) > Xem thông tin khẩn cấp (View emergency info) để chắc chắn thông tin hiển thị được khi máy đang khóa, và báo trước cho người thân rằng họ là liên hệ khẩn cấp của bạn."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "sos khan cap",
+        "emergency sos",
+        "an toan va khan cap",
+        "nhan nut nguon 5 lan",
+        "lien he khan cap",
+        "android"
+      ],
+      "title": "Điện thoại Android: cài SOS khẩn cấp, nhấn nút nguồn 5 lần để gọi cứu hộ và gửi vị trí cho người thân",
+      "id": 192,
+      "img": "assets/dien-thoai-sos-khan-cap.jpg"
     }
   ],
   "subs": {
