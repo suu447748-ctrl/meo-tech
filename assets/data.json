@@ -5881,6 +5881,37 @@
       "title": "Điện thoại Android: chia sẻ Wi-Fi bằng mã QR — khách quét 1 lần là vào mạng, khỏi đọc mật khẩu dài",
       "id": 189,
       "img": "assets/dien-thoai-chia-se-wifi-ma-qr.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Laptop để quên ở quán cà phê hay bị lấy mất, nếu chưa bật sẵn Tìm thiết bị thì không xem được máy đang ở đâu. Bật tính năng này chỉ mất khoảng 2 phút, sau đó bạn xem vị trí máy trên bản đồ và khóa máy từ xa bằng điện thoại.",
+      "mins": 4,
+      "note": "Tính năng này giúp tìm lại máy và khóa máy, nhưng không thay được mật khẩu đăng nhập mạnh và việc sao lưu dữ liệu. Nếu laptop bị lấy mất, ngoài việc khóa máy từ xa, bạn nên trình báo cơ quan công an nơi gần nhất và mang theo số serial lấy ở mục Info and support trong trang account.microsoft.com/devices. Đừng tự đến địa điểm hiển thị trên bản đồ để đòi máy một mình nếu thấy không an toàn. Nếu bạn đã bật đúng cả 3 bước mà trang account.microsoft.com/devices vẫn không thấy laptop, bạn kiểm tra lại: đăng nhập trên trang web có đúng cùng một tài khoản Microsoft với laptop không, và laptop có đang kết nối Internet không. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-gb/accounts-billing/security/find-and-lock-a-lost-windows-device — trang \"Find and lock a lost Windows device\", đã kiểm tra còn mở được, có đủ các bước xem vị trí, khóa máy từ xa và điều kiện tài khoản Administrator.",
+      "steps": [
+        "Nhận biết việc cần làm trước khi máy mất: Tìm thiết bị (Find My Device) phải được bật sẵn trên laptop thì sau này mới xem được vị trí. Nếu máy đã mất mà trước đó chưa bật, bạn không bật từ xa được nữa. Tính năng này dùng được trên Windows 10 và Windows 11, với 3 điều kiện: laptop đăng nhập bằng tài khoản Microsoft cá nhân (không phải tài khoản nội bộ Local account, không phải tài khoản công ty/trường học), tài khoản đó có quyền Administrator, và dịch vụ vị trí của máy đang bật.",
+        "Bước 1 — kiểm tra tài khoản đang đăng nhập: bấm tổ hợp phím Win + I để mở Cài đặt (Settings), chọn Accounts (Tài khoản) > Your info (Thông tin của bạn). Nhìn ngay dưới tên của bạn: nếu thấy địa chỉ email Microsoft và chữ Administrator thì đúng điều kiện, bạn sang bước 2. Nếu thấy chữ Local account, bạn bấm dòng Sign in with a Microsoft account instead (Đăng nhập bằng tài khoản Microsoft) rồi đăng nhập bằng email Microsoft của bạn theo hướng dẫn trên màn hình. Nếu không thấy chữ Administrator, bạn cần đăng nhập bằng tài khoản quản trị của máy mới bật được tính năng này.",
+        "Bước 2 — bật dịch vụ vị trí: vẫn trong Cài đặt, chọn Privacy & security (Quyền riêng tư & bảo mật) ở cột bên trái, kéo xuống nhóm App permissions (Quyền của ứng dụng) rồi bấm Location (Vị trí). Bật công tắc Location services (Dịch vụ vị trí) ở đầu trang. Lưu ý: dòng này chỉ hiện khi bạn đang dùng tài khoản Administrator; nếu không thấy, bạn quay lại bước 1 kiểm tra lại tài khoản. Bạn không cần bật quyền vị trí cho từng ứng dụng — Tìm thiết bị chỉ cần công tắc Location services này.",
+        "Bước 3 — bật Tìm thiết bị: quay lại trang Privacy & security, ở nhóm Security (Bảo mật) phía trên, bấm Find my device (Tìm thiết bị của tôi). Bật công tắc Find my device sang On. Chỉ vậy là xong phần cài đặt trên laptop: từ nay, khi máy có mạng Internet, Windows sẽ ghi lại vị trí gần nhất của máy vào tài khoản Microsoft của bạn. Nếu công tắc bị mờ, không gạt được, nguyên nhân thường là máy đang dùng Local account hoặc tài khoản không có quyền Administrator — bạn kiểm tra lại bước 1.",
+        "Bước 4 — test lại ngay để chắc chắn dùng được: lấy điện thoại hoặc một máy tính khác, mở trình duyệt vào địa chỉ account.microsoft.com/devices rồi đăng nhập đúng tài khoản Microsoft đang dùng trên laptop. Bấm thẻ Find My Device, chọn tên chiếc laptop của bạn rồi bấm Find (Tìm). Bản đồ hiện ra với vị trí gần nhất của máy là đạt. Lưu ý: mỗi lần bạn bấm Find, laptop sẽ hiện thông báo ở góc màn hình cho người đang dùng máy biết — đây là cách Microsoft thiết kế, không tắt được.",
+        "Bước 5 — khi máy thật sự bị mất, khóa máy từ xa: vào lại account.microsoft.com/devices, đăng nhập, bấm thẻ Find My Device, chọn laptop, bấm Find để xem vị trí trên bản đồ. Khi đã thấy máy trên bản đồ, bấm Lock (Khóa) > Next (Tiếp theo) để khóa máy từ xa, sau đó bạn đổi mật khẩu tài khoản Microsoft để tăng thêm một lớp bảo vệ. Trong cùng trang account.microsoft.com/devices, mục Info and support (Thông tin và hỗ trợ) có số serial của máy — bạn ghi lại số này để trình báo khi cần.",
+        "Lưu ý để vị trí không bị cũ: bản đồ chỉ cho thấy vị trí gần nhất máy đã gửi về. Máy tắt nguồn, hết pin hoặc không có mạng thì vị trí sẽ đứng yên ở lần gửi cuối cùng, không chạy theo thời gian thực như định vị điện thoại. Vì vậy, khi mang laptop ra ngoài, bạn nên để máy kết nối Wi-Fi khi dùng và đừng tắt hẳn máy nếu đang để máy ở nơi công cộng. Vị trí hiển thị cũng chỉ là vị trí gần đúng, đủ để biết máy đang ở khu vực nào, không chính xác từng mét."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "find my device",
+        "tim thiet bi",
+        "mat laptop",
+        "khoa may tu xa",
+        "vi tri",
+        "microsoft account"
+      ],
+      "title": "Laptop Windows 11: bật Tìm thiết bị (Find My Device) hôm nay — lỡ để quên hay mất máy vẫn xem được vị trí và khóa máy từ xa",
+      "id": 190,
+      "img": "assets/laptop-find-my-device-tim-may-that-lac.jpg"
     }
   ],
   "subs": {
