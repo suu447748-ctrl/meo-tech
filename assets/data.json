@@ -6038,6 +6038,37 @@
       "title": "PC Windows 11: đọc bài viết dài mỏi mắt — bật Chế độ đọc (Immersive Reader) trong Edge, cho máy đọc to thay bạn",
       "id": 194,
       "img": "assets/pc-edge-che-do-doc-doc-to.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Ngày nào cũng có số lạ gọi quảng cáo, vay tiền, giả danh ngân hàng? Bạn bật tính năng nhận dạng người gọi và lọc cuộc gọi spam có sẵn trong ứng dụng Điện thoại, chặn luôn từng số quấy rối và số ẩn danh — không cần cài thêm app.",
+      "mins": 3,
+      "note": "Không cần mang ra tiệm vì đây là tính năng có sẵn của máy. Chỉ cần lưu ý: đừng bật chặn số ẩn danh nếu bạn đang chờ cuộc gọi từ bệnh viện, ngân hàng, cơ quan nhà nước vì một số nơi gọi bằng số ẩn danh; khi đó chỉ dùng bộ lọc spam ở Bước 1. Nếu số quấy rối đe dọa, giả danh công an/ngân hàng đòi chuyển tiền, bạn chặn số ngay, chụp màn hình lịch sử cuộc gọi làm bằng chứng và báo cho nhà mạng hoặc cơ quan công an gần nhất — không chuyển tiền, không đọc mã OTP cho bất kỳ ai.",
+      "steps": [
+        "Nhận biết: cuộc gọi spam thường là số lạ không có trong danh bạ, gọi ngắn 1–2 hồi chuông rồi tắt, hoặc hiện cảnh báo \"Người gọi nghi là làm phiền\" / \"Số làm phiền\" trên màn hình. Đừng gọi lại số lạ kiểu này và tuyệt đối không bấm phím, không cung cấp mã OTP nếu lỡ nghe máy.",
+        "Kiểm tra trước: bài này dùng ứng dụng Điện thoại của Google (biểu tượng ống nghe xanh dương), có sẵn trên nhiều máy Android 6.0 trở lên. Bạn mở ứng dụng Điện thoại, bấm dấu ba chấm ⋮ ở góc trên bên phải — nếu thấy mục Cài đặt (Settings) thì làm tiếp các bước dưới. Nếu máy Samsung/OPPO dùng ứng dụng gọi điện riêng của hãng, bạn vào dấu ba chấm ⋮ > Cài đặt rồi tìm mục có chữ \"Chặn số\" hoặc \"Bảo vệ cuộc gọi rác\" (tên gọi tùy hãng) và bật các công tắc tương tự.",
+        "Bước 1 — Bật nhận dạng người gọi và lọc spam tự động: trong ứng dụng Điện thoại, bạn bấm dấu ba chấm ⋮ > Cài đặt (Settings) > Spam và sàng lọc cuộc gọi (Spam and Call Screen) — một số máy ghi là Nhận dạng người gọi và cuộc gọi rác (Caller ID & spam). Bật công tắc \"Xem ID người gọi và cuộc gọi rác\" (See caller & spam ID), rồi bật tiếp \"Lọc cuộc gọi làm phiền\" (Filter spam calls). Từ nay số bị nghi là spam sẽ không đổ chuông, không hiện thông báo cuộc gọi nhỡ, chỉ nằm trong lịch sử cuộc gọi để bạn kiểm tra khi cần.",
+        "Bước 2 — Chặn một số cụ thể hay quấy rối: bạn mở ứng dụng Điện thoại > Lịch sử cuộc gọi (Call history), chạm vào cuộc gọi của số đó, rồi bấm \"Chặn / báo cáo cuộc gọi làm phiền\" (Block / report spam) và xác nhận Chặn. Nếu là số quảng cáo/lừa đảo, bạn giữ nguyên dấu tích \"Báo cáo cuộc gọi làm phiền\" trước khi xác nhận để Google ghi nhận số đó. Số đã chặn gọi lại sẽ bị máy tự từ chối.",
+        "Bước 3 — Chặn số ẩn danh, số riêng tư: bạn vào ứng dụng Điện thoại > dấu ba chấm ⋮ > Cài đặt (Settings) > Số đã chặn (Blocked numbers), rồi bật công tắc \"Không xác định\" (Unknown). Lưu ý quan trọng: công tắc này chỉ chặn số ẩn danh/không hiện số, còn số lạ vẫn hiện đầy đủ số điện thoại thì vẫn gọi vào được — đó là việc của bộ lọc spam ở Bước 1 và chặn từng số ở Bước 2, nên bạn bật cả ba.",
+        "Bước 4 — Bỏ chặn khi chặn nhầm: bạn vào ứng dụng Điện thoại > dấu ba chấm ⋮ > Cài đặt > Số đã chặn (Blocked numbers), bấm dấu X cạnh số muốn mở lại, rồi bấm \"Bỏ chặn\" (Unblock). Lưu ý các cuộc gọi đến trong lúc số đang bị chặn sẽ không hiện trong lịch sử cuộc gọi. Nếu một số quen bị gắn nhãn spam nhầm, bạn mở cuộc gọi đó trong lịch sử và báo cáo nhầm lẫn theo hướng dẫn trên màn hình để lần sau máy không gắn nhãn nữa.",
+        "Test lại: bạn nhờ người thân dùng một số chưa lưu trong danh bạ gọi thử — máy vẫn đổ chuông bình thường là đúng (chỉ số ẩn danh và số spam mới bị chặn). Sau đó kiểm tra trong 2–3 ngày: số spam cũ không còn đổ chuông, vào Lịch sử cuộc gọi sẽ thấy chúng bị lọc/chặn. Nếu vẫn bị một số mới quấy rối, bạn lặp lại Bước 2 cho số đó, mỗi số chỉ mất khoảng 10 giây.",
+        "Hướng dẫn từng bước chính thức của Google để bạn đối chiếu: chặn/bỏ chặn số và chặn số không xác định tại https://support.google.com/phoneapp/answer/6325463 — nhận dạng người gọi và chặn cuộc gọi làm phiền tại https://support.google.com/phoneapp/answer/3459196?hl=vi-vn"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "chan cuoc goi spam",
+        "chan so la",
+        "cuoc goi rac",
+        "caller id",
+        "android",
+        "dien thoai",
+        "chan so an danh"
+      ],
+      "title": "Điện thoại Android: chặn cuộc gọi spam, số lạ quấy rối — bật lọc spam và chặn số ẩn danh trong vài phút",
+      "id": 195,
+      "img": "assets/dien-thoai-chan-cuoc-goi-spam.jpg"
     }
   ],
   "subs": {
