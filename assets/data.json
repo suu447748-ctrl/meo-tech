@@ -6006,6 +6006,38 @@
       "note": "Lưu ý: máy công ty có thể bị quản trị viên khóa tính năng clipboard, khi đó Windows + V sẽ không mở được — bạn liên hệ bộ phận IT của công ty thay vì mang ra tiệm, vì đây không phải lỗi phần cứng. Không ghim mật khẩu, mã OTP hay thông tin ngân hàng vào lịch sử clipboard, nhất là máy dùng chung. Hướng dẫn từng bước chính thức của Microsoft: https://www.microsoft.com/en-us/windows/learning-center/how-to-use-clipboard-history-in-windows-11",
       "id": 193,
       "img": "assets/laptop-clipboard-history-win-v.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Trang web nhiều quảng cáo, chữ nhỏ khó đọc? Bạn bấm F9 trong Microsoft Edge để vào Chế độ đọc: trang chỉ còn nội dung chính, phóng to chữ tùy ý, hoặc bấm Đọc to (Read Aloud) để nghe máy đọc thay vì nhìn màn hình.",
+      "mins": 3,
+      "note": "Chế độ đọc chỉ dùng được với trang có nội dung chữ dạng bài viết; trang chủ, trang bán hàng hay trang nhiều nút bấm có thể không hiện biểu tượng cuốn sách — lúc đó bạn bôi đen đoạn chữ rồi chuột phải chọn Open in Immersive Reader như Bước 2. Nếu bấm Read Aloud mà không nghe tiếng, bạn kiểm tra biểu tượng loa ở góc dưới bên phải màn hình xem có đang tắt tiếng không, và thử phát một video bất kỳ để chắc loa/tai nghe vẫn hoạt động. Chỉ cần mang máy ra tiệm khi Edge không mở được, bấm F9 không có phản ứng ở mọi trang sau khi đã cập nhật Edge trong nút ba chấm ... > Settings > About Microsoft Edge — đó là dấu hiệu lỗi trình duyệt hoặc hệ thống, không phải lỗi của Chế độ đọc.",
+      "steps": [
+        "Nhận biết khi nào nên dùng: bạn mở một bài báo, trang hướng dẫn dài trên Microsoft Edge mà trang đầy banner, nút bấm, chữ nhỏ — đọc vài phút đã mỏi mắt. Chế độ đọc (Immersive Reader) có sẵn trong Edge sẽ ẩn hết phần thừa, chỉ giữ lại chữ và hình chính của bài, không cần cài thêm phần mềm nào.",
+        "Bước 1 — Vào Chế độ đọc: mở bài viết bằng Microsoft Edge, nhìn lên thanh địa chỉ ở trên cùng, bấm biểu tượng cuốn sách (Enter Immersive Reader) nằm ở phía bên phải thanh địa chỉ. Cách nhanh hơn: bấm phím F9 trên bàn phím. Trang sẽ chuyển sang giao diện gọn, chỉ còn tiêu đề và nội dung bài. Muốn thoát ra, bấm lại phím F9 hoặc bấm biểu tượng Exit Immersive Reader trên thanh địa chỉ.",
+        "Bước 2 — Nếu không thấy biểu tượng cuốn sách: không phải trang nào Edge cũng hiện biểu tượng này. Bạn bôi đen (kéo chuột chọn) đoạn chữ muốn đọc, bấm chuột phải vào đoạn đã chọn rồi chọn Open in Immersive Reader trong menu hiện ra — Edge vẫn mở đoạn đó trong Chế độ đọc cho bạn.",
+        "Bước 3 — Chỉnh chữ cho dễ đọc: trong Chế độ đọc, bấm mục Text preferences trên thanh công cụ phía trên. Tại đây bạn kéo thanh trượt Text size sang phải để phóng to chữ, sang trái để thu nhỏ; bật Text spacing để giãn khoảng cách giữa các dòng; chọn Page themes để đổi màu nền trang (ví dụ nền vàng nhạt hoặc nền tối) cho đỡ chói mắt khi đọc buổi tối.",
+        "Bước 4 — Tập trung từng dòng với Line focus: bấm mục Reading preferences trên thanh công cụ, bật Line focus và chọn hiển thị rõ 1, 3 hoặc 5 dòng một lúc — phần còn lại của bài sẽ mờ đi. Bạn dùng phím mũi tên lên/xuống trên bàn phím để di chuyển vùng dòng đang đọc. Cách này hợp khi bạn hay đọc nhảy dòng, đọc sót chữ.",
+        "Bước 5 — Cho máy đọc to thay bạn (Read Aloud): trong Chế độ đọc, bấm nút Read Aloud trên thanh công cụ. Một thanh điều khiển hiện ở trên cùng với nút phát/tạm dừng, nút nhảy tới đoạn sau hoặc quay lại đoạn trước. Bấm Voice options để đổi giọng đọc và chỉnh tốc độ đọc nhanh hay chậm. Muốn dừng nghe, bấm nút Pause, hoặc bấm dấu X để đóng hẳn. Cách khác khi không ở Chế độ đọc: bấm nút ba chấm ... ở góc trên bên phải Edge > More tools > Read aloud, hoặc bấm tổ hợp phím Ctrl + Shift + U để bắt đầu/dừng đọc to.",
+        "Bước 6 — Dịch luôn bài tiếng nước ngoài: vẫn trong mục Reading preferences, chọn Translate, chọn ngôn ngữ Tiếng Việt trong danh sách rồi bật Translate entire page — toàn bộ bài trong Chế độ đọc sẽ được dịch sang tiếng Việt để bạn đọc hoặc nghe đọc to luôn.",
+        "Test lại: mở thử một bài báo dài bất kỳ bằng Edge, bấm F9, kéo Text size to lên 2–3 nấc, bật Line focus 3 dòng, rồi bấm Read Aloud nghe thử khoảng 1 phút. Nếu chữ rõ, không còn quảng cáo chen giữa bài và máy đọc đúng đoạn bạn đang xem thì bạn đã cài đúng. Bấm F9 lần nữa để quay về trang gốc.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/education/learning-accelerators/use-immersive-reader-in-microsoft-edge-1"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "pc",
+        "windows 11",
+        "microsoft edge",
+        "immersive reader",
+        "che do doc",
+        "read aloud",
+        "doc to"
+      ],
+      "title": "PC Windows 11: đọc bài viết dài mỏi mắt — bật Chế độ đọc (Immersive Reader) trong Edge, cho máy đọc to thay bạn",
+      "id": 194,
+      "img": "assets/pc-edge-che-do-doc-doc-to.jpg"
     }
   ],
   "subs": {
