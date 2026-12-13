@@ -5976,6 +5976,36 @@
       "title": "Điện thoại Android: cài SOS khẩn cấp, nhấn nút nguồn 5 lần để gọi cứu hộ và gửi vị trí cho người thân",
       "id": 192,
       "img": "assets/dien-thoai-sos-khan-cap.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop Windows 11: copy nhiều đoạn một lúc bằng Lịch sử clipboard (Win + V) — ghim địa chỉ, số tài khoản hay dùng, khỏi copy đi copy lại",
+      "excerpt": "Ctrl + V chỉ dán được đoạn vừa copy gần nhất. Bật Lịch sử clipboard bằng Win + V, bạn copy liên tục 3–5 đoạn rồi dán từng đoạn đúng chỗ, đoạn hay dùng thì ghim lại để tắt máy mở lên vẫn còn.",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "clipboard",
+        "win v",
+        "copy paste",
+        "lich su clipboard",
+        "ghim clipboard"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết nhu cầu: bạn hay phải chuyển qua chuyển lại giữa 2 cửa sổ để copy từng đoạn — ví dụ copy địa chỉ, rồi số điện thoại, rồi link — vì Ctrl + V chỉ nhớ đúng 1 đoạn copy gần nhất, copy đoạn mới là mất đoạn cũ. Lịch sử clipboard của Windows 11 giữ lại nhiều đoạn chữ, link và cả ảnh (mỗi mục tối đa 4 MB) để bạn chọn dán bất kỳ đoạn nào.",
+        "Bật tính năng lần đầu (chỉ làm 1 lần): nhấn tổ hợp phím Windows + V. Nếu hiện bảng hỏi, bấm nút Bật (Turn on). Nếu nhấn Windows + V mà không hiện gì, vào Start > Cài đặt (Settings) > Hệ thống (System) > Clipboard, rồi bật công tắc Lịch sử clipboard (Clipboard history) sang Bật (On).",
+        "Copy nhiều đoạn liên tục: bôi đen đoạn thứ nhất rồi nhấn Ctrl + C, bôi đen tiếp đoạn thứ hai nhấn Ctrl + C, cứ thế copy 3–5 đoạn bạn cần (địa chỉ, mẫu tin nhắn, link họp...) mà không cần dán ngay. Mỗi lần Ctrl + C, Windows tự lưu thêm 1 mục vào lịch sử.",
+        "Dán đúng đoạn cần: đặt con trỏ vào đúng ô cần dán (ô chat, email, văn bản Word), nhấn Windows + V để mở bảng lịch sử, rồi bấm vào đoạn bạn muốn dán. Muốn dán đoạn khác thì đặt con trỏ sang chỗ mới và nhấn Windows + V lần nữa. Lưu ý Ctrl + V vẫn chỉ dán đoạn copy gần nhất như cũ.",
+        "Ghim đoạn hay dùng để không bị mất: mở Windows + V, bấm nút ba chấm (…) ở góc mục cần giữ (ví dụ địa chỉ nhà, số tài khoản, câu trả lời mẫu), chọn Ghim (Pin). Mục đã ghim vẫn còn sau khi tắt máy, khởi động lại, cho đến khi bạn tự gỡ ghim hoặc xóa. Mục chưa ghim sẽ bị xóa khi bạn khởi động lại máy.",
+        "Xóa lịch sử cho sạch và an toàn: nếu vừa copy mật khẩu hay thông tin nhạy cảm, nhấn Windows + V rồi chọn Xóa tất cả (Clear all), hoặc vào Cài đặt > Hệ thống > Clipboard > Xóa dữ liệu clipboard (Clear clipboard data). Cách này xóa các mục chưa ghim; mục đã ghim vẫn giữ nguyên nên bạn kiểm tra lại mục ghim có chứa thông tin nhạy cảm không.",
+        "Test lại: copy thử 3 đoạn chữ khác nhau bằng Ctrl + C, mở Notepad hoặc một ô chat trống, nhấn Windows + V và dán lần lượt cả 3 đoạn. Dán đủ 3 đoạn mà không phải quay lại cửa sổ cũ là tính năng đã hoạt động. Nếu một đoạn không hiện trong lịch sử, đóng rồi mở lại ứng dụng bạn vừa copy, hoặc copy thử một đoạn chữ thường để kiểm tra."
+      ],
+      "note": "Lưu ý: máy công ty có thể bị quản trị viên khóa tính năng clipboard, khi đó Windows + V sẽ không mở được — bạn liên hệ bộ phận IT của công ty thay vì mang ra tiệm, vì đây không phải lỗi phần cứng. Không ghim mật khẩu, mã OTP hay thông tin ngân hàng vào lịch sử clipboard, nhất là máy dùng chung. Hướng dẫn từng bước chính thức của Microsoft: https://www.microsoft.com/en-us/windows/learning-center/how-to-use-clipboard-history-in-windows-11",
+      "id": 193,
+      "img": "assets/laptop-clipboard-history-win-v.jpg"
     }
   ],
   "subs": {
