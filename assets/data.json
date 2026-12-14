@@ -6069,6 +6069,40 @@
       "title": "Điện thoại Android: chặn cuộc gọi spam, số lạ quấy rối — bật lọc spam và chặn số ẩn danh trong vài phút",
       "id": 195,
       "img": "assets/dien-thoai-chan-cuoc-goi-spam.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop Windows 11: hiện đuôi file (.docx, .pdf, .jpg) trong File Explorer — biết file là loại gì, tránh mở nhầm file giả mạo",
+      "excerpt": "Windows 11 mặc định ẩn đuôi file nên bạn khó phân biệt file Word, PDF, ảnh hay file cài đặt. Bật File name extensions trong File Explorer chỉ mất vài giây mà giúp bạn nhận diện đúng loại file trước khi mở.",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "file explorer",
+        "duoi file",
+        "file name extensions",
+        "hien duoi file",
+        "meo dung laptop"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết: bạn mở thư mục Downloads thấy file tên “bao-gia” mà không biết đó là file Word (.docx), PDF (.pdf) hay file cài đặt (.exe). Đây là do Windows 11 mặc định ẩn phần đuôi file (phần sau dấu chấm cuối cùng) với các loại file quen thuộc.",
+        "Mở File Explorer: bấm tổ hợp phím Windows + E trên bàn phím, hoặc bấm biểu tượng thư mục màu vàng trên thanh tác vụ (taskbar) ở cuối màn hình.",
+        "Vào thư mục bất kỳ có file, ví dụ bấm Downloads ở cột bên trái, để bạn nhìn thấy thay đổi ngay sau khi bật.",
+        "Trên thanh công cụ phía trên cửa sổ File Explorer, bấm nút View (biểu tượng danh sách, nằm gần góc phải của thanh công cụ).",
+        "Trong menu xổ xuống, rê chuột tới mục Show, rồi bấm chọn File name extensions. Dấu tích xuất hiện bên cạnh nghĩa là đã bật.",
+        "Test lại ngay: nhìn vào danh sách file, mỗi file giờ hiện đủ tên kèm đuôi, ví dụ bao-gia.docx, hop-dong.pdf, anh-chup.jpg, cai-dat.exe. Nếu chưa thấy đổi, bấm phím F5 để làm mới thư mục.",
+        "Đọc đuôi file để quyết định mở hay không: .docx/.xlsx/.pptx là Word/Excel/PowerPoint, .pdf là tài liệu PDF, .jpg/.png là ảnh, .zip/.rar là file nén, còn .exe/.msi/.bat là file chạy/cài đặt — chỉ mở khi bạn biết rõ nguồn gửi.",
+        "Cảnh giác file giả mạo: nếu ai gửi file tên “hoa-don.pdf.exe” thì đuôi thật là .exe (file chạy), không phải PDF — đừng bấm mở, hãy xóa file và hỏi lại người gửi. Tương tự, file “anh.jpg.scr” cũng không phải ảnh.",
+        "Lưu ý khi đổi tên file: bấm chuột phải vào file > Rename (hoặc chọn file rồi bấm F2), chỉ sửa phần tên phía trước dấu chấm, giữ nguyên đuôi phía sau. Nếu bạn lỡ xóa đuôi, Windows sẽ hiện cảnh báo — bấm No để hủy, tránh file không mở được nữa.",
+        "Muốn tắt lại như cũ: làm ngược lại, vào View > Show rồi bấm bỏ chọn File name extensions. Cách này chỉ đổi cách hiển thị, không làm thay đổi nội dung file nào của bạn.",
+        "Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/topic/ef370130-1cca-9dc5-e0df-2f7416fe1cb1 (mục “Show file name extensions”)."
+      ],
+      "note": "Tính năng này chỉ hiện/ẩn đuôi file, không sửa hay xóa dữ liệu nên bạn cứ yên tâm bật. Nếu bạn đã bấm mở một file .exe lạ rồi máy xuất hiện quảng cáo, chạy chậm bất thường hoặc bị đòi tiền chuộc dữ liệu, hãy ngắt Wi-Fi ngay và mang máy ra tiệm uy tín để kiểm tra, đừng tự cài thêm phần mềm lạ trên mạng. Link hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-us/topic/ef370130-1cca-9dc5-e0df-2f7416fe1cb1",
+      "id": 196,
+      "img": "assets/laptop-hien-duoi-file.jpg"
     }
   ],
   "subs": {
