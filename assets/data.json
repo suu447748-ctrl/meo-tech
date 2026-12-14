@@ -6103,6 +6103,37 @@
       "note": "Tính năng này chỉ hiện/ẩn đuôi file, không sửa hay xóa dữ liệu nên bạn cứ yên tâm bật. Nếu bạn đã bấm mở một file .exe lạ rồi máy xuất hiện quảng cáo, chạy chậm bất thường hoặc bị đòi tiền chuộc dữ liệu, hãy ngắt Wi-Fi ngay và mang máy ra tiệm uy tín để kiểm tra, đừng tự cài thêm phần mềm lạ trên mạng. Link hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-us/topic/ef370130-1cca-9dc5-e0df-2f7416fe1cb1",
       "id": 196,
       "img": "assets/laptop-hien-duoi-file.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Bảng Excel dài hàng trăm dòng, cuộn xuống là không nhớ cột nào là Tên, cột nào là Số tiền? Bạn vào View > Freeze Panes > Freeze Top Row là hàng tiêu đề đứng yên mãi, cuộn tới dòng 500 vẫn đọc đúng cột.",
+      "mins": 3,
+      "note": "Lưu ý: Freeze Panes chỉ cố định khi xem trên màn hình, không làm hàng tiêu đề tự lặp lại khi in ra giấy. Tính năng này có sẵn trong Excel trên PC, không cần cài thêm phần mềm và không ảnh hưởng dữ liệu trong file. Chỉ mang máy ra tiệm khi Excel không mở được, mở file lên là treo máy hoặc báo lỗi lạ — còn cuộn mất hàng tiêu đề thì tự làm theo các bước trên trong 1 phút là xong.",
+      "steps": [
+        "Nhận biết đúng nhu cầu: bạn mở file Excel có hàng 1 là tiêu đề (ví dụ Tên, Số điện thoại, Số tiền), cuộn chuột xuống tới dòng 50–100 là hàng tiêu đề biến mất, không biết mỗi cột là gì. Đây không phải lỗi máy, chỉ cần bật tính năng cố định hàng có sẵn trong Excel.",
+        "Cố định hàng tiêu đề trên cùng: mở file Excel, bấm thẻ View trên thanh công cụ phía trên, bấm nút Freeze Panes, rồi chọn Freeze Top Row. Excel sẽ kẻ một đường ngang dưới hàng 1; từ giờ bạn cuộn xuống bao xa, hàng 1 vẫn đứng yên ở trên cùng.",
+        "Cố định cột đầu tiên (ví dụ cột A là Họ tên): bấm View > Freeze Panes > Freeze First Column. Đường kẻ dọc xuất hiện bên phải cột A; bạn kéo thanh cuộn ngang sang phải tới cột Z thì cột A vẫn hiện, không sợ nhầm dòng của người này sang người kia.",
+        "Cố định cả hàng lẫn cột cùng lúc: bấm vào ô nằm ngay dưới hàng và ngay bên phải cột bạn muốn giữ. Ví dụ muốn giữ hàng 1 và cột A thì bấm ô B2; muốn giữ 2 hàng đầu (hàng 1–2) và 2 cột đầu (cột A–B) thì bấm ô C3. Sau đó bấm View > Freeze Panes > Freeze Panes (mục đầu tiên trong menu). Quy tắc nhớ nhanh: Excel cố định mọi hàng phía trên và mọi cột phía bên trái ô bạn đã chọn.",
+        "Test lại: lăn chuột cuộn xuống vài chục dòng và kéo thanh cuộn ngang sang phải. Hàng tiêu đề và cột đầu vẫn đứng yên, chỉ phần dữ liệu còn lại di chuyển là đã đúng. Nếu đường kẻ nằm sai chỗ, cứ làm lại bước chọn ô ở trên, Excel sẽ thay vị trí cố định mới.",
+        "Muốn bỏ cố định: bấm View > Freeze Panes > Unfreeze Panes, bảng trở lại cuộn bình thường. Lưu file bằng Ctrl + S thì lần sau mở lên, vị trí cố định vẫn còn nguyên, không phải cài lại.",
+        "Nếu nút Freeze Panes bị mờ, bấm không được: kiểm tra 3 chỗ — (1) bạn đang gõ dở trong một ô thì nhấn Enter hoặc Esc để thoát; (2) trang tính đang bị khóa bảo vệ thì vào thẻ Review, nếu có nút Unprotect Sheet thì bấm vào đó (file của người khác có thể đòi mật khẩu, bạn xin người gửi file); (3) bạn đang ở chế độ xem khác thì bấm View > Normal để về chế độ xem thường rồi thử lại.",
+        "Xem hướng dẫn từng bước chính thức của Microsoft tại: https://support.microsoft.com/en-gb/excel/get-started/freeze-panes-to-lock-rows-and-columns"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "excel",
+        "freeze panes",
+        "co dinh hang tieu de",
+        "co dinh cot",
+        "bang tinh",
+        "pc",
+        "meo excel"
+      ],
+      "title": "PC: Excel cuộn xuống là mất hàng tiêu đề — cố định hàng và cột bằng Freeze Panes, xem bảng dài khỏi kéo lên kéo xuống",
+      "id": 197,
+      "img": "assets/pc-excel-co-dinh-hang-tieu-de.jpg"
     }
   ],
   "subs": {
