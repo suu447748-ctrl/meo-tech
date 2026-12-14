@@ -6134,6 +6134,38 @@
       "title": "PC: Excel cuộn xuống là mất hàng tiêu đề — cố định hàng và cột bằng Freeze Panes, xem bảng dài khỏi kéo lên kéo xuống",
       "id": 197,
       "img": "assets/pc-excel-co-dinh-hang-tieu-de.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn hay quên mật khẩu Facebook, Gmail, ngân hàng, phải bấm \"Quên mật khẩu\" liên tục? Bạn bật Trình quản lý mật khẩu Google có sẵn trên Android: máy tự lưu khi bạn đăng nhập, lần sau chạm 1 cái là tự điền, đổi điện thoại mới đăng nhập cùng tài khoản Google là có lại hết.",
+      "mins": 3,
+      "note": "Không cần mang ra tiệm vì đây là tính năng có sẵn của Android và Chrome. Lưu ý bảo mật quan trọng: mật khẩu của bạn an toàn tới đâu phụ thuộc vào tài khoản Google và khóa màn hình của máy — bạn đặt mã PIN khóa màn hình khó đoán, bật xác minh 2 bước cho tài khoản Google (Cài đặt > Google > Quản lý Tài khoản Google > Bảo mật > Xác minh 2 bước) và tuyệt đối không đọc mã OTP, không bấm Lưu mật khẩu trên máy của người khác. Nếu nghi tài khoản Google bị người khác đăng nhập, bạn đổi mật khẩu Google ngay và vào mục Kiểm tra mật khẩu ở Bước 4 đổi tiếp các mật khẩu quan trọng như ngân hàng, Facebook, email.",
+      "steps": [
+        "Nhận biết nhu cầu: nếu bạn dùng chung 1 mật khẩu cho nhiều tài khoản, hay ghi mật khẩu ra giấy/ghi chú, hoặc cứ đăng nhập là phải bấm \"Quên mật khẩu\" chờ mã gửi về, thì đây là tính năng bạn nên bật ngay hôm nay. Trình quản lý mật khẩu Google lưu mật khẩu vào tài khoản Google của bạn, dùng được trên điện thoại Android, trên Chrome máy tính và trong một số ứng dụng — không phải cài thêm app lạ.",
+        "Kiểm tra trước: bạn mở Cài đặt (Settings) trên điện thoại, gõ vào ô tìm kiếm ở trên cùng chữ \"Mật khẩu\" rồi chạm vào mục Trình quản lý mật khẩu (Password Manager) hiện ra. Nếu máy hỏi vân tay/mã PIN khóa màn hình thì bạn xác thực để vào — đây là lớp bảo vệ bắt buộc, người khác cầm máy của bạn cũng không xem được mật khẩu nếu không mở khóa được máy. Chưa đặt khóa màn hình thì bạn vào Cài đặt > Bảo mật (Security) > Khóa màn hình (Screen lock) đặt mã PIN ít nhất 6 số hoặc vân tay trước đã.",
+        "Bước 1 — Bật đề xuất lưu mật khẩu: trong Trình quản lý mật khẩu, bạn chạm biểu tượng bánh răng Cài đặt ở góc dưới bên phải, bật công tắc \"Đề xuất lưu mật khẩu\" (Offer to save passwords). Bật luôn \"Đăng nhập tự động\" (Auto sign-in) nếu bạn muốn máy tự đăng nhập luôn khỏi chạm xác nhận; muốn tự mình xác nhận mỗi lần thì tắt công tắc này. Từ nay mỗi lần bạn đăng nhập một trang web/ứng dụng mới, máy sẽ hỏi \"Lưu mật khẩu?\" — bạn bấm Lưu (Save) là xong.",
+        "Bước 2 — Dùng mật khẩu mạnh do Google đề xuất khi đăng ký tài khoản mới: bạn mở Chrome, vào trang đăng ký, chạm vào ô nhập mật khẩu rồi chọn \"Đề xuất mật khẩu mạnh\" (Suggest strong password) hiện phía trên bàn phím, xem trước rồi bấm \"Dùng mật khẩu\" (Use password). Mật khẩu dài, khó đoán này được lưu tự động vào tài khoản Google, bạn không cần nhớ — mỗi tài khoản một mật khẩu riêng, lỡ một trang bị lộ dữ liệu cũng không kéo theo các tài khoản còn lại.",
+        "Bước 3 — Đăng nhập lại bằng mật khẩu đã lưu: bạn mở Chrome hoặc ứng dụng đã từng lưu, vào màn hình đăng nhập, chạm vào ô tên người dùng — máy hiện danh sách tài khoản đã lưu, bạn chạm chọn đúng tài khoản, xác thực vân tay/mã PIN nếu máy hỏi, mật khẩu sẽ tự điền. Nếu không thấy gợi ý, bạn chạm biểu tượng chìa khóa hiện trên bàn phím hoặc cạnh ô nhập để xem các mật khẩu đã lưu cho trang đó.",
+        "Bước 4 — Xem, sửa, xóa mật khẩu đã lưu và kiểm tra mật khẩu bị lộ: bạn vào Cài đặt > tìm \"Mật khẩu\" > Trình quản lý mật khẩu, chạm vào tên trang/ứng dụng trong danh sách, xác thực vân tay/mã PIN rồi chạm biểu tượng con mắt để xem, hoặc bấm Sửa/Xóa ở dưới. Ngay trong màn hình chính của Trình quản lý mật khẩu còn có mục Kiểm tra mật khẩu (Password Checkup): bạn bấm vào đó để máy rà soát toàn bộ mật khẩu đã lưu, báo rõ mật khẩu nào đã bị lộ trong các vụ rò rỉ dữ liệu, mật khẩu nào dùng trùng nhiều nơi, mật khẩu nào quá yếu — bạn đổi ngay những mật khẩu bị cảnh báo theo hướng dẫn trên màn hình.",
+        "Bước 5 — Thêm lối tắt ra màn hình chính và dùng khi đổi máy: trong Chrome, bạn bấm dấu ba chấm ⋮ > Cài đặt (Settings) > Trình quản lý mật khẩu của Google, chạm biểu tượng bánh răng rồi chọn thêm vào màn hình chính để lần sau mở 1 chạm. Khi đổi điện thoại mới, bạn chỉ cần đăng nhập đúng tài khoản Google cũ trên máy mới là toàn bộ mật khẩu đã lưu tự có mặt, không phải nhập lại từng cái. Muốn xem trên máy tính, bạn vào passwords.google.com đăng nhập cùng tài khoản.",
+        "Test lại: bạn mở Chrome vào một trang đã bấm Lưu ở Bước 1, đăng xuất ra rồi đăng nhập lại — chạm vào ô tên người dùng phải thấy tài khoản của bạn hiện lên, chọn xong mật khẩu tự điền và vào được trang. Làm được vậy là tính năng đã hoạt động đúng.",
+        "Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/chrome/answer/95606?hl=vi-VN&co=GENIE.Platform%3DAndroid"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "trinh quan ly mat khau",
+        "mat khau google",
+        "tu dien mat khau",
+        "password manager",
+        "android",
+        "bao mat",
+        "chrome"
+      ],
+      "title": "Điện thoại Android: lưu và tự điền mật khẩu bằng Trình quản lý mật khẩu Google — khỏi nhớ từng mật khẩu, đổi máy vẫn đăng nhập được",
+      "id": 198,
+      "img": "assets/dien-thoai-trinh-quan-ly-mat-khau-google.jpg"
     }
   ],
   "subs": {
