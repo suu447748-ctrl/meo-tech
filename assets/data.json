@@ -6199,6 +6199,39 @@
       "title": "Laptop Chrome mở cả chục tab rối mắt: ghim tab hay dùng, gom tab theo nhóm màu và khôi phục tab vừa đóng nhầm bằng Ctrl + Shift + T",
       "id": 199,
       "img": "assets/laptop-chrome-nhom-tab-ghim-tab.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Tài liệu Word dài 20–50 trang mà gõ mục lục tay thì thêm 1 đoạn là sai số trang hết? Bạn gắn kiểu Heading cho từng tiêu đề chương, mục, rồi vào References > Table of Contents là Word tự dựng mục lục kèm số trang, sửa bài xong chỉ cần bấm cập nhật.",
+      "mins": 3,
+      "note": "Lưu ý: mục lục tự động chỉ nhận các dòng đã gắn kiểu Heading 1, 2, 3 — dòng tiêu đề chỉ bôi đậm, tăng cỡ chữ bằng tay sẽ không hiện trong mục lục. Trước khi in hoặc gửi file, bạn nhớ chuột phải vào mục lục > Update Field > Update entire table một lần cuối để số trang khớp với bản cuối cùng. Tính năng này có sẵn trong Word trên PC, không cần cài thêm phần mềm. Chỉ mang máy ra tiệm khi Word không mở được, mở file lên là treo máy hoặc báo lỗi lạ — còn làm mục lục thì tự làm theo các bước trên trong vài phút là xong.",
+      "steps": [
+        "Nhận biết đúng nhu cầu: bạn làm luận văn, báo cáo, hợp đồng dài từ 10 trang trở lên, gõ tay từng dòng mục lục kèm số trang. Chỉ cần chèn thêm 1 đoạn ở giữa là mọi số trang phía sau lệch hết, phải ngồi sửa lại từng dòng. Mục lục tự động của Word giải quyết đúng việc này: Word tự lấy các tiêu đề chương, mục trong bài và tự điền số trang.",
+        "Bước 1 — Gắn kiểu Heading cho tiêu đề chương lớn: bấm chuột vào dòng tiêu đề chương (ví dụ Chương 1, Chương 2), vào thẻ Home trên thanh công cụ, nhìn sang khung Styles ở phía bên phải, bấm Heading 1. Chữ sẽ đổi cỡ và màu theo mẫu có sẵn, bạn cứ để vậy, lát nữa chỉnh lại sau cũng được.",
+        "Bước 2 — Gắn Heading 2 và Heading 3 cho mục nhỏ hơn: tiêu đề mục con trong chương (ví dụ 1.1, 1.2) bạn bấm vào dòng đó rồi chọn Heading 2 trong khung Styles; mục nhỏ hơn nữa (1.1.1) chọn Heading 3. Cứ theo cấp bậc: chương là 1, mục là 2, mục con là 3. Làm lần lượt cho hết các tiêu đề trong bài, đừng bỏ sót dòng nào muốn hiện trong mục lục.",
+        "Bước 3 — Chèn mục lục: đặt con trỏ chuột vào đầu tài liệu, chỗ bạn muốn mục lục xuất hiện (thường là trang riêng sau trang bìa; muốn sang trang mới bạn bấm Ctrl + Enter). Sau đó bấm thẻ References trên thanh công cụ, bấm nút Table of Contents ở góc trái, chọn Automatic Table 1 hoặc Automatic Table 2. Word lập tức dựng mục lục gồm tên chương, mục kèm số trang, có dấu chấm dẫn tới số trang ở cột bên phải.",
+        "Bước 4 — Sửa bài xong thì cập nhật mục lục, đừng gõ tay: sau khi bạn thêm, xóa đoạn hoặc đổi tên tiêu đề, bấm chuột phải vào vùng mục lục, chọn Update Field. Hộp thoại hiện ra 2 lựa chọn: Update page numbers only (chỉ cập nhật số trang, dùng khi chỉ thêm bớt nội dung) hoặc Update entire table (cập nhật toàn bộ, dùng khi thêm chương mới hoặc đổi tên tiêu đề). Chọn xong bấm OK, mục lục tự đúng lại trong vài giây.",
+        "Bước 5 — Nếu mục lục thiếu một chương, mục nào đó: gần như chắc chắn dòng tiêu đề đó chưa được gắn Heading, mới chỉ bôi đậm và tăng cỡ chữ bằng tay. Bạn quay lại dòng đó, bấm chuột vào dòng, vào Home > Styles chọn đúng Heading 1, 2 hoặc 3, rồi chuột phải vào mục lục > Update Field > Update entire table > OK là dòng thiếu sẽ hiện ra.",
+        "Bước 6 — Chỉnh lại chữ Heading cho đẹp mà không mất mục lục: nếu không thích cỡ chữ, màu chữ mặc định của Heading 1, bạn bấm chuột phải vào ô Heading 1 trong khung Styles ở thẻ Home, chọn Modify, chỉnh Font, cỡ chữ (ví dụ 14–16), màu đen, rồi bấm OK. Toàn bộ tiêu đề chương trong bài đổi theo cùng lúc và mục lục vẫn nhận đúng. Tránh bôi đen từng dòng rồi đổi chữ bằng tay, vừa lâu vừa dễ lệch nhau.",
+        "Test lại: giữ phím Ctrl rồi bấm chuột vào một dòng bất kỳ trong mục lục, Word nhảy thẳng tới đúng trang của chương đó là mục lục đã hoạt động. Thử chèn thêm 1 trang trống ở đầu bài (Ctrl + Enter), rồi chuột phải vào mục lục > Update Field > Update page numbers only > OK, thấy số trang tăng thêm 1 là đúng. Xóa trang trống vừa chèn và cập nhật lại lần nữa trước khi lưu bằng Ctrl + S.",
+        "Xem hướng dẫn từng bước chính thức của Microsoft tại: https://support.microsoft.com/en-us/word/create-a-table-of-contents"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "word",
+        "muc luc tu dong",
+        "table of contents",
+        "heading 1 2 3",
+        "pc",
+        "meo word",
+        "luan van",
+        "bao cao"
+      ],
+      "title": "PC: Word làm mục lục tự động — gắn Heading 1, 2, 3 rồi chèn 1 lần, sửa bài xong bấm cập nhật là số trang tự đúng",
+      "id": 200,
+      "img": "assets/pc-word-muc-luc-tu-dong.jpg"
     }
   ],
   "subs": {
