@@ -6232,6 +6232,36 @@
       "title": "PC: Word làm mục lục tự động — gắn Heading 1, 2, 3 rồi chèn 1 lần, sửa bài xong bấm cập nhật là số trang tự đúng",
       "id": 200,
       "img": "assets/pc-word-muc-luc-tu-dong.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Nhiều số điện thoại chỉ nằm trên SIM hoặc trong bộ nhớ máy, máy hỏng là mất sạch. Bật tự động sao lưu danh bạ SIM và thiết bị lên tài khoản Google một lần, sau này đổi máy chỉ cần đăng nhập là số tự hiện lại.",
+      "mins": 4,
+      "note": "Khi nào cần mang ra tiệm hoặc nhờ người rành hỗ trợ: bạn quên mật khẩu tài khoản Google và không lấy lại được, máy cũ hỏng không lên nguồn mà trước đó chưa từng bật sao lưu, hoặc làm đúng các bước trên mà danh bạ vẫn không hiện sau khi đổi máy. Lưu ý thật lòng: nếu danh bạ chưa từng được sao lưu lên Google và máy/SIM đã hỏng hẳn thì tiệm cũng không khôi phục lại được, vì vậy hãy bật sao lưu ngay hôm nay khi máy còn dùng tốt. Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/contacts/answer/9423168?hl=vi và https://support.google.com/contacts/answer/7199294?hl=vi&co=GENIE.Platform%3DAndroid",
+      "steps": [
+        "Nhận biết nguy cơ: nếu bạn lưu số mới mà máy hỏi lưu vào SIM, Thiết bị hay tài khoản Google, hoặc bạn chưa từng đăng nhập tài khoản Google trên máy, rất có thể danh bạ chỉ nằm trên SIM/bộ nhớ máy. SIM hỏng, máy mất hoặc máy sập nguồn không sửa được là mất luôn các số đó. Cách chắc ăn nhất là chuyển danh bạ thành danh bạ Google để nó tự đồng bộ theo tài khoản.",
+        "Bước 1 — Bật tự động sao lưu danh bạ SIM và thiết bị: mở Cài đặt > Google > Tất cả dịch vụ. Trong phần Sao lưu và khôi phục, bấm Đồng bộ hoá Danh bạ Google. Chọn đúng tài khoản Google chính của bạn (hệ thống chỉ tự động lưu vào 1 tài khoản Google duy nhất, nên đừng chọn nhầm tài khoản phụ), bấm Xem các chế độ cài đặt, rồi bật Tự động sao lưu danh bạ trên SIM và danh bạ chỉ có trên thiết bị.",
+        "Bước 2 — Kiểm tra đồng bộ đang bật: vẫn trong Cài đặt > Google > Tất cả dịch vụ, tìm mục Cài đặt cho các ứng dụng Google (một số máy ghi Chế độ cài đặt cho các ứng dụng Google) > Đồng bộ hoá Danh bạ Google > Trạng thái, và chắc chắn công tắc Đồng bộ hoá Danh bạ Google đang BẬT. Nếu công tắc này tắt, danh bạ Google sẽ bị gỡ khỏi máy và các thay đổi mới không được sao lưu.",
+        "Bước 3 — Test lại cho chắc (mất khoảng 3 phút): kết nối Wi-Fi, mở ứng dụng Danh bạ, tạo 1 liên hệ thử tên là Test sao luu 123 với số 0900000000 và chọn lưu vào tài khoản Google của bạn. Đợi 2–3 phút, rồi mở trình duyệt vào contacts.google.com, đăng nhập đúng tài khoản Google đó và tìm Test sao luu 123. Thấy liên hệ thử hiện trên web nghĩa là sao lưu đã chạy thật; bạn xóa liên hệ thử đi là xong. Nếu sau 10 phút vẫn không thấy, kiểm tra lại bạn có đăng nhập nhầm tài khoản ở Bước 1 hay không.",
+        "Bước 4 — Khi đổi máy mới: đăng nhập đúng tài khoản Google cũ ngay lúc thiết lập máy, danh bạ Google sẽ tự hiện trong ứng dụng Danh bạ mà không cần khôi phục thủ công. Nếu số lưu trên SIM/bộ nhớ máy cũ chưa hiện, vào Cài đặt > Google > Thiết lập và khôi phục (một số máy nằm trong Sao lưu và khôi phục) > Khôi phục danh bạ > Từ tài khoản, chọn tài khoản và chiếc điện thoại cũ, bật cả Thẻ SIM và Bộ nhớ thiết bị, rồi bấm Khôi phục và đợi thông báo Đã khôi phục danh bạ. Máy chỉ khôi phục số chưa có nên không lo bị trùng đôi.",
+        "Bước 5 — Xuất thêm 1 file dự phòng trên máy tính (nên làm 6 tháng 1 lần): vào contacts.google.com, đăng nhập tài khoản của bạn, tick chọn 1 liên hệ bất kỳ rồi bấm Thao tác lựa chọn > Tất cả để chọn toàn bộ danh bạ. Bấm biểu tượng Thao tác khác (dấu ⋮) ở góc trên bên phải > Xuất, chọn CSV cho Google rồi bấm Xuất để tải file về. Cất file này ở nơi riêng tư vì trong đó có toàn bộ số điện thoại của bạn bè, người thân — tuyệt đối không gửi file này cho người lạ.",
+        "Lưu ý quan trọng: không sao lưu được vào tài khoản trẻ em hoặc tài khoản Google Workspace (tài khoản công ty/trường học); tính năng tự động sao lưu danh bạ SIM/thiết bị còn tùy hãng và đời máy nên một số máy cũ có thể không có mục này. Danh bạ đang đồng bộ với dịch vụ khác như Outlook/Exchange cũng không tự chuyển thành danh bạ Google được. Ngoài ra, không khôi phục được bản sao lưu từ máy Android đời cao sang máy Android đời thấp hơn, nên máy mới nên có phiên bản Android bằng hoặc cao hơn máy cũ."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "sao luu danh ba",
+        "danh ba google",
+        "google contacts",
+        "dong bo danh ba",
+        "khoi phuc danh ba",
+        "doi dien thoai khong mat so",
+        "android"
+      ],
+      "title": "Điện thoại Android: sao lưu danh bạ lên Google — đổi máy, mất máy hay hỏng SIM vẫn còn đủ số điện thoại",
+      "id": 201,
+      "img": "assets/dien-thoai-sao-luu-danh-ba-google.jpg"
     }
   ],
   "subs": {
