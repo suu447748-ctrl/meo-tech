@@ -6166,6 +6166,39 @@
       "title": "Điện thoại Android: lưu và tự điền mật khẩu bằng Trình quản lý mật khẩu Google — khỏi nhớ từng mật khẩu, đổi máy vẫn đăng nhập được",
       "id": 198,
       "img": "assets/dien-thoai-trinh-quan-ly-mat-khau-google.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Mở nhiều trang cùng lúc thì tab nhỏ dần, khó tìm đúng trang, lỡ tay đóng nhầm lại phải tìm lại từ đầu. Bạn ghim các trang mở thường trực, gom các tab cùng việc thành nhóm có tên và màu, đóng nhầm thì bấm Ctrl + Shift + T là tab quay lại ngay.",
+      "mins": 3,
+      "note": "Lưu ý: tab đã ghim vẫn đóng được nếu bạn nhấp chuột phải chọn \"Đóng\" hoặc đóng cả cửa sổ Chrome, nên với trang quan trọng bạn nên đánh dấu trang (Ctrl + D) để lưu lại. Nếu Chrome tự đóng hết tab mỗi lần mở lại, bạn vào menu ⋮ > Cài đặt > Khi khởi động (On startup) > chọn \"Tiếp tục từ nơi bạn đã dừng lại\" (Continue where you left off). Đây là mẹo phần mềm, không cần mang ra tiệm; chỉ khi Chrome không mở được, treo liên tục dù đã khởi động lại máy thì mới cần kiểm tra thêm.",
+      "steps": [
+        "Nhận biết: bạn mở khoảng 10–20 tab thì mỗi tab chỉ còn hiện biểu tượng, không đọc được tên trang; trang hay dùng như Gmail, Zalo Web, Facebook bị lẫn giữa các tab khác và rất dễ bấm nhầm nút × đóng mất. Ba thao tác dưới đây xử lý đúng ba việc: giữ trang cố định, gom tab theo việc và mở lại tab vừa đóng.",
+        "Ghim tab hay dùng: nhấp chuột phải vào tab cần giữ (ví dụ Gmail) rồi chọn \"Ghim\" (Pin). Tab sẽ thu nhỏ chỉ còn biểu tượng và dồn về phía trái nhất của thanh tab, không còn nút × nên bạn khó đóng nhầm. Ghim khoảng 3–5 trang mở thường trực là vừa. Muốn bỏ ghim, nhấp chuột phải vào tab đã ghim rồi chọn \"Bỏ ghim\" (Unpin).",
+        "Tạo nhóm tab: nhấp chuột phải vào một tab thuộc cùng một việc (ví dụ các trang đang tra cứu mua hàng) rồi chọn \"Thêm thẻ vào nhóm\" (Add tab to group) > \"Nhóm mới\" (New group). Chrome tạo một chấm màu ở đầu nhóm; bạn nhấp vào chấm màu đó để đặt tên nhóm (ví dụ \"Mua hàng\", \"Công việc\") và chọn màu cho dễ phân biệt.",
+        "Thêm tab vào nhóm đã có: kéo tab cần thêm thả vào đúng nhóm, hoặc nhấp chuột phải vào tab đó > \"Thêm thẻ vào nhóm\" rồi chọn tên nhóm. Muốn lấy một tab ra khỏi nhóm, nhấp chuột phải vào tab > \"Xóa khỏi nhóm\" (Remove from group).",
+        "Thu gọn nhóm cho đỡ rối: nhấp chuột trái vào tên/chấm màu của nhóm để thu gọn toàn bộ tab trong nhóm thành một nút duy nhất, nhấp lại lần nữa để mở ra. Nhờ vậy bạn mở 20 tab mà thanh tab vẫn gọn, chỉ nhóm đang làm việc mới bung ra.",
+        "Khôi phục tab đóng nhầm: bấm Ctrl + Shift + T, tab vừa đóng sẽ mở lại đúng trang trước đó. Bấm tiếp tổ hợp này nhiều lần để mở lại lần lượt các tab đóng trước đó theo thứ tự ngược; nếu bạn lỡ đóng cả một cửa sổ Chrome, bấm Ctrl + Shift + T cũng mở lại cả cửa sổ đó cùng các tab trong nó.",
+        "Tìm nhanh một tab trong số nhiều tab: bấm Ctrl + Shift + A để mở ô tìm thẻ, gõ vài chữ trong tên trang rồi nhấp vào kết quả để nhảy thẳng tới tab đó, khỏi bấm qua từng tab. Chuyển qua lại giữa các tab kề nhau bằng Ctrl + Tab (tab bên phải) và Ctrl + Shift + Tab (tab bên trái).",
+        "Test lại: ghim thử 1 tab, tạo 1 nhóm gồm 3–4 tab rồi thu gọn nhóm, sau đó đóng thử một tab bất kỳ và bấm Ctrl + Shift + T xem tab có quay lại không. Nếu đủ cả ba, từ nay bạn cứ mở tab thoải mái mà vẫn tìm lại được ngay.",
+        "Xem hướng dẫn từng bước chính thức của Google về quản lý thẻ trong Chrome tại: https://support.google.com/chrome/answer/2391819?hl=vi&ref_topic=7439636"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "chrome",
+        "nhom tab",
+        "ghim tab",
+        "tab groups",
+        "khoi phuc tab",
+        "ctrl shift t",
+        "meo dung laptop"
+      ],
+      "title": "Laptop Chrome mở cả chục tab rối mắt: ghim tab hay dùng, gom tab theo nhóm màu và khôi phục tab vừa đóng nhầm bằng Ctrl + Shift + T",
+      "id": 199,
+      "img": "assets/laptop-chrome-nhom-tab-ghim-tab.jpg"
     }
   ],
   "subs": {
