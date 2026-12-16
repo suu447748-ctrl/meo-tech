@@ -6262,6 +6262,41 @@
       "title": "Điện thoại Android: sao lưu danh bạ lên Google — đổi máy, mất máy hay hỏng SIM vẫn còn đủ số điện thoại",
       "id": 201,
       "img": "assets/dien-thoai-sao-luu-danh-ba-google.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop Windows 11: chèn emoji, GIF và ký tự đặc biệt (©, ™, °) bằng Win + . — khỏi copy từ điện thoại sang",
+      "excerpt": "Đang gõ Zalo, Word hay email trên laptop mà cần mặt cười, trái tim hay ký tự ©, ™, °, bạn không cần copy từ điện thoại: Windows 11 có sẵn bảng emoji mở bằng phím tắt Win + . (dấu chấm), tìm theo tên và chèn ngay tại con trỏ.",
+      "tags": [
+        "emoji",
+        "chen emoji",
+        "ky tu dac biet",
+        "win cham",
+        "bang emoji windows",
+        "gif",
+        "kaomoji",
+        "symbols",
+        "laptop windows 11"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết nhu cầu: bạn đang soạn tin nhắn, email hay văn bản trên laptop, muốn chèn 😀 ❤️ 👍 hoặc ký tự đặc biệt như © (bản quyền), ™ (thương hiệu), ° (độ), — (gạch ngang dài) mà bàn phím không có phím riêng cho chúng. Windows 11 đã có sẵn bảng emoji cho việc này, không cần cài thêm phần mềm.",
+        "Kiểm tra trước: đặt con trỏ chuột vào đúng ô đang gõ chữ (ô chat Zalo, trang Word, ô soạn email...). Bảng emoji chỉ chèn được khi con trỏ đang nằm trong ô nhập văn bản; nếu bạn đang ở màn hình Desktop trống thì bấm phím tắt sẽ không có chỗ để chèn.",
+        "Bước 1: Bấm tổ hợp phím Win + . (phím Windows ở hàng dưới cùng bàn phím, giữ rồi bấm thêm phím dấu chấm .). Bảng emoji nhỏ sẽ hiện ngay cạnh con trỏ. Nếu phím dấu chấm khó bấm, bạn cũng mở được bằng Win + ; (dấu chấm phẩy), hai cách cho cùng một bảng.",
+        "Bước 2: Chọn emoji bằng chuột, hoặc gõ tiếp tên tiếng Anh để tìm nhanh: gõ \"heart\" ra các trái tim, gõ \"smile\" ra mặt cười, gõ \"fire\" ra ngọn lửa. Bấm vào emoji là nó được chèn ngay vào văn bản, bảng vẫn mở để bạn chèn tiếp cái thứ hai, thứ ba.",
+        "Bước 3: Muốn gửi ảnh động, bấm thẻ GIF ở hàng trên cùng của bảng rồi gõ từ khóa tìm kiếm; muốn mặt chữ kiểu (╯°□°)╯ thì bấm thẻ Kaomoji. Lưu ý thẻ GIF cần có mạng mới tải được ảnh.",
+        "Bước 4: Cần ký tự đặc biệt, bấm thẻ Symbols (biểu tượng Ω) trong bảng: ở đây có dấu câu, ký tự toán học, tiền tệ và các ký tự như ©, ®, ™, •, §, —, °. Cuộn xuống tìm rồi bấm vào ký tự để chèn, giống hệt cách chèn emoji.",
+        "Bước 5 (cách gõ nhanh nếu laptop có cụm phím số riêng bên phải): giữ phím Alt rồi gõ mã 4 số trên cụm phím số, thả Alt ra là ký tự hiện. Ví dụ Alt + 0169 ra ©, Alt + 0153 ra ™, Alt + 0176 ra °, Alt + 0151 ra —. Cách này không dùng được với hàng số ở trên cùng bàn phím, chỉ cụm phím số bên phải mới đúng; laptop 13–14 inch không có cụm số riêng thì cứ dùng bảng Win + . ở Bước 4.",
+        "Bước 6: Chèn xong, bấm phím Esc hoặc bấm chuột ra ngoài để đóng bảng. Emoji bạn hay dùng sẽ nằm ở hàng Gần đây (Recent) đầu bảng lần mở sau, khỏi tìm lại từ đầu.",
+        "Test lại: mở Notepad (bấm Win, gõ Notepad, bấm Enter), bấm Win + . rồi chèn thử 1 emoji, 1 ký tự © trong thẻ Symbols. Cả hai hiện đúng ngay tại con trỏ là máy bạn dùng tốt tính năng này ở mọi ô gõ chữ khác.",
+        "Nếu bấm Win + . không hiện bảng: thử bấm lại khi con trỏ đã nhấp nháy trong ô chat/Word; khởi động lại máy 1 lần; cập nhật Windows tại Cài đặt (Win + I) > Windows Update > Kiểm tra bản cập nhật, vì bản Windows quá cũ có thể thiếu emoji mới."
+      ],
+      "note": "Lưu ý: đây là tính năng có sẵn của Windows, bạn tự làm tại nhà được, không cần mang ra tiệm. Chỉ khi phím Win hoặc phím dấu chấm bấm không ăn ở mọi phần mềm (kể cả Notepad) thì mới nghi liệt phím và mang máy ra tiệm kiểm tra bàn phím. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/help/17073/change-mouse-settings",
+      "id": 202,
+      "img": "assets/laptop-chen-emoji-ky-tu-dac-biet-win-cham.jpg"
     }
   ],
   "subs": {
