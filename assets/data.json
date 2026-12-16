@@ -6332,6 +6332,35 @@
       "title": "PC Windows 11: máy lỗi mà người sửa ở xa — dùng Quick Assist nhờ người thân xem màn hình, điều khiển máy bằng mã 6 số",
       "id": 203,
       "img": "assets/pc-quick-assist-sua-may-tu-xa.jpg"
+    },
+    {
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Điện thoại Android: app lạ đang dùng camera, micro hay vị trí của bạn — kiểm tra và thu hồi quyền trong 5 phút",
+      "excerpt": "Nhiều ứng dụng được bạn bấm Cho phép từ lâu rồi quên mất, trong đó có cả app không còn dùng. Vào Trình quản lý quyền để xem app nào đang có quyền camera, micro, vị trí và thu hồi ngay những quyền không cần thiết.",
+      "tags": [
+        "quyen ung dung android",
+        "thu hoi quyen",
+        "trinh quan ly quyen",
+        "permission manager",
+        "quyen camera micro vi tri",
+        "rieng tu android"
+      ],
+      "mins": 4,
+      "steps": [
+        "Nhận biết nguy cơ: nếu bạn từng bấm Cho phép cho một app chụp ảnh, ghi âm hay xem vị trí rồi không dùng nữa, quyền đó vẫn còn nguyên. Dấu hiệu đáng kiểm tra là app đèn pin, app chỉnh ảnh lạ, game ít chơi mà lại có quyền micro, danh bạ, SMS hoặc vị trí Luôn luôn. Bạn không cần gỡ app ngay, chỉ cần thu hồi đúng quyền thừa là app vẫn chạy phần còn lại.",
+        "Bước 1 — Kiểm tra theo từng loại quyền (cách nhanh nhất): mở Cài đặt, gõ vào ô tìm kiếm trên cùng chữ \"Trình quản lý quyền\" (Permission manager) rồi bấm vào kết quả. Nếu máy không hiện, vào Cài đặt > Bảo mật và quyền riêng tư > Quyền riêng tư > Trình quản lý quyền. Tại đây bạn thấy danh sách từng loại quyền như Máy ảnh, Micrô, Vị trí, Danh bạ, SMS, Ảnh và video. Ưu tiên kiểm tra 3 mục trước: Vị trí, Micrô và Máy ảnh.",
+        "Bước 2 — Thu hồi quyền vị trí thừa: trong Trình quản lý quyền, bấm Vị trí. Nhóm Được phép luôn luôn (Allowed all the time) là nhóm cần soi kỹ nhất vì app lấy vị trí cả khi bạn không mở app. Bấm vào từng app lạ trong nhóm này, chọn Chỉ cho phép khi dùng ứng dụng (Allow only while using the app) nếu app thật sự cần bản đồ, hoặc Không cho phép (Don't allow) nếu không cần. App bản đồ, giao hàng, gọi xe thường chỉ cần Chỉ cho phép khi dùng ứng dụng là đủ.",
+        "Bước 3 — Thu hồi quyền camera và micro: quay lại Trình quản lý quyền, bấm Micrô, xem nhóm Được phép; app nào không phải app gọi điện, ghi âm, nhắn tin thoại mà có quyền micro thì bấm vào app đó và chọn Không cho phép hoặc Luôn hỏi (Ask every time). Làm tương tự ở mục Máy ảnh: app không chụp/quay gì mà có quyền camera thì chọn Không cho phép. Chọn Luôn hỏi hợp với app thỉnh thoảng mới cần, vì mỗi lần mở app máy sẽ hỏi lại và bạn quyết từng lần.",
+        "Bước 4 — Kiểm tra một app cụ thể khi bạn nghi ngờ: nhấn giữ biểu tượng app trên màn hình chính, bấm Thông tin ứng dụng (App info) > Quyền (Permissions). Mục Đã được phép liệt kê mọi quyền app đang có. Bấm từng quyền như Vị trí, Micrô, Danh bạ rồi chọn Không cho phép. Nếu không thấy app trong danh sách, vào Cài đặt > Ứng dụng > Xem tất cả ứng dụng, chọn app, rồi bấm Quyền.",
+        "Bước 5 — Bật tự động thu hồi quyền cho app không dùng: vào Cài đặt > Ứng dụng, chọn một app ít dùng, tìm mục Cài đặt ứng dụng không dùng (Unused app settings) và bật Tạm dừng hoạt động nếu không dùng đến (Pause app activity if unused). Khi bật, Android sẽ tự thu hồi quyền của app nếu bạn lâu không mở, và lần sau mở lại app sẽ hỏi quyền từ đầu. Làm cho vài app bạn cài thử rồi bỏ quên là đỡ phải rà soát tay.",
+        "Test lại sau khi thu hồi: mở lại 2–3 app bạn vừa chỉnh. App cần quyền thật sẽ hiện hộp hỏi quyền, bạn bấm Chỉ cho phép khi dùng ứng dụng là dùng tiếp bình thường. App bị thu hồi quyền thừa vẫn mở được, chỉ mất tính năng liên quan đến quyền đó, ví dụ không tự lấy vị trí nữa. Nếu một app quan trọng báo lỗi vì thiếu quyền, quay lại Cài đặt > Ứng dụng > tên app > Quyền và cấp lại đúng quyền đó, không cần cấp tất cả."
+      ],
+      "note": "Khi nào cần mang ra tiệm hoặc nhờ người rành hỗ trợ: bạn thu hồi quyền xong mà máy vẫn hiện chấm xanh camera/micro ở góc màn hình khi không mở app nào, có app lạ bạn không nhớ đã cài mà gỡ không được, hoặc máy tự hiện quảng cáo toàn màn hình. Đó có thể là dấu hiệu app độc hại, cần kiểm tra kỹ hơn là chỉ thu hồi quyền. Lưu ý: tên menu có thể khác nhau đôi chút tùy hãng máy và phiên bản Android, nếu không thấy đúng tên thì dùng ô tìm kiếm trong Cài đặt gõ \"Trình quản lý quyền\". Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/android/answer/9431959?hl=vi",
+      "id": 204,
+      "img": "assets/dien-thoai-thu-hoi-quyen-ung-dung.jpg"
     }
   ],
   "subs": {
