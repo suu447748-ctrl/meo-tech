@@ -6297,6 +6297,41 @@
       "note": "Lưu ý: đây là tính năng có sẵn của Windows, bạn tự làm tại nhà được, không cần mang ra tiệm. Chỉ khi phím Win hoặc phím dấu chấm bấm không ăn ở mọi phần mềm (kể cả Notepad) thì mới nghi liệt phím và mang máy ra tiệm kiểm tra bàn phím. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/help/17073/change-mouse-settings",
       "id": 202,
       "img": "assets/laptop-chen-emoji-ky-tu-dac-biet-win-cham.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Máy của bố mẹ, người thân bị lỗi phần mềm mà bạn ở xa, chỉ qua điện thoại thì khó. Quick Assist có sẵn trên Windows cho người bạn tin tưởng xem màn hình và điều khiển máy từ xa bằng mã 6 số, xong việc bấm Leave là ngắt kết nối ngay.",
+      "mins": 4,
+      "note": "Mang ra tiệm khi: máy không vào được Windows, màn hình đen, mất mạng hoàn toàn, nghi hỏng phần cứng (ổ cứng kêu, máy tự tắt, nóng bất thường) hoặc đã sửa từ xa mà lỗi vẫn quay lại. Quick Assist chỉ nên dùng với người bạn thật sự tin tưởng, vì khi bạn bấm Allow và cấp quyền điều khiển, người kia thao tác được trên máy gần như chính bạn. Link hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-us/windows/solve-pc-problems-remotely-using-quick-assist-b077e31a-16f4-2529-1a47-21f6a9040bf3",
+      "steps": [
+        "Nhận biết đúng lúc nên dùng: máy vẫn vào được Windows, vẫn có mạng Internet, lỗi thuộc phần mềm như không in được, mất tiếng, không biết cài đặt ở đâu. Quick Assist không giúp được khi máy không lên nguồn, màn hình đen hoặc mất mạng hoàn toàn — trường hợp đó phải kiểm tra trực tiếp.",
+        "Chuẩn bị ở cả 2 máy: cả máy của bạn và máy cần sửa đều phải có Internet. Hai người gọi điện hoặc nhắn Zalo với nhau trước để đọc mã và trao đổi trong lúc sửa, đừng chỉ dựa vào khung chat trong Quick Assist.",
+        "Cài Quick Assist nếu máy chưa có: bấm Start > All apps > Microsoft Store, gõ \"Quick Assist\" vào ô tìm kiếm, chọn đúng ứng dụng Quick Assist rồi bấm Get hoặc Install. Cài xong nút sẽ đổi thành Open. Làm việc này ở cả 2 máy nếu máy nào chưa có.",
+        "Người giúp (bạn) mở Quick Assist: bấm Start, gõ \"Quick Assist\" rồi mở ứng dụng, hoặc bấm tổ hợp Ctrl + Windows + Q. Bấm nút Help someone, đăng nhập tài khoản Microsoft nếu máy yêu cầu, chờ màn hình hiện mã bảo mật gồm 6 số.",
+        "Đọc mã 6 số cho người thân qua cuộc gọi: mã chỉ dùng trong thời gian ngắn, hết hạn thì bấm Help someone lại để lấy mã mới. Tuyệt đối không đăng mã lên Facebook, nhóm chat đông người hay gửi cho người lạ — ai có mã và được bấm Allow là xem được màn hình máy đó.",
+        "Người cần sửa nhập mã: mở Quick Assist trên máy của họ, gõ đúng 6 số vào ô Code from assistant rồi bấm Submit. Khi cửa sổ hỏi chia sẻ màn hình hiện lên, kiểm tra đúng tên người giúp rồi bấm Allow. Từ lúc này bạn nhìn thấy màn hình máy của họ trong cửa sổ Quick Assist của bạn.",
+        "Xin quyền điều khiển khi cần thao tác hộ: ở máy của bạn bấm Request control, người thân bấm Allow ở cửa sổ hỏi trên máy của họ thì bạn mới di chuyển được chuột và gõ phím thay họ. Nếu chỉ cần chỉ chỗ cho họ bấm, dùng công cụ con trỏ laser và vẽ chú thích (annotation) trong Quick Assist, khỏi xin quyền điều khiển.",
+        "Trong lúc sửa, nhắc người thân đóng trước các cửa sổ nhạy cảm như ngân hàng, email, mật khẩu đã lưu. Không đọc mật khẩu hay mã OTP qua điện thoại trong phiên sửa máy. Muốn dừng quyền điều khiển giữa chừng, người cần sửa bấm Cancel control; muốn ngắt hẳn kết nối, một trong hai người bấm Leave.",
+        "Test lại sau khi sửa xong: bấm Leave ở cả hai máy để đóng phiên, rồi nhờ người thân tự mở lại đúng chỗ vừa sửa (ví dụ in thử 1 trang, phát thử 1 video có tiếng) để chắc lỗi đã hết khi không còn kết nối từ xa. Mã 6 số cũ không dùng lại được cho lần sau, mỗi lần sửa là một mã mới.",
+        "Nếu cài Quick Assist từ Microsoft Store bị lỗi: bấm Windows + R, gõ wsreset.exe rồi bấm OK, chờ khoảng 10 giây cho Microsoft Store tự mở lại rồi cài lại. Kiểm tra thêm Windows đã cập nhật chưa bằng Start > Settings > Windows Update > Check for updates, và giờ trên máy có đúng giờ thực tế không.",
+        "Cảnh báo lừa đảo quan trọng: chỉ mở Quick Assist khi chính bạn hoặc người thân chủ động nhờ người quen giúp. Nếu có người lạ gọi điện tự xưng nhân viên Microsoft, ngân hàng, công an rồi bảo mở Quick Assist và đọc mã 6 số thì cúp máy ngay — Microsoft không gọi điện yêu cầu bạn cho điều khiển máy như vậy.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/windows/solve-pc-problems-remotely-using-quick-assist-b077e31a-16f4-2529-1a47-21f6a9040bf3"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "quick assist",
+        "sua may tu xa",
+        "dieu khien tu xa",
+        "ho tro tu xa",
+        "ma 6 so",
+        "pc windows 11",
+        "remote assistance"
+      ],
+      "title": "PC Windows 11: máy lỗi mà người sửa ở xa — dùng Quick Assist nhờ người thân xem màn hình, điều khiển máy bằng mã 6 số",
+      "id": 203,
+      "img": "assets/pc-quick-assist-sua-may-tu-xa.jpg"
     }
   ],
   "subs": {
