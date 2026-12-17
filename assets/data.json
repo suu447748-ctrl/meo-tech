@@ -6395,6 +6395,37 @@
       "title": "Laptop Windows 11: con trỏ chuột chạy quá nhanh, cuộn trang nhảy cóc — chỉnh tốc độ chuột và số dòng cuộn trong 3 phút",
       "id": 205,
       "img": "assets/laptop-chinh-chuot-con-tro-cuon-trang.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "File PDF mở bằng trình duyệt, ảnh mở bằng app lạ, bấm link trong Zalo lại nhảy sang Edge: bạn chỉ cần vào Cài đặt > Ứng dụng > Ứng dụng mặc định, chọn đúng đuôi file như .pdf, .jpg rồi chọn lại app bạn muốn dùng.",
+      "mins": 3,
+      "note": "Bạn chỉ cần mang ra tiệm khi đã đặt lại ứng dụng mặc định đúng như trên mà file vẫn không mở được, mở lên báo lỗi file hỏng, hoặc máy tự đổi lại ứng dụng mặc định sau mỗi lần khởi động — lúc đó có thể máy dính phần mềm quảng cáo hoặc lỗi hệ thống cần kiểm tra thêm. Chỉ đổi ứng dụng mặc định thì không làm mất file, không cần sao lưu trước.",
+      "steps": [
+        "Nhận biết lỗi: bạn bấm đúp vào file PDF mà nó mở trong trình duyệt thay vì app đọc PDF quen thuộc, ảnh .jpg mở bằng một app lạ vừa cài, hoặc bấm đường link trong Zalo/Word thì máy cứ mở Microsoft Edge dù bạn đang dùng Chrome/Cốc Cốc. Đây không phải lỗi hỏng máy — Windows chỉ đang nhớ một ứng dụng mặc định khác với ý bạn.",
+        "Cách nhanh nhất cho 1 file cụ thể: bấm chuột phải vào file đó (ví dụ file .pdf) > chọn Mở bằng (Open with) > Chọn ứng dụng khác (Choose another app) > bấm chọn app bạn muốn > tích vào ô Luôn dùng ứng dụng này để mở file .pdf (Always use this app to open .pdf files) > bấm OK. Từ lần sau, mọi file cùng đuôi sẽ tự mở bằng app đó.",
+        "Cách đặt cho từng loại file: nhấn Win + I để mở Cài đặt (Settings) > vào Ứng dụng (Apps) > Ứng dụng mặc định (Default apps). Ở ô tìm kiếm phía trên, gõ đuôi file cần đổi, ví dụ .pdf, .jpg, .png, .mp4 hoặc .docx, rồi bấm vào kết quả hiện ra.",
+        "Trong cửa sổ chọn ứng dụng hiện lên, bạn bấm chọn app muốn dùng (ví dụ Adobe Acrobat cho .pdf, Photos cho .jpg, VLC cho .mp4) rồi bấm Đặt mặc định (Set default). Làm lần lượt cho 3–5 đuôi file bạn dùng nhiều nhất là đủ, không cần đổi hết cả danh sách dài hàng trăm mục.",
+        "Đổi trình duyệt mặc định: vẫn trong Cài đặt > Ứng dụng > Ứng dụng mặc định, ở mục Đặt mặc định cho ứng dụng (Set defaults for applications), bạn tìm và bấm vào trình duyệt muốn dùng (ví dụ Google Chrome hoặc Cốc Cốc), rồi bấm nút Đặt mặc định (Set default) ở dòng Đặt ... làm trình duyệt mặc định của bạn. Windows sẽ tự gán các loại link http, https và file .htm, .html cho trình duyệt đó.",
+        "Nếu muốn đặt ngược lại cho cả một app: trong cùng trang Ứng dụng mặc định, bạn bấm vào tên app (ví dụ VLC), máy sẽ liệt kê mọi đuôi file app đó mở được như .mp4, .mkv, .mp3 — bấm vào từng đuôi rồi chọn lại app nếu thấy đang bị gán sang app khác.",
+        "Test lại ngay: đóng hết cửa sổ vừa mở, ra Desktop hoặc thư mục chứa file, bấm đúp vào 1 file PDF, 1 ảnh .jpg và bấm thử 1 đường link trong Zalo. Cả 3 đều mở đúng app bạn vừa chọn là xong. Nếu một loại file vẫn mở sai, bạn quay lại bước tìm đuôi file đó trong Ứng dụng mặc định — thường là do bạn gõ thiếu dấu chấm, hãy gõ đúng .pdf chứ không phải pdf.",
+        "Lưu ý: nếu trong danh sách chọn app không thấy app bạn muốn, nghĩa là app đó chưa được cài hoặc bản cài bị lỗi — bạn cài lại app từ trang chủ của hãng rồi quay lại chọn. Đừng tải app mở file lạ từ các trang quảng cáo, vì nhiều app như vậy tự chiếm quyền mở mọi file và chèn quảng cáo.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "ung dung mac dinh",
+        "default apps",
+        "mo file pdf",
+        "doi trinh duyet mac dinh",
+        "open with",
+        "pc windows 11"
+      ],
+      "title": "PC Windows 11: bấm đúp file PDF, ảnh hay link mà mở sai ứng dụng — đặt lại ứng dụng mặc định trong 3 phút",
+      "id": 206,
+      "img": "assets/pc-ung-dung-mac-dinh.jpg"
     }
   ],
   "subs": {
