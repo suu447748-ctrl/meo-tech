@@ -6361,6 +6361,40 @@
       "note": "Khi nào cần mang ra tiệm hoặc nhờ người rành hỗ trợ: bạn thu hồi quyền xong mà máy vẫn hiện chấm xanh camera/micro ở góc màn hình khi không mở app nào, có app lạ bạn không nhớ đã cài mà gỡ không được, hoặc máy tự hiện quảng cáo toàn màn hình. Đó có thể là dấu hiệu app độc hại, cần kiểm tra kỹ hơn là chỉ thu hồi quyền. Lưu ý: tên menu có thể khác nhau đôi chút tùy hãng máy và phiên bản Android, nếu không thấy đúng tên thì dùng ô tìm kiếm trong Cài đặt gõ \"Trình quản lý quyền\". Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/android/answer/9431959?hl=vi",
       "id": 204,
       "img": "assets/dien-thoai-thu-hoi-quyen-ung-dung.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Chuột mới cắm vào laptop mà con trỏ bay vèo vèo, lăn bánh xe một nấc trang đã trôi mất mấy dòng. Bạn chỉ cần vào Cài đặt > Bluetooth & devices > Mouse chỉnh lại 4 thanh trượt là dùng vừa tay ngay, không cần cài thêm phần mềm.",
+      "mins": 3,
+      "note": "Nếu đã chỉnh tốc độ về mức thấp nhất mà con trỏ vẫn nhảy loạn, tự trôi khi bạn không chạm vào chuột, hoặc bấm một lần mà máy nhận thành hai lần, thì lỗi nằm ở bản thân chuột hoặc bề mặt lót chuột quá bóng, quá nhiều hoa văn — bạn thử đổi mặt bàn, đổi chuột khác để so sánh trước. Vẫn bị với cả chuột khác thì mang laptop ra tiệm kiểm tra cổng USB, Bluetooth và driver, đừng tự tháo máy.",
+      "steps": [
+        "Nhận biết: bạn di chuột một đoạn ngắn mà con trỏ đã chạy hết màn hình, hoặc phải nhấc chuột lên đặt lại 2–3 lần mới tới được góc bên kia; lăn bánh xe đúng 1 nấc mà trang web trôi qua nhiều dòng, đọc bị mất chỗ. Đây thường không phải chuột hỏng mà là tốc độ con trỏ và số dòng cuộn đang để cao hơn thói quen của bạn.",
+        "Mở đúng trang cài đặt chuột: bấm tổ hợp phím Win + I để mở Settings, ở cột bên trái chọn Bluetooth & devices, rồi bấm Mouse. Lưu ý trang này chỉnh chuột rời (chuột USB, chuột Bluetooth), còn touchpad của laptop nằm ở mục riêng Bluetooth & devices > Touchpad.",
+        "Chỉnh tốc độ con trỏ: kéo thanh trượt Mouse pointer speed sang trái để chậm lại, sang phải để nhanh hơn, mỗi lần chỉ kéo 1–2 nấc rồi di chuột thử từ góc trái sang góc phải màn hình. Mức vừa tay là bạn di chuột khoảng 8–12 cm trên bàn là con trỏ đi hết chiều ngang màn hình mà không phải nhấc chuột lên đặt lại.",
+        "Bật độ chính xác khi di chậm: ngay dưới thanh tốc độ, gạt công tắc Enhance pointer precision sang On. Khi bật, bạn di chuột chậm để nhắm vào nút nhỏ thì con trỏ đi chậm theo, di nhanh thì con trỏ phóng xa — bấm chọn ô nhỏ, kéo thả file sẽ đỡ trượt tay hơn. Nếu bạn chơi game bắn súng cần tốc độ cố định thì tắt công tắc này đi.",
+        "Chỉnh số dòng cuộn mỗi nấc bánh xe: kéo xuống mục Scrolling, ở dòng Roll the mouse wheel to scroll chọn Multiple lines at a time (đừng chọn One screen at a time vì lăn 1 nấc là nhảy nguyên một màn hình). Kéo thanh Lines to scroll at a time về 3 — đây là mức mặc định dễ đọc nhất; muốn lướt nhanh khi xem bảng dài thì để 5, còn đọc báo, đọc tài liệu thì để 2–3.",
+        "Cuộn cửa sổ không cần bấm vào trước: vẫn ở mục Scrolling, gạt Scroll inactive windows when hovering over them sang On. Từ nay bạn chỉ cần đưa con trỏ lên cửa sổ phía sau rồi lăn bánh xe là cửa sổ đó cuộn theo, khỏi bấm chuột làm nó nhảy lên trước che mất cửa sổ đang xem. Nếu lăn bánh xe xuống mà trang lại chạy ngược lên, đổi dòng Scrolling direction thành Down motion scrolls down.",
+        "Thuận tay trái thì đổi nút chính: ở đầu trang Mouse, dòng Primary mouse button đang là Left, bạn bấm vào và chọn Right. Ngay lập tức nút phải thành nút bấm chọn, nút trái thành nút mở menu — đổi xong nhớ thử bấm mở một thư mục để chắc tay đã quen, muốn quay lại thì chọn Left như cũ.",
+        "Con trỏ nhỏ khó nhìn thì phóng to: vào Settings > Accessibility > Mouse pointer and touch, kéo thanh Size sang phải 1–2 nấc, hoặc chọn kiểu con trỏ màu đen, màu đảo ngược ở mục Mouse pointer style. Muốn tìm con trỏ khi bị lạc trên màn hình lớn: ở trang Mouse bấm Additional mouse settings trong mục Related settings, chọn thẻ Pointer Options, tích ô Show location of pointer when I press the CTRL key rồi bấm OK — sau này chỉ cần nhấn phím Ctrl là một vòng tròn hiện quanh con trỏ.",
+        "Test lại: mở một trang web dài, lăn bánh xe 1 nấc xem trang trôi đúng khoảng 3 dòng, di chuột bấm thử các biểu tượng nhỏ trên thanh taskbar xem có trượt tay không. Chưa vừa thì quay lại Win + I > Bluetooth & devices > Mouse kéo thanh tốc độ thêm hoặc bớt 1 nấc, thay đổi có hiệu lực ngay, không cần khởi động lại máy.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/help/14206"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "chuot laptop",
+        "toc do con tro",
+        "mouse pointer speed",
+        "cuon trang",
+        "lines to scroll",
+        "enhance pointer precision",
+        "primary mouse button",
+        "laptop windows 11"
+      ],
+      "title": "Laptop Windows 11: con trỏ chuột chạy quá nhanh, cuộn trang nhảy cóc — chỉnh tốc độ chuột và số dòng cuộn trong 3 phút",
+      "id": 205,
+      "img": "assets/laptop-chinh-chuot-con-tro-cuon-trang.jpg"
     }
   ],
   "subs": {
