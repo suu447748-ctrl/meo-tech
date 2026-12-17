@@ -6426,6 +6426,33 @@
       "title": "PC Windows 11: bấm đúp file PDF, ảnh hay link mà mở sai ứng dụng — đặt lại ứng dụng mặc định trong 3 phút",
       "id": 206,
       "img": "assets/pc-ung-dung-mac-dinh.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn hay phải nhảy qua nhảy lại giữa Zalo và bản đồ, hay vừa xem hóa đơn vừa bấm máy tính? Android có sẵn chế độ chia đôi màn hình: mở 2 ứng dụng trên cùng một màn hình, kéo thanh giữa để chỉnh tỉ lệ, xong kéo hết cỡ là quay lại 1 ứng dụng.",
+      "mins": 3,
+      "note": "Khi nào cần mang ra tiệm hoặc nhờ người rành hỗ trợ: máy của bạn không hiện dòng \"Chia đôi màn hình\" ở bất kỳ ứng dụng nào (kể cả Chrome, Tin nhắn, Máy tính), hoặc chia đôi xong máy đơ, tự thoát ra liên tục dù đã khởi động lại máy. Trước khi mang đi, bạn thử cập nhật phần mềm trong Cài đặt > Cập nhật phần mềm và kiểm tra lại với 2 ứng dụng có sẵn của máy. Lưu ý: tên menu có thể khác nhau đôi chút tùy hãng máy và phiên bản Android. Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/pixelphone/answer/7444033?hl=vi",
+      "steps": [
+        "Nhận biết lúc nên dùng: bạn đang đọc địa chỉ, số tài khoản hay mã đơn hàng trong tin nhắn mà phải chuyển sang ứng dụng khác để nhập, chuyển đi chuyển lại 3–4 lần là quên mất số. Chia đôi màn hình giữ cả 2 ứng dụng cùng hiện: nửa trên để xem, nửa dưới để thao tác. Tính năng này có sẵn trên hầu hết máy Android từ Android 7 trở lên, không cần cài thêm ứng dụng.",
+        "Bước 1 — Mở ứng dụng thứ nhất rồi vào màn hình ứng dụng gần đây: mở ứng dụng bạn muốn để ở nửa trên, ví dụ Zalo hoặc Tin nhắn. Sau đó vuốt từ cạnh dưới màn hình lên và giữ khoảng 1 giây rồi thả ra để mở danh sách ứng dụng gần đây. Nếu máy bạn dùng 3 nút điều hướng ở dưới, bấm nút hình vuông (nút Ứng dụng gần đây) thay cho thao tác vuốt.",
+        "Bước 2 — Bấm Chia đôi màn hình: trong danh sách ứng dụng gần đây, bấm vào biểu tượng nhỏ của ứng dụng ở phía trên thẻ ứng dụng (không bấm vào giữa thẻ, bấm vào đó là mở lại ứng dụng). Menu hiện ra, chọn \"Chia đôi màn hình\" (Split screen). Tùy hãng máy, dòng này có thể ghi là \"Mở ở chế độ xem chia màn hình\" hoặc có biểu tượng 2 ô vuông chồng nhau — cứ chọn dòng có chữ chia màn hình.",
+        "Bước 3 — Chọn ứng dụng thứ hai: màn hình lúc này chia làm 2, ứng dụng đầu tiên nằm ở nửa trên, nửa dưới hiện danh sách ứng dụng. Bấm vào ứng dụng thứ hai bạn muốn dùng, ví dụ Google Maps, Máy tính hoặc Ghi chú. Nếu không thấy ứng dụng cần dùng trong danh sách, vuốt lên để mở ngăn ứng dụng rồi bấm chọn. Xong bước này là cả 2 ứng dụng cùng hiện trên màn hình.",
+        "Bước 4 — Chỉnh tỉ lệ 2 nửa: ở giữa màn hình có một thanh ngang nhỏ, bạn chạm giữ thanh đó rồi kéo lên hoặc kéo xuống để một bên to hơn, một bên nhỏ lại. Ví dụ xem bản đồ cần to thì kéo thanh xuống dưới để bản đồ chiếm khoảng 2/3 màn hình, tin nhắn còn 1/3 ở trên vẫn đọc được địa chỉ. Muốn đổi ứng dụng ở nửa dưới, bấm nút Ứng dụng gần đây rồi chọn ứng dụng khác như bước 3.",
+        "Bước 5 — Thoát chế độ chia đôi: kéo thanh ngang ở giữa lên sát mép trên hoặc xuống sát mép dưới màn hình, ứng dụng còn lại sẽ phóng to toàn màn hình. Cách khác: bấm nút Màn hình chính để về màn hình chính, lần sau mở ứng dụng sẽ trở lại bình thường. Dữ liệu bạn đang nhập dở trong 2 ứng dụng không bị mất khi thoát chia đôi.",
+        "Test lại cho chắc: mở Tin nhắn ở nửa trên, Máy tính ở nửa dưới, bấm thử vài phép tính ở nửa dưới rồi cuộn tin nhắn ở nửa trên — cả 2 đều thao tác được là đúng. Lưu ý 3 trường hợp hay gặp: một số ứng dụng (nhất là game và app ngân hàng) không cho chia đôi nên sẽ không hiện dòng \"Chia đôi màn hình\"; khi bấm vào ô nhập chữ, bàn phím hiện lên che gần hết nửa dưới, bạn bấm nút mũi tên xuống hoặc vuốt xuống để ẩn bàn phím; máy màn hình nhỏ thì mỗi nửa chỉ còn khoảng 3 inch, chữ sẽ nhỏ, hợp để xem nhanh hơn là đọc lâu."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "chia doi man hinh android",
+        "split screen",
+        "hai ung dung cung luc",
+        "da nhiem dien thoai"
+      ],
+      "title": "Điện thoại Android: chia đôi màn hình dùng 2 ứng dụng cùng lúc — vừa xem địa chỉ trong tin nhắn vừa mở bản đồ, khỏi chuyển qua chuyển lại",
+      "id": 207,
+      "img": "assets/dien-thoai-chia-doi-man-hinh.jpg"
     }
   ],
   "subs": {
