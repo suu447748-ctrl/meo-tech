@@ -6453,6 +6453,38 @@
       "title": "Điện thoại Android: chia đôi màn hình dùng 2 ứng dụng cùng lúc — vừa xem địa chỉ trong tin nhắn vừa mở bản đồ, khỏi chuyển qua chuyển lại",
       "id": 207,
       "img": "assets/dien-thoai-chia-doi-man-hinh.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Nếu bạn quen Windows cũ, cứ đưa Start về góc trái, thu gọn ô tìm kiếm, tắt Widgets/Task view không dùng và bật tự ẩn thanh tác vụ để màn hình laptop rộng thêm một hàng.",
+      "mins": 3,
+      "note": "Đây chỉ là cài đặt hiển thị, không ảnh hưởng file hay ứng dụng của bạn, và đổi lại được bất cứ lúc nào. Nếu bấm chuột phải vào thanh tác vụ mà không thấy Taskbar settings, hoặc trang Personalization > Taskbar bị mờ không chỉnh được, máy có thể đang bị khóa bởi tài khoản công ty/trường học — lúc đó hỏi quản trị viên thay vì cài phần mềm lạ để sửa thanh tác vụ. Chỉ mang ra tiệm khi thanh tác vụ biến mất hẳn, bấm Start không phản hồi dù đã khởi động lại máy 2–3 lần, vì khi đó có thể lỗi hệ điều hành chứ không còn là chuyện cài đặt.",
+      "steps": [
+        "Nhận biết: trên Windows 11, nút Start và các biểu tượng ứng dụng nằm ở giữa thanh tác vụ (taskbar) ở đáy màn hình, ô Search chiếm một đoạn dài, bên trái còn Widgets hiện thời tiết/tin tức. Bạn không cần cài thêm phần mềm, Windows có sẵn đủ nút chỉnh, và mọi thay đổi đều bật lại được trong 10 giây.",
+        "Mở đúng chỗ cài đặt: bấm chuột phải vào một khoảng trống trên thanh tác vụ > chọn Taskbar settings. Cách khác: bấm Win + I mở Settings > Personalization > Taskbar. Bạn sẽ thấy các mục Taskbar items, System tray icons, Other system tray icons và Taskbar behaviors.",
+        "Đưa Start về góc trái như Windows 10: trong trang Taskbar, bấm mở rộng mục Taskbar behaviors > ở dòng Taskbar alignment, đổi Center thành Left. Nút Start, Search và các ứng dụng ghim sẽ dồn hết về góc trái ngay lập tức, còn đồng hồ và biểu tượng Wi-Fi/pin vẫn ở góc phải.",
+        "Thu gọn ô tìm kiếm: mở rộng mục Taskbar items > ở dòng Search, bấm menu thả xuống và chọn Search icon only (chỉ còn biểu tượng kính lúp) hoặc Hide (ẩn hẳn). Ẩn đi không mất tính năng: bạn vẫn bấm Win + S để tìm file/ứng dụng, hoặc bấm nút Start rồi gõ tên luôn.",
+        "Tắt các nút không dùng: vẫn trong Taskbar items, gạt Task view sang Off nếu bạn không dùng màn hình ảo, gạt Widgets sang Off nếu không xem thời tiết/tin tức ở góc trái. Muốn mở lại Widgets lúc nào, bấm Win + W; muốn xem các cửa sổ đang mở, bấm Win + Tab.",
+        "Ghim đúng ứng dụng hay dùng, bỏ ứng dụng thừa: mở ứng dụng cần ghim, bấm chuột phải vào biểu tượng của nó trên thanh tác vụ > Pin to taskbar. Ứng dụng không dùng nữa thì chuột phải > Unpin from taskbar. Kéo thả biểu tượng để sắp xếp lại thứ tự, nên chỉ ghim khoảng 5–8 ứng dụng dùng hằng ngày như trình duyệt, Zalo, Word, Excel, File Explorer.",
+        "Cho thanh tác vụ tự ẩn để màn hình rộng hơn: mở rộng Taskbar behaviors > tích vào ô Automatically hide the taskbar. Thanh sẽ trượt xuống ẩn đi, bạn đưa chuột xuống sát mép dưới màn hình là nó hiện lại. Mẹo này hợp với laptop màn hình 13–14 inch khi đọc tài liệu, xem video; nếu thấy khó bấm, bỏ tích ô này là thanh hiện cố định như cũ.",
+        "Test lại trong 1 phút: bấm nút Start ở góc trái mở menu, bấm Win + S gõ thử tên một ứng dụng, đưa chuột xuống mép dưới xem thanh tác vụ có hiện lại không, rồi mở 2–3 ứng dụng kiểm tra biểu tượng có dễ bấm hơn trước không. Chưa ưng chỗ nào, quay lại Settings > Personalization > Taskbar chỉnh tiếp, không cần khởi động lại máy.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/topic/0657a50f-0cc7-dbfd-ae6b-05020b195b07"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop windows 11",
+        "thanh tac vu",
+        "taskbar",
+        "can trai taskbar",
+        "an widgets",
+        "tu an taskbar",
+        "taskbar settings"
+      ],
+      "title": "Laptop Windows 11: thanh tác vụ (taskbar) chật, biểu tượng nằm giữa khó bấm — căn trái, ẩn Search/Widgets và cho tự ẩn trong 3 phút",
+      "id": 208,
+      "img": "assets/laptop-tuy-chinh-thanh-tac-vu.jpg"
     }
   ],
   "subs": {
