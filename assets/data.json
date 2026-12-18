@@ -6485,6 +6485,38 @@
       "title": "Laptop Windows 11: thanh tác vụ (taskbar) chật, biểu tượng nằm giữa khó bấm — căn trái, ẩn Search/Widgets và cho tự ẩn trong 3 phút",
       "id": 208,
       "img": "assets/laptop-tuy-chinh-thanh-tac-vu.jpg"
+    },
+    {
+      "cat": "pc",
+      "catLabel": "PC",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "PC Windows 11: chuyển Word, Excel, trang web sang PDF để gửi đi không bị lệch chữ — dùng Save As PDF và Microsoft Print to PDF có sẵn",
+      "excerpt": "Gửi file Word sang máy khác hay bị lệch font, nhảy trang. Bạn chỉ cần lưu thành PDF ngay trong Word/Excel, hoặc bấm Ctrl + P rồi chọn Microsoft Print to PDF cho trang web và mọi ứng dụng khác — không cần cài thêm phần mềm.",
+      "tags": [
+        "chuyen sang pdf",
+        "save as pdf",
+        "microsoft print to pdf",
+        "word sang pdf",
+        "excel sang pdf",
+        "in ra pdf",
+        "pc windows 11"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết lúc nên dùng: bạn gửi hồ sơ, báo giá, hợp đồng cho người khác mà sợ máy bên kia thiếu font làm chữ nhảy dòng, bảng Excel bị tràn trang, hoặc nơi nhận yêu cầu đúng file PDF. File PDF giữ nguyên bố cục như lúc bạn nhìn thấy, mở trên điện thoại hay máy tính đều giống nhau.",
+        "Cách 1 — Word lưu thẳng thành PDF (giữ chữ chọn được, có mục lục): mở file Word, bấm File > Save a Copy (hoặc Save As nếu file chưa từng lưu), bấm Browse để chọn thư mục lưu, ở ô chọn định dạng phía dưới tên file chọn PDF (*.pdf), rồi bấm Save. Muốn chỉ xuất vài trang, bấm More Options > Options > mục Page range chọn khoảng trang, ví dụ trang 1–3, rồi bấm OK > Save.",
+        "Cách 1 với Excel: bấm File > Save As hoặc Save a copy, ở ô Save as type chọn PDF (*.pdf). Trước khi bấm Save, bạn kiểm tra vùng in: vào Page Layout > Print Area > Set Print Area để chỉ xuất đúng vùng bảng cần gửi, tránh xuất cả sheet trắng. Chọn Standard (publishing online and printing) nếu cần in rõ nét, chọn Minimum size nếu muốn file nhẹ để gửi qua Zalo/email.",
+        "Cách 2 — Microsoft Print to PDF cho mọi ứng dụng (trang web, ảnh, phần mềm bất kỳ): mở nội dung cần chuyển, bấm Ctrl + P. Ở mục Printer/Máy in, chọn Microsoft Print to PDF thay vì máy in thật. Kiểm tra khổ giấy A4, hướng dọc/ngang (Portrait/Landscape) và số trang ở phần xem trước, rồi bấm Print. Windows sẽ hỏi nơi lưu: chọn thư mục, đặt tên file không dấu, ví dụ bao-gia-thang-12.pdf, rồi bấm Save.",
+        "Chuyển trang web thành PDF gọn gàng: mở trang trong Chrome hoặc Edge, bấm Ctrl + P, ở mục Destination/Máy in chọn Save as PDF (Chrome) hoặc Microsoft Print to PDF (Edge). Mở More settings/Cài đặt khác, bỏ tích Headers and footers nếu không muốn hiện ngày giờ và địa chỉ trang ở đầu/cuối trang, tích Background graphics nếu muốn giữ màu nền của trang, rồi bấm Save/Print.",
+        "Nếu không thấy Microsoft Print to PDF trong danh sách máy in: nhấn Win + I > Bluetooth & devices > Printers & scanners, xem có dòng Microsoft Print to PDF chưa. Nếu chưa có, bấm Add device, chờ máy quét xong rồi chọn Add manually > Add a local printer or network printer with manual settings > Use an existing port chọn FILE: (Print to File) > Next, ở cột Manufacturer chọn Microsoft, cột Printers chọn Microsoft Print to PDF > Next > Finish.",
+        "Test lại ngay sau khi chuyển: mở file PDF vừa tạo, lướt hết các trang kiểm tra 3 điểm — chữ tiếng Việt có dấu có bị mất hoặc thành ô vuông không, bảng có bị cắt mất cột cuối không, số trang có đủ như bản gốc không. Thử bôi đen một đoạn chữ trong PDF: bôi được nghĩa là PDF còn chữ thật (tốt cho việc tìm kiếm, copy), không bôi được nghĩa là nội dung đã thành ảnh, thường do bạn in từ ảnh chụp màn hình.",
+        "Lưu ý dung lượng và bảo mật: file PDF từ Word/Excel thường chỉ vài trăm KB đến vài MB, gửi Zalo/email thoải mái; nếu file trên 20 MB, nguyên nhân thường là ảnh trong file quá lớn — bạn nén ảnh trong Word bằng cách bấm vào ảnh > Picture Format > Compress Pictures > chọn 150 ppi rồi xuất lại. PDF không khóa sửa tuyệt đối: người nhận vẫn có thể mở bằng Word để sửa, nên đừng coi PDF là cách chống sửa nội dung.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/topic/d85416c5-7d77-4fd6-a216-6f4bf7c7c110"
+      ],
+      "note": "Bạn chỉ cần mang ra tiệm khi Word/Excel báo lỗi không lưu được bất kỳ file nào, Windows không cho thêm máy in Microsoft Print to PDF dù đã làm đúng các bước, hoặc máy tự tắt khi xuất file — lúc đó có thể lỗi hệ thống hoặc ổ đĩa cần kiểm tra thêm. Chỉ chuyển sang PDF thì không làm thay đổi file gốc, bạn cứ giữ cả hai bản .docx và .pdf để sau này sửa tiếp.",
+      "id": 209,
+      "img": "assets/pc-chuyen-file-sang-pdf.jpg"
     }
   ],
   "subs": {
