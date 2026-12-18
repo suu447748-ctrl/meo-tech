@@ -6517,6 +6517,32 @@
       "note": "Bạn chỉ cần mang ra tiệm khi Word/Excel báo lỗi không lưu được bất kỳ file nào, Windows không cho thêm máy in Microsoft Print to PDF dù đã làm đúng các bước, hoặc máy tự tắt khi xuất file — lúc đó có thể lỗi hệ thống hoặc ổ đĩa cần kiểm tra thêm. Chỉ chuyển sang PDF thì không làm thay đổi file gốc, bạn cứ giữ cả hai bản .docx và .pdf để sau này sửa tiếp.",
       "id": 209,
       "img": "assets/pc-chuyen-file-sang-pdf.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn vuốt nhầm mất thông báo tin nhắn, giao hàng hay ngân hàng rồi không biết app nào vừa báo? Bật Lịch sử thông báo trong Cài đặt, từ đó thông báo đã xóa trong 24 giờ vẫn xem lại được, bấm vào là mở đúng ứng dụng.",
+      "mins": 3,
+      "note": "Khi nào cần nhờ người rành hỗ trợ hoặc mang ra tiệm: bạn đã bật Sử dụng lịch sử thông báo mà danh sách vẫn trống sau khi có thông báo mới đến và bạn đã vuốt xóa thử, hoặc máy không hiện dòng Lịch sử thông báo ở bất kỳ đâu dù đã cập nhật phần mềm trong Cài đặt > Cập nhật phần mềm. Trước khi mang đi, bạn khởi động lại máy một lần và test lại bằng một thông báo mới. Lưu ý: tên menu có thể khác nhau đôi chút tùy hãng máy và phiên bản Android. Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/android/answer/9079661?visit_id=639326249202824768-711102638&rd=1",
+      "steps": [
+        "Nhận biết lúc cần dùng: bạn nghe máy kêu một tiếng, vuốt thanh thông báo xuống rồi lỡ tay vuốt ngang hoặc bấm Xóa tất cả (Clear all), thông báo biến mất mà chưa kịp đọc là của ứng dụng nào. Android có sẵn mục Lịch sử thông báo (Notification history) lưu lại thông báo bạn đã xóa và thông báo đã tạm hoãn (snooze) trong 24 giờ gần nhất, không cần cài thêm ứng dụng. Lưu ý quan trọng: phải bật tính năng này TRƯỚC thì máy mới bắt đầu lưu, thông báo đã mất trước khi bật sẽ không lấy lại được.",
+        "Bước 1 — Bật Lịch sử thông báo: mở ứng dụng Cài đặt, bấm Thông báo, rồi bấm Lịch sử thông báo. Gạt công tắc Sử dụng lịch sử thông báo (Use notification history) sang Bật. Nếu máy bạn không thấy dòng Lịch sử thông báo ngay trong Thông báo, vào tiếp Cài đặt nâng cao (Advanced settings) ở cuối trang Thông báo rồi tìm dòng Lịch sử thông báo trong đó — máy Samsung thường để ở vị trí này.",
+        "Bước 2 — Xem lại thông báo đã xóa, cách nhanh nhất: vuốt từ cạnh trên màn hình xuống để mở thanh thông báo, cuộn xuống cuối danh sách rồi bấm nút Lịch sử (biểu tượng đồng hồ kèm mũi tên vòng). Danh sách hiện ra gồm 2 phần: Vừa xóa gần đây (Recently dismissed) ở trên và 24 giờ qua (Last 24 hours) ở dưới, mỗi dòng ghi tên ứng dụng, nội dung thông báo và thời gian nhận.",
+        "Bước 3 — Xem lại qua Cài đặt và mở đúng ứng dụng: nếu thanh thông báo đang trống nên không thấy nút Lịch sử, bạn vào Cài đặt > Thông báo > Lịch sử thông báo để xem cùng danh sách đó. Bấm vào một thông báo trong danh sách, máy sẽ mở đúng ứng dụng đã gửi thông báo đó, ví dụ bấm thông báo giao hàng là mở app giao hàng, khỏi phải đoán rồi mở từng app để tìm.",
+        "Bước 4 — Quản lý thông báo ngay trong lịch sử: nhấn giữ một thông báo ở phần Vừa xóa gần đây, hoặc bấm vào thông báo ở phần 24 giờ qua, máy hiện tùy chọn tắt thông báo của ứng dụng đó. Cách này tiện khi bạn phát hiện một ứng dụng gửi thông báo rác liên tục: tắt luôn tại đây thay vì vào Cài đặt > Ứng dụng rồi tìm tên ứng dụng trong danh sách dài.",
+        "Test lại cho chắc: tự gửi cho mình một tin nhắn từ máy khác hoặc chờ một thông báo bất kỳ, vuốt ngang để xóa nó khỏi thanh thông báo, rồi vuốt thanh thông báo xuống, cuộn xuống cuối, bấm Lịch sử — thấy đúng thông báo vừa xóa nằm ở phần Vừa xóa gần đây là tính năng đã chạy. Ba điều cần nhớ: lịch sử chỉ giữ 24 giờ, quá 24 giờ là tự mất; một số ứng dụng ẩn nội dung nhạy cảm nên trong lịch sử có thể chỉ hiện tên ứng dụng mà không hiện đủ chữ; Google cho biết một số máy không có tính năng này, vào Cài đặt > Thông báo mà không thấy dòng Lịch sử thông báo ở cả trang chính lẫn Cài đặt nâng cao thì máy bạn thuộc nhóm đó."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "lich su thong bao android",
+        "notification history",
+        "xem lai thong bao da xoa",
+        "thong bao bi vuot mat"
+      ],
+      "title": "Điện thoại Android: lỡ tay vuốt mất thông báo quan trọng — bật Lịch sử thông báo để xem lại trong 24 giờ",
+      "id": 210,
+      "img": "assets/dien-thoai-lich-su-thong-bao.jpg"
     }
   ],
   "subs": {
