@@ -6579,6 +6579,40 @@
       "title": "Laptop Windows 11: cắt ghép video bằng Clipchamp có sẵn — bỏ đoạn thừa, thêm chữ, xuất 1080p khỏi cài thêm phần mềm",
       "id": 211,
       "img": "assets/laptop-clipchamp-cat-ghep-video.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Bạn hay gõ tay cột trạng thái trong Excel nên lúc ghi \"Hoàn thành\", lúc ghi \"Xong\", lọc dữ liệu rất khó. Tạo danh sách thả xuống bằng Data Validation, mỗi ô chỉ cần bấm mũi tên rồi chọn, dữ liệu đều và đúng một kiểu.",
+      "mins": 4,
+      "note": "Đây là tính năng có sẵn của Excel, bạn tự làm trong vài phút, không cần mang máy ra tiệm. Chỉ cần nhờ người hỗ trợ khi file Excel bị khóa mật khẩu bảo vệ sheet mà bạn không có mật khẩu, hoặc file bị lỗi không mở được — khi đó hãy giữ nguyên file gốc, đừng cố sửa bằng phần mềm lạ trên mạng vì dễ mất dữ liệu.",
+      "steps": [
+        "Nhận biết nhu cầu: bạn có một cột phải nhập đi nhập lại vài giá trị cố định, ví dụ cột Trạng thái chỉ có 3 giá trị Chưa làm, Đang làm, Hoàn thành, hoặc cột Thanh toán chỉ có Đã trả, Chưa trả. Nếu gõ tay, chỉ cần một lần gõ lệch dấu hoặc thừa khoảng trắng là khi lọc (Filter) Excel sẽ tách thành nhóm riêng. Danh sách thả xuống bắt mọi ô chọn đúng một trong các giá trị bạn định sẵn.",
+        "Bước 1 — Tạo danh sách nguồn ở một sheet riêng: bấm dấu + ở cuối thanh sheet để thêm sheet mới, đặt tên là DanhMuc. Trong sheet DanhMuc, gõ tiêu đề Trạng thái ở ô A1, rồi gõ lần lượt Chưa làm ở A2, Đang làm ở A3, Hoàn thành ở A4. Đừng để ô trống ở giữa danh sách. Nếu danh sách dài (ví dụ 10–20 mục), bạn bấm vào một ô trong vùng A1:A4 rồi nhấn Ctrl + T để chuyển thành bảng (Table), tick My table has headers rồi bấm OK — sau này thêm hoặc xóa mục trong bảng thì danh sách thả xuống tự cập nhật theo.",
+        "Bước 2 — Chọn vùng ô cần có mũi tên chọn: quay lại sheet chính, kéo chuột chọn cả cột trạng thái cần nhập, ví dụ chọn từ D2 đến D100 (chừa hàng 1 làm tiêu đề). Chọn sẵn nhiều ô một lần thì bạn khỏi phải làm lại cho từng dòng khi bảng dài thêm.",
+        "Bước 3 — Mở Data Validation: trên thanh ribbon, bấm thẻ Data, trong nhóm Data Tools bấm nút Data Validation. Nếu nút này bị mờ không bấm được, thường là do sheet đang bị khóa bảo vệ (Protect Sheet) hoặc file đang ở chế độ chia sẻ cũ — bạn vào thẻ Review > Unprotect Sheet để mở khóa trước (cần mật khẩu nếu người tạo file có đặt).",
+        "Bước 4 — Đặt kiểu List và chỉ nguồn: trong hộp thoại Data Validation, ở thẻ Settings, mục Allow chọn List. Bấm vào ô Source, rồi chuyển sang sheet DanhMuc và kéo chọn vùng A2:A4 (chỉ chọn các mục, không chọn ô tiêu đề A1, nếu không chữ Trạng thái sẽ thành một lựa chọn trong danh sách). Ô Source sẽ hiện dạng =DanhMuc!$A$2:$A$4. Cách nhanh cho danh sách ngắn không bao giờ thay đổi: gõ thẳng vào Source là Chưa làm,Đang làm,Hoàn thành — các mục cách nhau bằng dấu phẩy, không thêm khoảng trắng sau dấu phẩy.",
+        "Bước 5 — Bật mũi tên và cho phép để trống: vẫn ở thẻ Settings, tick In-cell dropdown để mũi tên nhỏ hiện cạnh ô khi bạn bấm vào ô đó. Tick thêm Ignore blank nếu bạn muốn cho phép để trống ô chưa nhập. Chưa bấm OK vội, chuyển sang thẻ Error Alert: tick Show error alert after invalid data is entered, mục Style chọn Stop nếu muốn cấm hẳn việc gõ giá trị ngoài danh sách, hoặc chọn Warning nếu chỉ muốn nhắc mà vẫn cho nhập. Bạn có thể gõ Title là Chỉ chọn trong danh sách và Error message là Hãy bấm mũi tên để chọn Chưa làm, Đang làm hoặc Hoàn thành. Xong bấm OK.",
+        "Bước 6 — Test lại ngay: bấm vào ô D2, mũi tên nhỏ hiện ở cạnh phải ô, bấm vào mũi tên và chọn Đang làm. Thử gõ tay một chữ sai, ví dụ gõ Xong rồi nhấn Enter — nếu bạn đã chọn Style là Stop, Excel sẽ chặn và hiện thông báo lỗi, đó là đúng. Kéo thử xuống ô D50, D100 xem mũi tên vẫn xuất hiện. Cuối cùng nhấn Ctrl + S để lưu file.",
+        "Khi cần thêm hoặc bớt lựa chọn sau này: nếu nguồn là bảng (Table) ở sheet DanhMuc, bạn chỉ cần gõ thêm mục mới ngay dưới mục cuối của bảng, danh sách thả xuống tự có thêm mục đó. Nếu nguồn là vùng cố định A2:A4, bạn phải mở lại Data > Data Validation và sửa vùng Source thành A2:A5. Muốn xóa hẳn danh sách thả xuống ở một vùng ô: chọn vùng đó, vào Data > Data Validation, bấm nút Clear All ở góc dưới trái hộp thoại rồi bấm OK.",
+        "Lưu ý nhỏ: độ rộng của danh sách thả xuống bằng độ rộng của ô, nên nếu chữ bị cắt, bạn kéo rộng cột D ra, ví dụ rộng khoảng 16–18 ký tự là vừa cho chữ Hoàn thành. Muốn người khác không sửa được sheet DanhMuc, bạn chuột phải vào tên sheet DanhMuc > Hide để ẩn sheet đi, danh sách thả xuống vẫn hoạt động bình thường.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/Excel/get-started/create-a-drop-down-list"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "excel",
+        "danh sach tha xuong",
+        "drop down list",
+        "data validation",
+        "chon trang thai",
+        "nhap lieu excel",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Excel tạo danh sách thả xuống chọn trạng thái — bấm chọn Chưa làm, Đang làm, Hoàn thành, khỏi gõ tay sai chính tả",
+      "id": 212,
+      "img": "assets/pc-excel-danh-sach-tha-xuong.jpg"
     }
   ],
   "subs": {
