@@ -6613,6 +6613,36 @@
       "title": "PC: Excel tạo danh sách thả xuống chọn trạng thái — bấm chọn Chưa làm, Đang làm, Hoàn thành, khỏi gõ tay sai chính tả",
       "id": 212,
       "img": "assets/pc-excel-danh-sach-tha-xuong.jpg"
+    },
+    {
+      "cat": "accessory",
+      "catLabel": "Phụ kiện",
+      "sub": "Chuột & Bàn phím",
+      "brand": "Chung",
+      "title": "Chuột bấm 1 lần thành 2 lần: phân biệt lỗi cài đặt và hỏng nút bấm",
+      "excerpt": "Chuột chỉ bấm 1 lần mà máy nhận 2 lần có thể do tốc độ double-click đang quá chậm, nhưng cũng có thể do nút bấm/switch đã mòn. Bạn kiểm tra theo thứ tự dưới đây để biết nên chỉnh cài đặt hay thay chuột.",
+      "tags": [
+        "chuot",
+        "double click",
+        "bam 1 lan thanh 2 lan",
+        "nut bam chuot",
+        "switch chuot",
+        "windows 11"
+      ],
+      "mins": 6,
+      "steps": [
+        "Test để ghi lại hiện tượng trước: mở File Explorer, bấm chuột trái đúng 1 lần lên 1 file để chọn file đó, lặp lại 20 lần với các file khác nhau và đếm số lần file tự mở như bị bấm đúp. Sau đó bấm chuột phải 10 lần để mở menu và kéo giữ chuột trái để bôi đen một đoạn chữ; nếu chỉ nút trái bị nhân đôi hoặc đang kéo mà tự nhả, khả năng cao lỗi nằm ở nút/switch trái, không phải cài đặt.",
+        "Kiểm tra cài đặt tốc độ double-click: nhấn Windows + I để mở Settings, vào Bluetooth & devices > Mouse, cuộn xuống mục Related settings rồi bấm Additional mouse settings. Trong cửa sổ Mouse Properties, chọn thẻ Buttons, ở mục Double-click speed bạn kéo thanh Speed thêm 1-2 nấc về phía Fast để rút ngắn khoảng chờ giữa 2 lần bấm, bấm Apply rồi bấm đúp vào biểu tượng thư mục bên cạnh thanh trượt để test; vừa ý thì bấm OK.",
+        "Hiểu đúng kết quả bước trên: nếu hai lần bấm cách nhau khá lâu trước đây bị máy gộp thành double-click và sau khi kéo về Fast thì hết, nguyên nhân là cài đặt. Nếu bạn chỉ bấm đúng 1 lần, không bấm lần hai mà file vẫn tự mở, hoặc kéo về Fast rồi vẫn bị, đừng kéo tiếp tới mức tối đa vì lúc đó bạn bấm đúp thật sẽ khó nhận; hãy chuyển sang test phần cứng ở các bước sau.",
+        "Đổi điểm kết nối: chuột có dây hoặc dùng đầu thu USB thì rút ra, cắm thẳng vào cổng USB khác trên máy, tránh hub USB và tránh cổng trước thùng máy nếu đang dùng cổng đó; chuột không dây thì đưa đầu thu lại gần chuột hơn, bỏ vật kim loại che chắn ở giữa. Chuột Bluetooth thì vào Settings > Bluetooth & devices, tắt Bluetooth 10 giây rồi bật lại, hoặc xóa chuột khỏi danh sách thiết bị rồi ghép nối lại từ đầu.",
+        "Kiểm tra nguồn điện của chuột không dây: thay pin mới đúng loại ghi trong khoang pin, hoặc sạc đầy pin nếu chuột dùng pin sạc, rồi gạt công tắc nguồn dưới đáy chuột sang Off, chờ 10 giây và gạt lại On. Pin yếu có thể làm chuột phản hồi chập chờn, nên bạn test lại 20 lần bấm đơn như bước 1 sau khi thay pin/sạc đầy mới kết luận.",
+        "Vệ sinh an toàn quanh nút bấm: tắt chuột, rút đầu thu USB hoặc tháo pin trước; dùng khăn khô mềm lau quanh khe nút trái/phải và thổi khí nén theo các luồng ngắn vào khe nút để đẩy bụi ra. Không xịt nước, cồn hay dung dịch vệ sinh trực tiếp vào khe nút, không nhỏ dầu vào switch và không tự tháo vỏ chuột nếu còn bảo hành.",
+        "Cắm chuột sang máy tính khác và test lại 20 lần bấm đơn, đồng thời cắm một chuột khác vào máy của bạn để đối chiếu. Nếu chuột của bạn sang máy khác vẫn bấm 1 thành 2 còn chuột khác trên máy bạn bình thường, lỗi thuộc về chính con chuột; nếu cả chuột khác cũng bị trên máy bạn, bạn quay lại kiểm tra cài đặt Double-click speed và phần mềm đi kèm chuột nếu có.",
+        "Khi nào nên sửa hoặc thay: nếu đã chỉnh cài đặt, đổi cổng, thay pin/sạc đầy, vệ sinh mà chuột vẫn nhân đôi trên cả máy khác, nhất là kèm hiện tượng kéo thả tự nhả, thì switch dưới nút bấm nhiều khả năng đã mòn. Chuột còn bảo hành thì bạn mang đi bảo hành; chuột giá trị cao có thể mang ra tiệm thay switch, còn chuột phổ thông thường thay chuột mới sẽ gọn và chắc chắn hơn."
+      ],
+      "note": "Lưu ý: kéo thanh Double-click speed về phía Slow sẽ cho phép khoảng chờ dài hơn giữa 2 lần bấm, nên chỉ dùng khi bạn bấm đúp thật mà máy không nhận. Hướng dẫn chính thức của Microsoft về cài đặt chuột và tốc độ double-click: https://support.microsoft.com/en-us/help/14206",
+      "id": 213,
+      "img": "assets/chuot-double-click.jpg"
     }
   ],
   "subs": {
