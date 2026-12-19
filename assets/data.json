@@ -6822,6 +6822,36 @@
       "note": "Nguồn chính thức Lenovo (kiểm tra mở được ngày 19/12/2026): tài liệu Conservation mode — https://download.lenovo.com/pccbbs/pubs/ip5_pro/html_en/en/intro_battery_mode_conservation.html (pin giữ 75%–80%, muốn sạc đầy thì chuyển Normal/Rapid charge); hướng dẫn Legion trên Lenovo Support — https://support.lenovo.com/us/en/documentation/SG10118/intro_operation_mode_legion (đổi chế độ sạc trong Lenovo Vantage/Lenovo PC Manager); lưu ý không phải mọi model hỗ trợ — https://support.lenovo.com/lu/en/solutions/ht513315-lenovo-vantage-conservation-mode-missing-from-the-toolbar-windows . Tên menu có thể khác nhẹ theo phiên bản Vantage và model.",
       "id": 219,
       "img": "assets/laptop-lenovo-gioi-han-sac.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Đánh giá & So sánh",
+      "brand": "Nhiều hãng",
+      "title": "So sánh Lenovo IdeaPad Slim 3 14IWC11 và ASUS Vivobook 14 X1404VA: chọn RAM 16GB hay SSD 512GB?",
+      "excerpt": "Hai laptop 14 inch chính hãng tại Việt Nam, giá kiểm tra 19/12/2026 tại CellphoneS: ASUS Vivobook 14 X1404VA-EB2372W 16.490.000đ (RAM 16GB, SSD 256GB) và Lenovo IdeaPad Slim 3 14IWC11 83RQ002PVN 17.990.000đ (RAM 8GB, SSD 512GB, màn WUXGA 400 nits).",
+      "tags": [
+        "so sanh laptop",
+        "lenovo ideapad slim 3",
+        "asus vivobook 14",
+        "laptop 14 inch",
+        "laptop van phong",
+        "gia laptop viet nam"
+      ],
+      "mins": 5,
+      "steps": [
+        "Hai mẫu bạn đang cân nhắc cùng là laptop 14 inch chính hãng cho học tập/văn phòng, giá kiểm tra ngày 19/12/2026 tại CellphoneS: ASUS Vivobook 14 X1404VA-EB2372W màu Bạc giá 16.490.000đ và Lenovo IdeaPad Slim 3 14IWC11 83RQ002PVN màu Xám giá 17.990.000đ, chênh nhau 1.500.000đ. Cả hai đều bảo hành chính hãng 24 tháng, pin và bộ sạc 12 tháng theo trang bán.",
+        "Về chip: ASUS dùng Intel Core 3 100U (6 lõi/8 luồng, tối đa 4,7GHz, 10MB Cache), Lenovo dùng Intel Core 5 320 (6 lõi/6 luồng, tối đa 4,6GHz, 6MB Intel Smart Cache). Cả hai đều dùng đồ họa tích hợp Intel Graphics, hợp Word/Excel/PowerPoint, họp online, duyệt web và chỉnh ảnh nhẹ; bạn không nên kỳ vọng chơi game nặng hay dựng video chuyên nghiệp trên hai máy này.",
+        "Điểm mạnh rõ nhất của ASUS là RAM 16GB DDR4-3200 ngay từ đầu, gấp đôi Lenovo (8GB DDR5-5600). Nếu bạn hay mở nhiều tab trình duyệt cùng Excel, Zalo, Teams/Zoom và nhiều file văn phòng, 16GB cho cảm giác đa nhiệm thoáng hơn và đỡ phải nâng cấp sớm.",
+        "Điểm mạnh của Lenovo là SSD 512GB M.2 PCIe 4.0, gấp đôi ASUS (256GB). Nếu bạn lưu nhiều tài liệu, ảnh, video học tập/công việc ngay trên máy và ít dùng ổ cứng ngoài hay lưu trữ đám mây, 512GB đỡ chật hơn hẳn sau 1–2 năm.",
+        "Màn hình nghiêng về Lenovo: 14 inch WUXGA 1920×1200 (tỷ lệ 16:10, thấy nhiều dòng văn bản/bảng tính hơn), độ sáng 400 nits, chống chói. ASUS là 14 inch Full HD 1920×1080, 250 nits, chống chói — đủ dùng trong nhà/văn phòng, nhưng ra nơi sáng mạnh sẽ tối hơn Lenovo rõ rệt. Cả hai đều phủ màu 45% NTSC nên không phải lựa chọn cho đồ họa cần màu chuẩn.",
+        "Pin và cổng: Lenovo pin 50Wh, có 2 USB-A, 1 USB-C hỗ trợ sạc Power Delivery 45–65W và xuất hình DisplayPort 1.2, HDMI 1.4, đầu đọc thẻ SD. ASUS pin 42Wh, nặng 1,40kg, dày 1,79cm, có USB-C, 2 USB-A 3.2, 1 USB-A 2.0, HDMI 1.4 và cảm biến vân tay. Lenovo lợi hơn về pin theo dung lượng và sạc qua USB-C; ASUS lợi hơn nếu bạn thích đăng nhập vân tay.",
+        "Khả năng nâng cấp: Lenovo có 1 khe RAM SO-DIMM DDR5-5600, tối đa 32GB, nên bạn có thể nâng từ 8GB lên 16GB sau này (thay thanh RAM). ASUS dùng RAM SO-DIMM DDR4 có thể thay/nâng cấp và khe M.2 2280 PCIe 4.0 để thay SSD lớn hơn. Tức là điểm yếu của mỗi máy đều sửa được, nhưng đều tốn thêm tiền và công tháo máy.",
+        "Kết luận theo nhu cầu: bạn chọn ASUS Vivobook 14 X1404VA-EB2372W nếu ưu tiên giá thấp hơn 1.500.000đ và đa nhiệm mượt ngay, chấp nhận SSD 256GB và màn hình 250 nits. Bạn chọn Lenovo IdeaPad Slim 3 14IWC11 83RQ002PVN nếu ưu tiên màn hình sáng, cao hơn (16:10), SSD 512GB, pin 50Wh và sạc USB-C, chấp nhận RAM 8GB lúc đầu. Bài này không dùng điểm benchmark tự chế; nhận định dựa trên thông số và giá bán lẻ Việt Nam nêu trên."
+      ],
+      "note": "Giá và thông số kiểm tra ngày 19/12/2026 tại CellphoneS Việt Nam (giá có thể thay đổi theo thời điểm/khuyến mãi): ASUS Vivobook 14 X1404VA-EB2372W 16.490.000đ — https://cellphones.com.vn/laptop-asus-vivobook-14-x1404va-eb2372w.html ; Lenovo IdeaPad Slim 3 14IWC11 83RQ002PVN 17.990.000đ — https://cellphones.com.vn/laptop-lenovo-ideapad-slim-3-14iwc11-83rq002pvn.html?region_id=3759024 . Bạn nên kiểm tra lại giá và hàng tại chi nhánh trước khi mua.",
+      "id": 220,
+      "img": "assets/laptop-danh-gia-so-sanh.jpg"
     }
   ],
   "subs": {
