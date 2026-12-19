@@ -6791,6 +6791,37 @@
       "note": "Nguồn: Shopee Blog Việt Nam, bài Baseus 15 năm đồng hành — Super Brand Day 17.12–20.12 tại Shopee (https://shopee.vn/blog/baseus-15-nam-dong-hanh/), kiểm tra còn mở được ngày 19/12/2026. Ưu đãi, voucher và quà tặng áp dụng theo điều kiện của chương trình và có thể hết sớm; giá bán từng sản phẩm bạn xem trực tiếp trên gian hàng chính hãng khi mua.",
       "id": 218,
       "img": "assets/su-kien-sale-cong-nghe.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Theo hãng",
+      "brand": "Lenovo",
+      "title": "Laptop Lenovo cắm sạc cả ngày: bật Conservation Mode giữ pin 75–80% trong Lenovo Vantage",
+      "excerpt": "Bạn hay để laptop Lenovo cắm sạc cố định ở bàn? Bật Conservation Mode trong Lenovo Vantage để pin chỉ giữ khoảng 75–80% thay vì đầy 100% liên tục, đỡ chai pin về lâu dài.",
+      "tags": [
+        "lenovo",
+        "conservation mode",
+        "lenovo vantage",
+        "gioi han sac",
+        "pin laptop",
+        "chai pin"
+      ],
+      "mins": 4,
+      "steps": [
+        "Conservation Mode là chế độ sạc của Lenovo dành cho máy thường xuyên cắm điện: pin không sạc đầy mà được giữ trong khoảng 75%–80%, theo tài liệu chính thức của Lenovo. Bạn chỉ nên bật khi máy chủ yếu dùng tại bàn, cắm sạc nhiều giờ mỗi ngày.",
+        "Cắm sạc cho máy, bấm nút Start trên Windows, gõ Lenovo Vantage rồi mở ứng dụng. Nếu máy dùng Lenovo PC Manager thay cho Vantage (tùy model/khu vực), bạn mở ứng dụng đó; một số dòng Legion cũng đổi chế độ sạc trong Lenovo Vantage hoặc Lenovo PC Manager.",
+        "Trong Lenovo Vantage, bạn vào Device (Thiết bị) hoặc Device Settings, rồi chọn Power (Nguồn). Ở các bản Vantage mới, bạn cũng có thể bấm dấu ba chấm cạnh mục Battery và chọn Battery settings để vào thẳng phần pin.",
+        "Cuộn xuống mục Battery settings / Battery charging mode (chế độ sạc pin). Bạn chọn Conservation mode, hoặc gạt công tắc Conservation Mode sang On nếu giao diện hiển thị dạng công tắc.",
+        "Nếu máy ThinkPad không hiện Conservation Mode mà hiện Battery Charge Threshold, bạn bật ngưỡng sạc và đặt Stop charging at là 80% (có thể đặt mức bắt đầu sạc lại khoảng 75% nếu giao diện cho chọn). Đây là cách giới hạn tương đương trên ThinkPad, không phải lỗi thiếu tính năng.",
+        "Kiểm tra kết quả: để máy cắm sạc và dùng như bình thường, bấm biểu tượng pin ở góc phải thanh tác vụ. Mức pin phải dừng và quanh quẩn trong khoảng 75%–80%, không leo lên 100%; Windows có thể báo đang cắm điện nhưng không sạc thêm, đó là dấu hiệu chế độ đang hoạt động đúng.",
+        "Nếu pin đang trên 80% lúc mới bật, máy sẽ không tự xả xuống ngay; bạn cứ dùng máy, pin giảm dần về khoảng 75%–80% rồi giữ ở đó. Nếu pin dưới 75%, máy sạc lên tới khoảng 80% rồi dừng.",
+        "Khi sắp mang máy đi làm/đi học và cần pin đầy, bạn vào lại Lenovo Vantage > Device/Device Settings > Power > Battery settings và chuyển chế độ sạc sang Normal hoặc Rapid charge (tắt Conservation Mode), rồi cắm sạc chờ pin lên 100% trước khi rút.",
+        "Nếu không thấy mục Conservation Mode: cập nhật Lenovo Vantage trong Microsoft Store, chạy Windows Update (kể cả mục cập nhật tùy chọn/driver) rồi mở lại Vantage. Lenovo lưu ý không phải mọi model đều hỗ trợ Conservation Mode, nên nếu vẫn không có, bạn kiểm tra sách hướng dẫn của đúng model máy mình thay vì cài phần mềm lạ."
+      ],
+      "note": "Nguồn chính thức Lenovo (kiểm tra mở được ngày 19/12/2026): tài liệu Conservation mode — https://download.lenovo.com/pccbbs/pubs/ip5_pro/html_en/en/intro_battery_mode_conservation.html (pin giữ 75%–80%, muốn sạc đầy thì chuyển Normal/Rapid charge); hướng dẫn Legion trên Lenovo Support — https://support.lenovo.com/us/en/documentation/SG10118/intro_operation_mode_legion (đổi chế độ sạc trong Lenovo Vantage/Lenovo PC Manager); lưu ý không phải mọi model hỗ trợ — https://support.lenovo.com/lu/en/solutions/ht513315-lenovo-vantage-conservation-mode-missing-from-the-toolbar-windows . Tên menu có thể khác nhẹ theo phiên bản Vantage và model.",
+      "id": 219,
+      "img": "assets/laptop-lenovo-gioi-han-sac.jpg"
     }
   ],
   "subs": {
