@@ -6733,6 +6733,35 @@
       "title": "Checklist kiểm tra điện thoại cũ tại chỗ trước khi mua: mua hay bỏ qua",
       "id": 216,
       "img": "assets/kiem-tra-dien-thoai-cu.jpg"
+    },
+    {
+      "cat": "hot",
+      "catLabel": "Tin HOT",
+      "sub": "Rò rỉ / Tin đồn",
+      "brand": "Samsung",
+      "title": "Rò rỉ Galaxy S27 Ultra: cụm camera nhô 4,56mm, điểm dày nhất 12,53mm (chưa xác nhận)",
+      "excerpt": "Bản dựng CAD do nguồn tin Ice Universe chia sẻ ngày 16/12/2026 cho thấy Galaxy S27 Ultra có thân máy 7,97mm nhưng cụm camera nhô tổng 4,56mm. Đây là thông tin rò rỉ, Samsung chưa xác nhận chính thức, bạn nên đọc kỹ phần phân biệt dữ kiện và suy đoán dưới đây.",
+      "tags": [
+        "galaxy s27 ultra",
+        "ro ri",
+        "tin don",
+        "samsung",
+        "cum camera",
+        "ice universe"
+      ],
+      "mins": 5,
+      "steps": [
+        "Dữ kiện rò rỉ gốc: ngày 16/12/2026, nguồn tin Ice Universe đăng trên X một bản dựng CAD ghi kích thước Galaxy S27 Ultra. Gadgets 360 đăng lại ngày 17/12/2026 và CellphoneS (Sforum) đăng ngày 17/12, cập nhật 18/12/2026, cả hai cùng dẫn về bản dựng này — tức là nhiều bài nhưng chỉ một nguồn gốc, chưa phải xác nhận độc lập từ Samsung.",
+        "Số đo cụ thể trong bản dựng: thân máy dày 7,97mm; đảo camera nhô 2,36mm khỏi mặt lưng; vòng quanh ống kính nhô thêm 2,20mm; cộng lại cụm camera nhô tổng 4,56mm và điểm dày nhất của máy là 12,53mm. Mỗi vòng kính lớn có đường kính 17,20mm, phần chân đảo camera khoảng 71,556 x 44,000mm.",
+        "So sánh trong cùng tin rò rỉ: bản Galaxy S27 Pro được cho là có đảo camera 2,26mm, vòng kính 2,00mm, tổng độ nhô 4,26mm và điểm dày nhất 12,23mm — tức Ultra nhô hơn Pro khoảng 0,30mm. Lưu ý đây là so sánh giữa hai bản dựng rò rỉ với nhau, không phải số đo máy thật.",
+        "Phần suy đoán, chưa có trong bản dựng: các bài viết kèm theo còn nhắc màn hình 6,9 inch, chip Snapdragon 8 Elite Extreme Gen 6, RAM tối đa 16GB, camera chính 200MP, góc siêu rộng 50MP, tele tiềm vọng 50MP zoom 5x, pin 5.700mAh và sạc 60W. Bạn hãy coi đây là tin đồn cấu hình đi kèm, mức chắc chắn thấp hơn số đo CAD và hoàn toàn chưa được Samsung công bố.",
+        "Thời điểm ra mắt cũng chỉ là dự kiến: các nguồn trên đều nói dòng Galaxy S27 dự kiến trình làng cuối tháng 1 hoặc đầu tháng 2/2027. Samsung chưa gửi thư mời, chưa công bố tên máy, giá bán hay ngày mở bán tại Việt Nam, nên bạn đừng đặt cọc hay bán máy cũ chỉ dựa vào tin này.",
+        "Cách bạn tự kiểm chứng khi thấy tin rò rỉ tương tự: bấm vào bài gốc để xem ngày đăng và nguồn đầu tiên (ở đây là bài đăng X của Ice Universe ngày 16/12/2026), đối chiếu ít nhất 2 trang tin xem số liệu có khớp nhau không, và cảnh giác nếu một trang ghi số khác hẳn mà không dẫn nguồn — đó thường là tin cũ đăng lại hoặc ảnh dựng AI.",
+        "Kết luận cho bạn: điểm đáng chú ý nhất của tin này là cụm camera dạng đảo lớn nhô cao 4,56mm, khiến máy dày tới 12,53mm tại điểm cao nhất nếu bản dựng đúng. Nhưng toàn bộ vẫn là rò rỉ chưa xác nhận; thông số chính thức chỉ chắc chắn khi Samsung công bố tại sự kiện ra mắt đầu năm 2027."
+      ],
+      "note": "Nguồn: Gadgets 360 ngày 17/12/2026 (https://www.gadgets360.com/mobiles/news/samsung-galaxy-s27-ultra-camera-bump-dimensions-leak-12476144?from=gha) và CellphoneS Sforum đăng 17/12, cập nhật 18/12/2026 (https://cellphones.com.vn/sforum/ro-ri-kich-thuoc-camera-galaxy-s27-ultra), cùng dẫn bản dựng CAD của Ice Universe đăng trên X ngày 16/12/2026. Cảnh báo: đây là tin rò rỉ, Samsung chưa xác nhận chính thức tên máy, kích thước, cấu hình, giá và ngày ra mắt; số liệu có thể thay đổi ở bản thương mại.",
+      "id": 217,
+      "img": "assets/tin-ro-ri-cong-nghe.jpg"
     }
   ],
   "subs": {
