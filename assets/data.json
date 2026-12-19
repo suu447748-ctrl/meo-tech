@@ -6914,6 +6914,35 @@
       "note": "Nguồn chính thức Microsoft (đã kiểm tra mở được ngày 19/12/2026): https://learn.microsoft.com/da-dk/windows/powertoys/awake và giới thiệu của Microsoft https://www.microsoft.com/en-us/windows/learning-center/how-to-keep-your-computer-awake-with-powertoys-awake . Tên mục trong PowerToys có thể hơi khác tùy phiên bản, nhưng các chế độ Keep awake indefinitely / Keep awake for a time interval / Keep awake until expiration và công tắc Keep screen on là theo tài liệu Microsoft.",
       "id": 222,
       "img": "assets/pc-powertoys-awake.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn nhớ ra việc cần nhắn lúc nửa đêm nhưng ngại làm phiền, hoặc sợ sáng mai quên chúc mừng sinh nhật? Google Tin nhắn có sẵn tính năng lên lịch gửi: soạn tin, nhấn giữ nút Gửi, chọn ngày giờ, máy tự gửi đúng hẹn.",
+      "mins": 3,
+      "note": "Khi nào cần nhờ người rành hỗ trợ hoặc mang ra tiệm: bạn nhấn giữ nút Gửi mà không hiện bảng chọn thời gian dù đã cập nhật Google Tin nhắn trên CH Play và khởi động lại máy, hoặc tin hẹn giờ liên tục không đi dù máy có mạng và không bật chế độ máy bay. Trước khi mang đi, bạn kiểm tra máy có đang dùng Google Tin nhắn làm ứng dụng nhắn tin mặc định không, và thử hẹn 1 tin sau 5 phút để xác nhận lỗi. Lưu ý: tên nút có thể khác nhau đôi chút tùy phiên bản ứng dụng. Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/messages/answer/6089066?hl=vi&ref_topic=7502209",
+      "steps": [
+        "Nhận biết lúc nên dùng: bạn soạn sẵn tin nhắn chúc mừng, nhắc việc, báo lịch hẹn nhưng chưa muốn gửi ngay vì đã khuya, hoặc sợ đến giờ lại quên. Tính năng lên lịch gửi có sẵn trong ứng dụng Google Tin nhắn trên máy Android 7.0 trở lên, không cần cài thêm ứng dụng. Lưu ý: đây là ứng dụng nhắn tin SMS/RCS của Google, không phải Zalo hay Messenger.",
+        "Bước 1 — Kiểm tra bạn đang dùng đúng ứng dụng: mở ứng dụng Google Tin nhắn (biểu tượng bong bóng chat màu xanh dương). Nếu máy chưa có, bạn tải miễn phí trên CH Play bằng cách tìm đúng tên \"Google Tin nhắn\". Khi mở lần đầu, nếu máy hỏi đổi ứng dụng nhắn tin mặc định, bạn bấm theo hướng dẫn trên màn hình để đặt Google Tin nhắn làm mặc định thì mới gửi và nhận tin trong ứng dụng này được.",
+        "Bước 2 — Soạn tin nhắn như bình thường: mở cuộc trò chuyện với người cần nhắn, hoặc bấm Bắt đầu trò chuyện rồi nhập tên hay số điện thoại. Gõ nội dung tin nhắn vào ô nhập, nhưng đừng bấm nút Gửi vội — bấm thường là tin đi ngay.",
+        "Bước 3 — Nhấn giữ nút Gửi để mở lịch: chạm và giữ biểu tượng Gửi (mũi tên) khoảng 1 giây. Một bảng chọn thời gian hiện lên với các mốc gợi ý, ví dụ sáng mai. Nếu mốc gợi ý đúng ý bạn, bấm chọn mốc đó rồi bấm biểu tượng Gửi một lần nữa để xác nhận.",
+        "Bước 4 — Tự chọn ngày giờ riêng: trong bảng chọn thời gian, bấm dòng chọn ngày và giờ của riêng bạn. Lịch hiện ra, bạn bấm chọn ngày, sau đó đồng hồ hiện ra, bạn xoay chọn giờ và phút, ví dụ 07:00 sáng mai, rồi bấm Tiếp theo. Cuối cùng bấm biểu tượng Gửi để chốt lịch.",
+        "Bước 5 — Kiểm tra tin đã vào lịch chưa: mở lại cuộc trò chuyện, bạn sẽ thấy dòng thông báo \"Tin nhắn đã lên lịch\" và biểu tượng đồng hồ cạnh tin nhắn chờ gửi. Thấy biểu tượng đồng hồ nghĩa là tin chưa đi, đang chờ đúng giờ. Nếu không thấy, khả năng là bạn đã bấm Gửi thường và tin đã đi ngay rồi.",
+        "Bước 6 — Sửa, gửi ngay hoặc xóa tin đã hẹn: mở cuộc trò chuyện có tin đã lên lịch, bấm biểu tượng đồng hồ (Lên lịch) cạnh tin nhắn. Tại đây bạn chọn Cập nhật tin nhắn để sửa nội dung hoặc đổi giờ, Gửi ngay để gửi liền không chờ nữa, hoặc Xóa tin nhắn để hủy hẳn — tin bị xóa chưa từng được gửi nên người nhận không thấy gì.",
+        "Test lại trước khi dùng cho việc quan trọng: bạn tự hẹn gửi 1 tin nhắn thử cho chính số của mình hoặc người thân sau 5 phút, khóa màn hình chờ. Đúng giờ tin phải tự đi và biểu tượng đồng hồ biến mất. Test thêm 1 tin hẹn xa hơn, ví dụ sáng mai 7 giờ, rồi vào sửa giờ thử 1 lần để chắc chắn bạn biết cách đổi lịch.",
+        "Lưu ý để tin đi đúng giờ: đến giờ hẹn mà máy không có Wi-Fi hay dữ liệu di động, tin sẽ được gửi ngay khi máy kết nối lại, nên bạn đừng tắt máy hay bật chế độ máy bay đúng lúc hẹn. Tin quan trọng bạn nên hẹn sớm hơn giờ cần khoảng 5–10 phút để còn kịp kiểm tra. Kiểm tra lại ngày bạn chọn, tránh nhầm ngày hôm nay với ngày mai khi hẹn vào buổi tối."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "hen gio gui tin nhan",
+        "google tin nhan",
+        "schedule send messages",
+        "len lich gui sms android"
+      ],
+      "title": "Điện thoại Android: hẹn giờ gửi tin nhắn trong Google Tin nhắn — soạn trước buổi tối, máy tự gửi đúng 7 giờ sáng",
+      "id": 223,
+      "img": "assets/dien-thoai-hen-gio-gui-tin-nhan.jpg"
     }
   ],
   "subs": {
