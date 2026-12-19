@@ -6543,6 +6543,42 @@
       "title": "Điện thoại Android: lỡ tay vuốt mất thông báo quan trọng — bật Lịch sử thông báo để xem lại trong 24 giờ",
       "id": 210,
       "img": "assets/dien-thoai-lich-su-thong-bao.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Bạn quay video bằng điện thoại rồi muốn cắt bỏ đoạn đầu thừa, ghép 2–3 đoạn lại, chèn dòng chữ tiêu đề rồi gửi đi: Windows 11 đã có sẵn Clipchamp, làm ngay trên laptop trong vài phút, không cần cài CapCut hay phần mềm nặng.",
+      "mins": 4,
+      "note": "Lưu ý: bài này chỉ dùng ứng dụng Clipchamp có sẵn trên Windows 11, không cần mở máy. Nếu Clipchamp không mở được, báo lỗi liên tục dù đã khởi động lại máy, hoặc laptop xuất video là treo máy, nóng ran và tự tắt, bạn nên mang máy ra tiệm uy tín để kiểm tra ổ cứng, RAM và tản nhiệt thay vì cố xuất đi xuất lại. Hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-us/clipchamp/how-to-edit-a-video-in-clipchamp",
+      "steps": [
+        "Nhận biết nhu cầu: bạn có 1 video dài 2–5 phút, đoạn đầu quay rung hoặc thừa khoảng 10–20 giây, ở giữa có đoạn nói sai muốn bỏ, và bạn muốn ghép thêm 1 đoạn quay khác vào cuối. Đây là việc Clipchamp có sẵn trên Windows 11 làm tốt, không cần cài thêm phần mềm.",
+        "Kiểm tra trước khi làm: chép file video gốc vào laptop và giữ nguyên file gốc, đừng xóa — Clipchamp xử lý ngay trên máy của bạn và đôi khi sẽ yêu cầu liên kết lại (relink) file gốc nếu bạn di chuyển hoặc xóa nó. Kiểm tra ổ đĩa còn trống ít nhất gấp 2–3 lần dung lượng video (ví dụ video 500 MB thì nên còn trống 1,5 GB) để xuất file không bị lỗi giữa chừng.",
+        "Bước 1 — Mở Clipchamp: bấm nút Start, gõ \"Clipchamp\" rồi bấm mở ứng dụng Microsoft Clipchamp. Cách nhanh hơn: mở thư mục chứa video trong File Explorer, chuột phải vào file video > chọn \"Edit with Clipchamp\" — video sẽ được nạp sẵn vào thư viện và dòng thời gian (timeline).",
+        "Bước 2 — Tạo dự án mới: nếu mở từ Start, bấm nút \"Create a new video\" (hoặc nút dấu +) ở trang chủ Clipchamp. Đăng nhập bằng tài khoản Microsoft của bạn nếu ứng dụng yêu cầu.",
+        "Bước 3 — Đưa video vào: bấm nút \"Import media\" trong mục My media rồi chọn các file video, ảnh, nhạc từ máy; hoặc kéo thả thẳng file từ File Explorer vào mục My media. Sau đó kéo video xuống timeline ở dưới, hoặc bấm nút dấu + màu xanh trên video để thêm vào timeline. Muốn ghép nhiều đoạn, kéo các đoạn đặt nối tiếp nhau trên cùng một hàng của timeline theo đúng thứ tự bạn muốn phát.",
+        "Bước 4 — Cắt bỏ đầu/cuối thừa (trim): bấm chọn đoạn video trên timeline cho nó được tô sáng, rồi kéo thanh xanh ở đầu hoặc cuối đoạn vào trong để rút ngắn. Kéo nhầm quá tay thì kéo ngược ra là lấy lại được phần đã cắt, vì file gốc không bị sửa.",
+        "Bước 5 — Cắt bỏ đoạn giữa: đưa vạch trắng (seeker) tới đúng vị trí bắt đầu đoạn muốn bỏ, bấm nút Split (biểu tượng kéo) trên thanh công cụ của timeline, hoặc nhấn phím S. Đưa vạch tới vị trí kết thúc đoạn thừa và bấm Split lần nữa. Bấm chọn đoạn thừa ở giữa rồi bấm nút thùng rác hoặc nhấn phím Delete. Nếu còn khoảng trống giữa 2 đoạn, đưa chuột vào khoảng trống và bấm nút xóa khoảng trống (delete this gap).",
+        "Bước 6 — Thêm chữ tiêu đề: bấm thẻ Text trên thanh công cụ bên trái, chọn một mẫu chữ, kéo thả mẫu đó lên timeline ở hàng phía trên video (hoặc bấm nút +). Bấm vào dòng chữ trong khung xem trước để sửa nội dung, rồi kéo 2 đầu của khối chữ trên timeline để chỉnh thời gian chữ hiện, ví dụ hiện 3–5 giây ở đầu video.",
+        "Bước 7 — Thêm nhạc nền (nếu cần): bấm thẻ Content library > mục Audio để chọn nhạc có sẵn, kéo xuống timeline ở hàng dưới video. Bấm chọn đoạn nhạc, vào thẻ Audio trong bảng thuộc tính (property panel) và kéo thanh trượt âm lượng sang trái để nhạc nhỏ hơn tiếng nói, thường để khoảng 20–30% là vừa.",
+        "Bước 8 — Xem lại và xuất video: bấm nút Play để xem từ đầu tới cuối, kiểm tra chỗ cắt có bị mất tiếng đột ngột không. Xong thì bấm nút Export ở góc trên bên phải, chọn chất lượng 1080p (bản miễn phí xuất được tối đa 1080p; 4K dành cho gói Microsoft 365 Personal/Family hoặc Clipchamp Premium). Đặt tên file rồi chờ thanh tiến trình chạy xong — video 3 phút thường xuất trong khoảng 2–6 phút tùy cấu hình máy. Cắm sạc laptop trong lúc xuất để máy không bị giảm hiệu năng.",
+        "Test lại: mở file video vừa xuất trong thư mục Downloads bằng ứng dụng Media Player, tua tới 3 vị trí: đầu video, chỗ vừa cắt đoạn giữa và cuối video. Kiểm tra hình không bị đứng, tiếng không bị hụt, dòng chữ hiện đúng lúc và đọc rõ. Nếu file xuất ra mờ hơn bản gốc, kiểm tra lại bạn đã chọn 1080p ở bước Export chưa, thay vì 480p hoặc 720p.",
+        "Lưu ý khi làm: dự án Clipchamp được tự động lưu trong lúc bạn làm, đóng ứng dụng rồi mở lại vẫn tiếp tục được chỗ cũ. Đừng đổi tên, di chuyển hoặc xóa file video gốc cho tới khi xuất xong; nếu Clipchamp báo cần relink, bấm vào thông báo đó và chỉ lại đúng thư mục chứa file gốc. Muốn làm video dọc cho TikTok/Reels, đổi tỉ lệ khung hình của dự án sang 9:16 trước khi cắt ghép để chữ không bị cắt mất.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-us/clipchamp/how-to-edit-a-video-in-clipchamp"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "clipchamp",
+        "cat ghep video laptop",
+        "cat video windows 11",
+        "ghep video",
+        "them chu vao video",
+        "xuat video 1080p",
+        "chinh sua video mien phi"
+      ],
+      "title": "Laptop Windows 11: cắt ghép video bằng Clipchamp có sẵn — bỏ đoạn thừa, thêm chữ, xuất 1080p khỏi cài thêm phần mềm",
+      "id": 211,
+      "img": "assets/laptop-clipchamp-cat-ghep-video.jpg"
     }
   ],
   "subs": {
