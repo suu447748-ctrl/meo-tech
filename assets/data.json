@@ -6643,6 +6643,36 @@
       "note": "Lưu ý: kéo thanh Double-click speed về phía Slow sẽ cho phép khoảng chờ dài hơn giữa 2 lần bấm, nên chỉ dùng khi bạn bấm đúp thật mà máy không nhận. Hướng dẫn chính thức của Microsoft về cài đặt chuột và tốc độ double-click: https://support.microsoft.com/en-us/help/14206",
       "id": 213,
       "img": "assets/chuot-double-click.jpg"
+    },
+    {
+      "cat": "accessory",
+      "catLabel": "Phụ kiện",
+      "sub": "Màn hình",
+      "brand": "Chung",
+      "title": "Bật HDR đúng cách trên Windows 11 và chỉnh độ sáng SDR cho đỡ nhạt",
+      "excerpt": "Màn hình có HDR nhưng bật lên thấy màu nhạt thường là do chưa chọn đúng màn hình, chưa bật HDR trên chính màn hình hoặc thanh SDR content brightness chưa hợp. Bạn làm lần lượt các bước dưới đây để bật và test cho đúng.",
+      "tags": [
+        "man hinh",
+        "hdr",
+        "windows 11",
+        "sdr content brightness",
+        "auto hdr",
+        "display"
+      ],
+      "mins": 7,
+      "steps": [
+        "Kiểm tra điều kiện trước: màn hình/TV của bạn phải hỗ trợ HDR (thường ghi HDR10 trong thông số của hãng), bạn dùng cáp đi kèm màn hình hoặc cáp mà hãng màn hình khuyến nghị cho cổng đang cắm, và bật sẵn chế độ HDR trong menu cài đặt trên chính màn hình theo sách hướng dẫn của hãng. Laptop thì cắm sạc khi test, vì nhiều máy tự tắt HDR khi chạy pin để tiết kiệm điện.",
+        "Nếu dùng màn hình ngoài với laptop, nhấn Windows + P và chọn Extend để mở rộng màn hình, không chọn Duplicate; Windows không hỗ trợ HDR khi nhân đôi hình sang màn hình ngoài. Sau đó nhấn Windows + I, vào Settings > System > Display và bấm chọn đúng màn hình hỗ trợ HDR ở dãy số phía trên nếu máy đang nối nhiều màn hình.",
+        "Bật HDR: vẫn ở Settings > System > Display, bạn bấm vào mục HDR rồi bật công tắc HDR (một số bản Windows ghi là Use HDR). Màn hình có thể đen vài giây rồi sáng lại, đó là lúc Windows chuyển chế độ hiển thị; bạn cũng có thể nhấn Windows + Alt + B để bật/tắt HDR nhanh khi cần so sánh.",
+        "Kiểm tra Windows đã nhận đúng chưa: vào Settings > System > Display > HDR, xem phần Display capabilities; các dòng như HDR video streaming hoặc HDR games, apps and more ghi Supported là màn hình được nhận là có HDR, ghi Not supported là chưa đạt điều kiện. Nếu ghi Not supported, bạn kiểm tra lại cáp, đổi sang cổng khác trên màn hình/máy tính và chắc chắn đã chọn đúng màn hình ở bước 2.",
+        "Chỉnh độ sáng nội dung SDR: trong Settings > System > Display > HDR, kéo thanh SDR content brightness (màn hình laptop tích hợp có thể ghi HDR content brightness) từng nấc nhỏ quanh mức mặc định trước, đồng thời mở một cửa sổ nền trắng và một video HDR để so. Desktop/trình duyệt quá tối hoặc xám thì tăng nhẹ, quá chói và mất chi tiết vùng tối thì giảm xuống; chỉnh xong bạn khởi động lại ứng dụng đang mở nếu độ sáng chưa thay đổi.",
+        "Bật Auto HDR nếu máy có: vẫn ở trang HDR, bạn mở rộng mục HDR rồi bật công tắc Auto HDR. Tính năng này nâng màu và độ sáng cho game SDR dùng DirectX 11 hoặc DirectX 12 lên kiểu HDR; bạn vào game test thử, nếu màu bị gắt hoặc sáng bất thường ở một game cụ thể thì tắt Auto HDR và so lại, vì không phải game nào cũng hợp.",
+        "Test bằng nội dung HDR thật: mở một video hoặc game có ghi HDR, xem các vùng rất sáng như mặt trời/đèn và vùng tối như bóng râm có giữ được chi tiết không, rồi nhấn Windows + Alt + B tắt HDR và bật lại để so sánh trực tiếp. Chỉ nhìn desktop Windows thì chưa kết luận được, vì desktop và đa số ứng dụng thường là nội dung SDR.",
+        "Nếu không thấy công tắc HDR hoặc bật lên màu vẫn sai: vào Settings > Windows Update, bấm Check for updates để cập nhật Windows và driver màn hình, thử đổi cổng kết nối hoặc dùng DisplayPort thay HDMI nếu màn hình của bạn hỗ trợ HDR qua DisplayPort. Bạn cũng có thể nhấn Windows + R, gõ dxdiag, bấm OK, chọn Save All Information rồi mở file text vừa lưu và tìm dòng AdvancedColorSupported cùng Monitor Capabilities ghi HDR Supported để xác nhận máy và màn hình có đủ điều kiện HDR10 hay không."
+      ],
+      "note": "Lưu ý: nếu muốn HDR vẫn bật khi laptop chạy pin, bạn vào Settings > System > Display > HDR, mở rộng mục HDR và bỏ chọn ô Turn off HDR when my PC is running on battery, nhưng pin sẽ hao nhanh hơn. Hướng dẫn chính thức của Microsoft: HDR settings in Windows https://support.microsoft.com/en-us/kb/4040263 và Use Auto HDR for better gaming in Windows https://support.microsoft.com/en-au/windows/hardware/display-graphics/use-auto-hdr-for-better-gaming-in-windows",
+      "id": 214,
+      "img": "assets/man-hinh-hdr-windows.jpg"
     }
   ],
   "subs": {
