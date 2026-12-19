@@ -6673,6 +6673,36 @@
       "note": "Lưu ý: nếu muốn HDR vẫn bật khi laptop chạy pin, bạn vào Settings > System > Display > HDR, mở rộng mục HDR và bỏ chọn ô Turn off HDR when my PC is running on battery, nhưng pin sẽ hao nhanh hơn. Hướng dẫn chính thức của Microsoft: HDR settings in Windows https://support.microsoft.com/en-us/kb/4040263 và Use Auto HDR for better gaming in Windows https://support.microsoft.com/en-au/windows/hardware/display-graphics/use-auto-hdr-for-better-gaming-in-windows",
       "id": 214,
       "img": "assets/man-hinh-hdr-windows.jpg"
+    },
+    {
+      "brand": "Google",
+      "cat": "accessory",
+      "catLabel": "Phụ kiện",
+      "excerpt": "Ghép nối đồng hồ Wear OS đúng cách, bật thông báo từng ứng dụng và xử lý khi điện thoại không thấy đồng hồ.",
+      "mins": 5,
+      "note": "Tên nút có thể khác đôi chút theo hãng đồng hồ và phiên bản Wear OS, nhưng thứ tự ghép qua ứng dụng đồng hành, so mã, rồi chọn thông báo từng ứng dụng là như nhau. Hướng dẫn chính thức của Google: https://support.google.com/wearos/answer/6056630?hl=en-GB&ref_topic=6056389",
+      "steps": [
+        "Chuẩn bị trước khi ghép: sạc đồng hồ và điện thoại lên trên 50%, để hai máy cách nhau dưới 1 m, bật Bluetooth và Vị trí trên điện thoại (Cài đặt > Vị trí > Bật), đồng thời kết nối điện thoại vào Wi-Fi ổn định để tải cập nhật và ứng dụng sau khi ghép.",
+        "Cài đúng ứng dụng đồng hành trên điện thoại từ Google Play: đồng hồ Wear OS đời cũ dùng ứng dụng Wear OS by Google, Samsung Galaxy Watch dùng Galaxy Wearable, Google Pixel Watch dùng ứng dụng Pixel Watch. Đừng ghép thẳng trong Cài đặt > Bluetooth, vì ghép qua ứng dụng mới đồng bộ được tài khoản, thông báo và mặt đồng hồ.",
+        "Bật đồng hồ bằng nút nguồn bên hông, chọn Tiếng Việt, đồng ý điều khoản rồi để nguyên màn hình chào/mã QR. Nếu đồng hồ đã từng ghép với điện thoại khác, bạn phải đặt lại trước: vuốt xuống từ mặt đồng hồ > Cài đặt > Hệ thống > Ngắt kết nối và đặt lại (Disconnect and reset) > dấu tích xác nhận; lưu ý bước này xóa ứng dụng và dữ liệu trên đồng hồ.",
+        "Mở ứng dụng đồng hành trên điện thoại, chạm Thiết lập (Set it up) hoặc Thêm đồng hồ mới, cấp quyền Bluetooth, Vị trí và Thông báo khi được hỏi, rồi chạm đúng tên đồng hồ trong danh sách (hoặc quét mã QR trên mặt đồng hồ nếu ứng dụng yêu cầu).",
+        "So mã ghép nối hiện trên điện thoại và đồng hồ: hai mã giống hệt nhau mới chạm Ghép nối (Pair) trên điện thoại; nếu khác nhau, hủy, khởi động lại đồng hồ và làm lại từ đầu. Chờ 2-5 phút, không tắt Bluetooth hay đóng ứng dụng, đến khi ứng dụng hiện Đã kết nối (Connected).",
+        "Đăng nhập cùng tài khoản Google trên điện thoại khi được hỏi, chọn kết nối Wi-Fi cho đồng hồ (Cài đặt trên đồng hồ > Kết nối > Wi-Fi) để đồng hồ tự tải ứng dụng và cập nhật khi xa điện thoại, rồi hoàn tất các màn hình quyền: danh bạ, lịch, sức khỏe và vị trí chỉ bật mục bạn thật sự dùng.",
+        "Bật thông báo từng ứng dụng: mở ứng dụng đồng hành trên điện thoại > Thông báo (Notifications) > Thông báo ứng dụng/Chọn ứng dụng, bật công tắc cho cuộc gọi, tin nhắn, Zalo, Messenger, Gmail và tắt các ứng dụng quảng cáo, game. Sau đó vào Cài đặt điện thoại > Thông báo > Thông báo ứng dụng, kiểm tra chính các ứng dụng đó cũng đang được phép gửi thông báo trên điện thoại, vì điện thoại chặn thì đồng hồ cũng không nhận.",
+        "Kiểm tra ngay tại chỗ: khóa màn hình điện thoại, nhờ người khác gọi hoặc nhắn 1 tin, đồng hồ phải rung và hiện nội dung trong vài giây. Nếu đồng hồ không rung, vuốt xuống trên mặt đồng hồ và tắt Không làm phiền, Chế độ rạp hát (Theater mode) và Chế độ máy bay; đồng thời vào Cài đặt điện thoại > Ứng dụng > ứng dụng đồng hành > Pin, chọn Không hạn chế để máy không tắt ứng dụng chạy nền.",
+        "Khi điện thoại không thấy đồng hồ: đưa hai máy lại gần dưới 1 m, tắt rồi bật lại Bluetooth trên điện thoại, khởi động lại cả đồng hồ, và vào Cài đặt > Thiết bị đã kết nối > Bluetooth để Quên (Forget) đồng hồ cũ nếu có. Nếu vẫn không thấy, kiểm tra đồng hồ chưa bị ghép với điện thoại khác (một đồng hồ chỉ nối 1 điện thoại tại một thời điểm) và đặt lại đồng hồ theo bước 3 rồi ghép lại."
+      ],
+      "sub": "Tablet & Đồng hồ",
+      "tags": [
+        "dong ho wear os",
+        "ket noi dong ho thong minh",
+        "thong bao wear os",
+        "bluetooth",
+        "android"
+      ],
+      "title": "Kết nối đồng hồ Wear OS với điện thoại Android và chọn ứng dụng được báo",
+      "id": 215,
+      "img": "assets/dong-ho-wear-os-ket-noi.jpg"
     }
   ],
   "subs": {
