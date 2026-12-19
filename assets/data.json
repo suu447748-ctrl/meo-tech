@@ -6852,6 +6852,37 @@
       "note": "Giá và thông số kiểm tra ngày 19/12/2026 tại CellphoneS Việt Nam (giá có thể thay đổi theo thời điểm/khuyến mãi): ASUS Vivobook 14 X1404VA-EB2372W 16.490.000đ — https://cellphones.com.vn/laptop-asus-vivobook-14-x1404va-eb2372w.html ; Lenovo IdeaPad Slim 3 14IWC11 83RQ002PVN 17.990.000đ — https://cellphones.com.vn/laptop-lenovo-ideapad-slim-3-14iwc11-83rq002pvn.html?region_id=3759024 . Bạn nên kiểm tra lại giá và hàng tại chi nhánh trước khi mua.",
       "id": 220,
       "img": "assets/laptop-danh-gia-so-sanh.jpg"
+    },
+    {
+      "cat": "pc",
+      "catLabel": "PC",
+      "sub": "Đánh giá",
+      "brand": "Western Digital",
+      "title": "Đánh giá WD Black SN850X 1TB: SSD NVMe PCIe Gen4 đọc 7.300 MB/s, ai nên mua?",
+      "excerpt": "WD Black SN850X 1TB (WDS100T2X0E) là SSD M.2 2280 PCIe Gen4 x4 đọc tuần tự tối đa 7.300 MB/s, ghi 6.300 MB/s, độ bền 600 TBW. Bài này xét thông số hãng, giá Việt Nam kiểm tra ngày 19/12/2026 và nhu cầu hợp hay không hợp.",
+      "tags": [
+        "wd black sn850x",
+        "ssd nvme",
+        "pcie gen4",
+        "danh gia ssd",
+        "o cung 1tb",
+        "m2 2280"
+      ],
+      "mins": 5,
+      "steps": [
+        "Thông số chính thức của hãng: WD Black SN850X 1TB mã WDS100T2X0E (bản không tản nhiệt) dùng chuẩn M.2 2280, giao tiếp PCIe Gen4 x4 NVMe, tốc độ đọc tuần tự tối đa 7.300 MB/s và ghi tuần tự tối đa 6.300 MB/s. Đây là số tối đa theo điều kiện thử của hãng, không phải tốc độ bạn luôn đạt được khi chép mọi loại file.",
+        "Độ bền và bảo hành: hãng công bố 600 TBW (tổng lượng dữ liệu ghi) và bảo hành giới hạn 5 năm. Khi mua tại Việt Nam bạn vẫn cần hỏi rõ nơi bán bảo hành theo tem nhà phân phối nào và thời gian bao lâu, vì điều kiện bảo hành thực tế theo khu vực và nơi bán.",
+        "Giá Việt Nam tham khảo: ngày 19/12/2026, HACOM niêm yết bản 1TB WDS100T2X0E giá mua online 10.290.000 đồng (đã gồm VAT, bảo hành ghi 60 tháng) nhưng tình trạng là 'Order trước – giao sau', không phải sẵn hàng. Giá SSD biến động nhanh, bạn phải kiểm tra lại giá và tình trạng hàng ngay trước khi đặt, đồng thời so với các SSD Gen4 1TB khác cùng thời điểm.",
+        "Điểm mạnh đáng tiền: tốc độ Gen4 thuộc nhóm cao, dung lượng 1TB đủ cho Windows, phần mềm làm việc và một số game lớn đang chơi; 600 TBW thoải mái cho nhu cầu cá nhân thông thường. Ổ hợp với PC gaming, máy dựng video, xử lý ảnh và người hay chép file dung lượng lớn.",
+        "Ai không cần mua: nếu bạn chỉ dùng văn phòng, học online, lướt web và xem phim, một SSD NVMe Gen3 hoặc Gen4 giá thấp hơn đã đủ nhanh, số tiền chênh lệch nên để nâng RAM hoặc dung lượng lưu trữ. Nếu bạn cần chứa nhiều game và dữ liệu, 1TB có thể chật nhanh, hãy cân nhắc dung lượng lớn hơn thay vì chỉ chạy theo tốc độ.",
+        "Kiểm tra khe M.2 trước khi mua: mainboard hoặc laptop của bạn phải có khe M.2 2280 hỗ trợ NVMe PCIe, tốt nhất là PCIe Gen4 x4 để khai thác hết tốc độ. Lắp vào khe Gen3 vẫn dùng được nhờ tương thích ngược nhưng tốc độ sẽ bị giới hạn bởi khe Gen3; khe M.2 chỉ hỗ trợ SATA thì không lắp được ổ này.",
+        "Lưu ý tản nhiệt: mã WDS100T2X0E là bản không kèm tản nhiệt, mỏng và dễ lắp, nhưng khi ghi dữ liệu nặng kéo dài ổ có thể nóng và giảm tốc để tự bảo vệ. Bạn nên dùng tản nhiệt M.2 đi kèm mainboard nếu có, giữ luồng gió trong thùng máy tốt; nếu muốn bản có tản sẵn hãy tìm đúng mã WDS100T2XHE và kiểm tra chiều cao có vừa laptop hoặc khe cắm hay không.",
+        "Trước khi thanh toán, bạn kiểm tra đúng 4 điểm trên hộp và hóa đơn: đúng mã WDS100T2X0E hay WDS100T2XHE, đúng dung lượng 1TB, thời gian bảo hành ghi rõ, và giá cuối cùng sau khuyến mãi. Đừng chỉ nhìn tên SN850X vì cùng dòng có nhiều dung lượng và bản có hoặc không có tản nhiệt.",
+        "Kết luận: SN850X 1TB là lựa chọn mạnh và bền cho PC gaming hoặc làm việc với file lớn nếu máy của bạn có khe PCIe Gen4 x4 và tản nhiệt M.2 tử tế. Với mức giá 10.290.000 đồng kiểm tra ngày 19/12/2026 tại HACOM và tình trạng phải đặt trước, bạn nên so giá thêm vài nơi bán chính hãng khác trước khi quyết định, vì ở mức giá này yếu tố đáng mua phụ thuộc nhiều vào giá thực tế lúc bạn mua."
+      ],
+      "note": "Nguồn: thông số hãng tại SanDisk/Western Digital https://www.sandisk.com/en-se/products/ssd/internal-ssd/wd-black-sn850x-nvme-ssd và giá Việt Nam tại HACOM https://hacom.vn/o-cung-ssd-wd-sn850x-black-1tb-m.2-2280-pcie-gen4-x4 (10.290.000 đồng mua online, đã gồm VAT, bảo hành 60 tháng, tình trạng order trước, kiểm tra ngày 19/12/2026). Giá và tình trạng hàng có thể thay đổi.",
+      "id": 221,
+      "img": "assets/pc-danh-gia-ssd-nvme.jpg"
     }
   ],
   "subs": {
