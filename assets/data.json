@@ -6703,6 +6703,36 @@
       "title": "Kết nối đồng hồ Wear OS với điện thoại Android và chọn ứng dụng được báo",
       "id": 215,
       "img": "assets/dong-ho-wear-os-ket-noi.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Quy trình test máy cũ 15 phút tại chỗ: IMEI, tài khoản khóa, màn hình, camera, loa mic, sạc, pin và bảo hành, kèm ngưỡng quyết định mua hay không mua.",
+      "mins": 6,
+      "note": "Hãy dành ít nhất 15 phút test tại chỗ, mang theo SIM, cáp sạc và tai nghe của bạn, và thỏa thuận thời gian bảo hành của cửa hàng/người bán bằng tin nhắn hoặc giấy ghi rõ IMEI. Tra bảo hành chính thức: Apple https://checkcoverage.apple.com/ và Samsung Việt Nam https://www.samsung.com/vn/support/mobile-devices/warranty-check/",
+      "steps": [
+        "Đối chiếu IMEI trước tiên: mở ứng dụng Điện thoại, bấm *#06#, chụp lại dãy IMEI 15 số (máy 2 SIM có IMEI 1 và IMEI 2). So từng số với tem trên vỏ/hộp và với Cài đặt > Giới thiệu điện thoại (Android) hoặc Cài đặt > Cài đặt chung > Giới thiệu (iPhone). Lệch dù chỉ 1 số, hoặc *#06# không hiện IMEI, là không mua.",
+        "Kiểm tra tài khoản khóa, đây là lỗi không sửa được bằng tiền: yêu cầu người bán đăng xuất iCloud/Tìm iPhone, tài khoản Google và Samsung Account ngay trước mặt bạn, rồi đặt lại máy (iPhone: Cài đặt > Cài đặt chung > Chuyển hoặc đặt lại iPhone > Xóa tất cả nội dung và cài đặt; Android: Cài đặt > Quản lý chung/Hệ thống > Đặt lại > Khôi phục cài đặt gốc). Máy kích hoạt lại vào thẳng màn hình chào, không đòi mật khẩu tài khoản cũ, mới đạt. Người bán từ chối đặt lại hoặc máy còn dính tài khoản là không mua, bất kể giá rẻ thế nào.",
+        "Test Face ID/vân tay bằng chính mặt và ngón tay của bạn: thêm mới 1 khuôn mặt hoặc 1 vân tay, khóa máy và mở lại 5 lần liên tiếp. Cả 5 lần mở nhanh, không báo lỗi linh kiện, mới đạt. Face ID/vân tay không thêm được, báo lỗi hoặc mở chập chờn thường là đã thay màn hình/cụm cảm biến không chính hãng, bạn nên bỏ qua trừ khi người bán trừ giá rõ ràng và bạn chấp nhận.",
+        "Soi màn hình 4 màu: mở ảnh hoặc trang trắng, đen, đỏ, xanh lá toàn màn hình, tăng độ sáng 100%. Tìm điểm chết (chấm đen/trắng đứng yên), ám vàng/ám hồng lệch một góc, lưu ảnh (bóng mờ của thanh trạng thái/bàn phím trên nền trắng) và sọc. Kéo 1 biểu tượng đi khắp màn hình để test cảm ứng không đứt đoạn. Ám nhẹ đều có thể thương lượng giá; điểm chết giữa màn, lưu ảnh rõ, sọc hoặc liệt cảm ứng là không mua.",
+        "Test camera trước và sau: chụp 1 ảnh chữ nhỏ ở khoảng cách 20 cm, 1 ảnh xa, quay video 30 giây và bật đèn flash. Ảnh phải nét, không mờ sương, không đốm đen cố định, lấy nét không kêu rè/rung hình, chuyển ống kính góc rộng/tele (nếu có) không đen màn. Camera mờ, đốm, rung chống rung hoặc flash không sáng là dấu hiệu máy từng rơi/vào nước, nên bỏ qua.",
+        "Test loa, mic và sóng: lắp SIM của bạn, gọi 1 cuộc ít nhất 1 phút, nghe loa trong, bật loa ngoài, che mic rồi bỏ tay để nghe tiếng rõ dần. Mở ghi âm, ghi 10 giây và phát lại. Sóng phải lên, cuộc gọi không rè/mất tiếng, ghi âm rõ. Mất sóng, mic rè, loa rè to khi mở 80-100% âm lượng là không mua, vì lỗi này hay đi kèm hư main.",
+        "Cắm sạc và kiểm tra pin tại chỗ: cắm cáp 10 phút, phần trăm pin phải tăng đều, máy không nóng bất thường ở mặt lưng, cổng sạc không lỏng (lắc nhẹ đầu cáp không mất sạc). iPhone xem Cài đặt > Pin > Tình trạng pin: dung lượng tối đa từ 85% trở lên là dùng thoải mái, 80-84% phải tính tiền thay pin vào giá, dưới 80% hoặc hiện Bảo trì là chỉ mua khi giá đã trừ đủ chi phí thay pin. Android xem Cài đặt > Pin/Chăm sóc thiết bị, để ý pin tụt nhanh hơn 2-3% trong 10 phút test nhẹ là pin đã chai nặng.",
+        "Tra bảo hành/serial bằng trang chính thức, không tin lời nói: iPhone lấy số sê-ri trong Cài đặt > Cài đặt chung > Giới thiệu rồi tra tại https://checkcoverage.apple.com/ ; Samsung lấy IMEI bằng *#06# rồi tra tại https://www.samsung.com/vn/support/mobile-devices/warranty-check/ chọn Sản phẩm di động. Kết quả phải hiện đúng tên máy và ngày hết hạn; không tra ra, sai tên máy hoặc ngày kích hoạt lệch xa lời người bán là điểm trừ lớn, bạn nên dừng giao dịch nếu người bán không giải thích được.",
+        "Chốt quyết định theo ngưỡng rõ ràng: chỉ mua khi IMEI khớp, máy sạch tài khoản sau khi đặt lại, Face ID/vân tay đạt 5/5, màn hình không điểm chết/lưu ảnh, camera-loa-mic-sóng đều đạt và sạc vào ổn định. Một lỗi nhẹ duy nhất (ám màn nhẹ, pin 80-84%, trầy xước) thì thương lượng trừ giá tương ứng chi phí sửa. Từ 2 lỗi trở lên, hoặc bất kỳ lỗi khóa tài khoản, lệch IMEI, mất sóng, liệt cảm ứng nào, là không mua và đi xem máy khác."
+      ],
+      "sub": "Mua bán",
+      "tags": [
+        "kiem tra dien thoai cu",
+        "mua dien thoai cu",
+        "test imei",
+        "icloud",
+        "bao hanh"
+      ],
+      "title": "Checklist kiểm tra điện thoại cũ tại chỗ trước khi mua: mua hay bỏ qua",
+      "id": 216,
+      "img": "assets/kiem-tra-dien-thoai-cu.jpg"
     }
   ],
   "subs": {
