@@ -6883,6 +6883,37 @@
       "note": "Nguồn: thông số hãng tại SanDisk/Western Digital https://www.sandisk.com/en-se/products/ssd/internal-ssd/wd-black-sn850x-nvme-ssd và giá Việt Nam tại HACOM https://hacom.vn/o-cung-ssd-wd-sn850x-black-1tb-m.2-2280-pcie-gen4-x4 (10.290.000 đồng mua online, đã gồm VAT, bảo hành 60 tháng, tình trạng order trước, kiểm tra ngày 19/12/2026). Giá và tình trạng hàng có thể thay đổi.",
       "id": 221,
       "img": "assets/pc-danh-gia-ssd-nvme.jpg"
+    },
+    {
+      "cat": "pc",
+      "catLabel": "PC",
+      "sub": "Mẹo",
+      "brand": "Chung",
+      "title": "Dùng PowerToys Awake giữ PC không ngủ khi tải file, render hoặc họp dài",
+      "excerpt": "PowerToys Awake của Microsoft giữ máy tính Windows thức theo thời gian bạn chọn mà không cần sửa cài đặt nguồn và chế độ ngủ. Bạn có thể giữ thức vô thời hạn, theo số giờ/phút, hoặc đến một mốc giờ cụ thể, rồi tắt khi xong việc.",
+      "tags": [
+        "powertoys awake",
+        "giu pc khong ngu",
+        "windows",
+        "tai file",
+        "render",
+        "meo pc"
+      ],
+      "mins": 4,
+      "steps": [
+        "Cài Microsoft PowerToys từ nguồn chính thức: mở Microsoft Store trên Windows, tìm đúng 'Microsoft PowerToys' rồi bấm Install; hoặc tải bản cài từ trang GitHub chính thức của dự án microsoft/PowerToys. Tránh tải PowerToys từ trang lạ để không dính phần mềm giả mạo.",
+        "Mở PowerToys từ menu Start. Ở cột bên trái, bạn chọn mục Awake. Nếu chưa thấy, hãy cập nhật PowerToys lên bản mới nhất trong Microsoft Store rồi mở lại.",
+        "Bật công tắc Enable Awake. Chỉ bật công tắc này thôi chưa đủ: bạn còn phải chọn chế độ ở mục Mode, vì chế độ mặc định 'Keep using the selected power plan' nghĩa là máy vẫn ngủ theo cài đặt nguồn hiện tại.",
+        "Khi tải file hoặc render và biết trước thời gian, bạn chọn Mode là 'Keep awake for a time interval' rồi đặt thời gian cụ thể, ví dụ 2 giờ 0 phút cho một lần render, hoặc 30 phút cho một lần tải file. Hết thời gian này, Awake tự trở về trạng thái tắt và máy ngủ lại theo cài đặt nguồn bình thường. Lưu ý: đổi số giờ/phút khi đang đếm sẽ đặt lại bộ đếm từ đầu.",
+        "Khi họp dài hoặc việc chưa biết khi nào xong, bạn chọn 'Keep awake indefinitely' để máy thức cho đến khi bạn tự tắt Awake hoặc tự cho máy ngủ. Bạn cũng có thể chọn 'Keep awake until expiration' và đặt mốc ngày giờ cụ thể, ví dụ giữ thức đến 23:00 tối nay.",
+        "Quyết định màn hình có sáng theo hay không: mặc định máy thức nhưng màn hình vẫn có thể tắt theo cài đặt nguồn. Nếu bạn cần nhìn màn hình khi họp hoặc trình chiếu, hãy bật thêm công tắc 'Keep screen on'; nếu chỉ tải file hoặc render qua đêm, để tắt công tắc này để tiết kiệm điện và đỡ hại màn hình.",
+        "Đổi nhanh từ khay hệ thống: bấm chuột phải vào biểu tượng Awake ở góc dưới bên phải màn hình (gần đồng hồ) để chuyển chế độ hoặc chọn thời gian giữ thức tạm thời mà không cần mở cửa sổ PowerToys.",
+        "Tắt khi xong việc: mở PowerToys > Awake, chuyển Mode về 'Keep using the selected power plan' hoặc tắt hẳn công tắc Enable Awake. Awake không sửa cài đặt nguồn của Windows nên khi tắt, máy trở lại hành vi ngủ bình thường, bạn không phải chỉnh lại gì thêm.",
+        "Lưu ý điện và bảo mật: giữ máy thức lâu sẽ tốn điện hơn và máy nóng hơn, nhất là khi render; đừng để chế độ vô thời hạn chạy qua đêm nếu không cần. Awake chỉ hoạt động khi bạn đã đăng nhập; khi bạn khóa máy (Windows + L), màn hình vẫn có thể tắt theo cài đặt nguồn dù máy vẫn thức, nên khi rời máy ở nơi đông người bạn vẫn nên khóa máy như bình thường."
+      ],
+      "note": "Nguồn chính thức Microsoft (đã kiểm tra mở được ngày 19/12/2026): https://learn.microsoft.com/da-dk/windows/powertoys/awake và giới thiệu của Microsoft https://www.microsoft.com/en-us/windows/learning-center/how-to-keep-your-computer-awake-with-powertoys-awake . Tên mục trong PowerToys có thể hơi khác tùy phiên bản, nhưng các chế độ Keep awake indefinitely / Keep awake for a time interval / Keep awake until expiration và công tắc Keep screen on là theo tài liệu Microsoft.",
+      "id": 222,
+      "img": "assets/pc-powertoys-awake.jpg"
     }
   ],
   "subs": {
