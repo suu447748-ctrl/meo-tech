@@ -6975,6 +6975,39 @@
       "title": "Laptop Windows 11: đang họp, làm bài mà máy đòi khởi động lại để cập nhật — tạm dừng Windows Update và đặt giờ hoạt động để máy không tự restart giữa việc",
       "id": 224,
       "img": "assets/laptop-tam-dung-windows-update.jpg"
+    },
+    {
+      "cat": "pc",
+      "catLabel": "PC",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "PC: Excel tự tô đỏ ô điểm dưới 5, tô xanh ô đạt — dùng Conditional Formatting, sửa số là màu tự đổi theo",
+      "excerpt": "Bảng điểm, bảng tồn kho hay bảng doanh số dài hàng trăm dòng, bạn không cần tô màu tay từng ô. Đặt 1 quy tắc Conditional Formatting, Excel tự tô màu theo giá trị và tự đổi màu ngay khi bạn sửa số.",
+      "tags": [
+        "excel",
+        "conditional formatting",
+        "to mau tu dong",
+        "dinh dang co dieu kien",
+        "highlight cells",
+        "bang diem excel",
+        "pc",
+        "phan mem"
+      ],
+      "mins": 4,
+      "steps": [
+        "Nhận biết lúc nên dùng: bạn có một cột số cần nhìn nhanh ô nào tốt, ô nào xấu, ví dụ cột Điểm cần tô đỏ ô dưới 5, cột Tồn kho cần tô đỏ ô còn dưới 10 sản phẩm, hoặc cột Doanh số muốn ô càng lớn màu càng đậm. Tô tay thì sửa số xong lại phải tô lại, rất dễ sót. Conditional Formatting đặt quy tắc một lần, màu tự theo giá trị mãi về sau.",
+        "Bước 1 — Chọn đúng vùng số, không chọn cả cột lẫn tiêu đề: kéo chuột chọn vùng chứa số, ví dụ cột điểm từ D2 đến D100 (hàng 1 là tiêu đề Điểm thì chừa ra). Chọn sẵn tới D100 dù hiện mới có 30 dòng, sau này nhập thêm dòng mới vẫn tự có màu. Lưu ý: nếu bạn chọn cả cột D bằng cách bấm vào chữ D, quy tắc áp lên hơn 1 triệu ô, file sẽ nặng và chậm.",
+        "Bước 2 — Tô đỏ ô dưới một mức (quy tắc dùng nhiều nhất): giữ nguyên vùng đang chọn, vào thẻ Home > nút Conditional Formatting > Highlight Cells Rules > Less Than. Trong hộp thoại hiện ra, ô bên trái gõ mức cần so, ví dụ gõ 5. Ô bên phải chọn sẵn Light Red Fill with Dark Red Text (nền đỏ nhạt, chữ đỏ đậm) hoặc bấm Custom Format để tự chọn màu nền ở thẻ Fill và màu chữ ở thẻ Font. Bấm OK, mọi ô dưới 5 lập tức đỏ lên.",
+        "Bước 3 — Thêm quy tắc tô xanh ô đạt trên cùng vùng: chọn lại vùng D2:D100, vào Home > Conditional Formatting > Highlight Cells Rules > Greater Than or Equal To, gõ 8, ô định dạng chọn Green Fill with Dark Green Text rồi bấm OK. Từ nay ô từ 8 trở lên màu xanh, ô dưới 5 màu đỏ, ô từ 5 đến dưới 8 giữ nguyên không màu. Bạn đặt được nhiều quy tắc chồng nhau trên cùng một vùng, mỗi quy tắc một mức và một màu.",
+        "Bước 4 — Tô theo chữ thay vì số (hợp với cột trạng thái): chọn vùng cột Trạng thái, ví dụ E2:E100, vào Home > Conditional Formatting > Highlight Cells Rules > Text that Contains, gõ chữ Chưa làm rồi chọn nền đỏ nhạt, bấm OK. Làm thêm một quy tắc nữa với chữ Hoàn thành và nền xanh. Cách này đi cặp rất hợp với danh sách thả xuống chọn trạng thái: bạn bấm chọn trạng thái là ô tự đổi màu theo.",
+        "Bước 5 — Muốn nhìn độ lớn nhỏ bằng thanh màu trong ô: chọn vùng số, vào Home > Conditional Formatting > Data Bars rồi chọn một màu thanh, ví dụ thanh xanh dương. Ô số càng lớn thanh càng dài, nhìn một cột là biết ngay dòng nào cao nhất mà không cần đọc từng số. Kéo cột rộng ra khoảng 18–22 ký tự thì thanh hiển thị rõ hơn. Ngoài Data Bars còn có Color Scales (thang màu đậm nhạt theo giá trị) và Icon Sets (mũi tên, đèn giao thông 3 màu) trong cùng menu Conditional Formatting.",
+        "Bước 6 — Test lại ngay: sửa thử một ô điểm từ 4 thành 9 rồi nhấn Enter, ô phải tự mất màu đỏ và chuyển sang xanh ngay lập tức, không cần bấm gì thêm. Sửa ngược lại từ 9 xuống 3, ô phải đỏ lại. Nếu màu không đổi, kiểm tra lại 2 điều: số trong ô có đang bị lưu dạng chữ không (ô căn trái, có tam giác xanh ở góc là dấu hiệu số dạng chữ), và vùng chọn ở Bước 1 có bao gồm ô bạn vừa sửa không.",
+        "Khi cần sửa hoặc xóa quy tắc: chọn một ô bất kỳ trong vùng đã tô, vào Home > Conditional Formatting > Manage Rules. Hộp thoại liệt kê mọi quy tắc đang có, bạn bấm vào quy tắc rồi chọn Edit Rule để đổi mức số hoặc màu, Delete Rule để xóa riêng quy tắc đó. Muốn xóa sạch màu tự động của một vùng: chọn vùng đó rồi vào Home > Conditional Formatting > Clear Rules > Clear Rules from Selected Cells. Xóa quy tắc chỉ mất màu, số liệu trong ô giữ nguyên.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/excel/use-data-bars-color-scales-and-icon-sets-to-highlight-data"
+      ],
+      "note": "Đây là tính năng có sẵn của Excel, bạn tự làm trong vài phút, không cần mang máy ra tiệm. Chỉ cần nhờ người hỗ trợ khi file bị khóa mật khẩu bảo vệ sheet mà bạn không có mật khẩu, hoặc Excel báo lỗi không mở được file — khi đó giữ nguyên file gốc, đừng tải phần mềm sửa file lạ trên mạng vì dễ mất dữ liệu. Mẹo nhỏ: một vùng chỉ nên đặt 2–3 quy tắc màu, đặt quá nhiều màu chồng nhau sẽ khó nhìn hơn cả không tô.",
+      "id": 225,
+      "img": "assets/pc-excel-to-mau-tu-dong.jpg"
     }
   ],
   "subs": {
