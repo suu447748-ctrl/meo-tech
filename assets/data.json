@@ -6943,6 +6943,38 @@
       "title": "Điện thoại Android: hẹn giờ gửi tin nhắn trong Google Tin nhắn — soạn trước buổi tối, máy tự gửi đúng 7 giờ sáng",
       "id": 223,
       "img": "assets/dien-thoai-hen-gio-gui-tin-nhan.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Windows Update tự tải bản cập nhật rồi hẹn khởi động lại đúng lúc bạn đang họp hoặc nộp bài. Bạn chỉ cần tạm dừng cập nhật tối đa 35 ngày, đặt giờ hoạt động (Active hours) và bật thông báo trước khi restart là máy không còn tự khởi động lại bất ngờ.",
+      "mins": 3,
+      "note": "Lưu ý: tạm dừng cập nhật chỉ nên dùng tạm thời khi đi công tác, dùng mạng 4G yếu hoặc đang chạy việc quan trọng — đừng tắt cập nhật vĩnh viễn vì bản cập nhật chứa vá bảo mật. Nếu máy cứ kẹt ở màn hình \"Working on updates\" quá 2 giờ, restart lặp lại nhiều lần không vào được Windows, hoặc báo lỗi cập nhật kèm mã lỗi lạ sau vài lần thử lại, bạn nên mang máy ra tiệm để kiểm tra ổ cứng và hệ thống thay vì tự cài lại Windows khi chưa sao lưu dữ liệu.",
+      "steps": [
+        "Nhận biết: bạn thấy biểu tượng chấm cam ở nút nguồn trong menu Start, hoặc thông báo \"Restart required\" / \"Your device will restart outside of active hours\" ở góc màn hình — nghĩa là Windows đã tải xong bản cập nhật và đang chờ khởi động lại để cài nốt. Đừng bấm Restart now nếu đang dở việc; hãy làm các bước dưới đây trước.",
+        "Bước 1 — Tạm dừng cập nhật khi đang bận dài ngày: bấm Win + I mở Settings > Windows Update. Ở dòng Pause updates, bấm nút Pause for 1 week (hoặc bấm mũi tên xổ xuống bên cạnh rồi chọn Pick a date để chọn ngày cụ thể, tối đa 35 ngày tùy bản Windows). Trong thời gian tạm dừng, máy không tải và không cài bản cập nhật mới.",
+        "Bước 2 — Đặt giờ hoạt động để máy không restart lúc bạn đang dùng: vẫn trong Settings > Windows Update > Advanced options > Active hours. Ở mục Adjust active hours, chọn Manually, rồi đặt Start time và End time bao trọn giờ bạn thường dùng máy, ví dụ 7:00 AM đến 11:00 PM (tối đa 18 giờ). Ngoài khung giờ này Windows mới tự khởi động lại để cài cập nhật.",
+        "Bước 3 — Bật thông báo trước khi restart: trong Settings > Windows Update > Advanced options, bật công tắc Notify me when a restart is required to finish updating. Từ nay máy sắp restart sẽ báo trước cho bạn lưu file, thay vì tự tắt ngang.",
+        "Bước 4 — Nếu máy đã hẹn restart mà giờ đó không tiện: vào Settings > Windows Update, bấm Schedule the restart rồi chọn giờ và ngày khác, ví dụ 2:00 AM khi bạn đã ngủ. Lưu ý cắm sạc cho laptop vào giờ hẹn đó, vì pin yếu máy sẽ hoãn cài và lại hẹn tiếp.",
+        "Bước 5 — Khi rảnh, cập nhật cho xong thay vì tạm dừng mãi: vào Settings > Windows Update, bấm Resume updates (nếu đang tạm dừng) rồi bấm Check for updates. Lưu hết file đang mở, cắm sạc, để máy tải và cài; bản cập nhật thường mất 10–30 phút tùy mạng. Hết hạn tạm dừng (tối đa 35 ngày) Windows cũng tự cài bản mới nhất trước khi cho bạn tạm dừng tiếp.",
+        "Test lại: sau khi đặt Active hours 7:00 AM–11:00 PM, mở lại Settings > Windows Update kiểm tra dòng trạng thái không còn hẹn restart trong khung giờ đó; bấm nút nguồn trong menu Start xem còn chấm cam \"Update and restart\" hay không. Nếu bạn đã bấm Resume updates và cài xong, máy khởi động lại 1 lần rồi vào Windows bình thường là đạt.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/ph/6527"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "windows update",
+        "tam dung cap nhat",
+        "pause updates",
+        "active hours",
+        "gio hoat dong",
+        "may tu khoi dong lai",
+        "windows 11"
+      ],
+      "title": "Laptop Windows 11: đang họp, làm bài mà máy đòi khởi động lại để cập nhật — tạm dừng Windows Update và đặt giờ hoạt động để máy không tự restart giữa việc",
+      "id": 224,
+      "img": "assets/laptop-tam-dung-windows-update.jpg"
     }
   ],
   "subs": {
