@@ -7008,6 +7008,35 @@
       "note": "Đây là tính năng có sẵn của Excel, bạn tự làm trong vài phút, không cần mang máy ra tiệm. Chỉ cần nhờ người hỗ trợ khi file bị khóa mật khẩu bảo vệ sheet mà bạn không có mật khẩu, hoặc Excel báo lỗi không mở được file — khi đó giữ nguyên file gốc, đừng tải phần mềm sửa file lạ trên mạng vì dễ mất dữ liệu. Mẹo nhỏ: một vùng chỉ nên đặt 2–3 quy tắc màu, đặt quá nhiều màu chồng nhau sẽ khó nhìn hơn cả không tô.",
       "id": 225,
       "img": "assets/pc-excel-to-mau-tu-dong.jpg"
+    },
+    {
+      "brand": "Apple",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "iPhone 8 trở lên có sẵn tính năng Chạm vào mặt sau (Back Tap): bạn gõ nhẹ 2–3 lần vào mặt lưng là máy chụp màn hình hoặc mở Trung tâm điều khiển, không cần bấm tổ hợp phím cứng, cài đặt chỉ mất khoảng 1 phút.",
+      "mins": 3,
+      "note": "Khi nào cần mang ra tiệm: bạn dùng iPhone 8 trở lên, đã cập nhật iOS mới nhất, đã gán đúng hành động trong Cài đặt > Trợ năng > Cảm ứng > Chạm vào mặt sau, tháo cả ốp lưng ra gõ thử 10 lần vẫn không ăn lần nào, kèm theo máy có dấu hiệu lạ khác như mặt lưng nứt, máy từng rơi mạnh hoặc vào nước. Trước khi mang đi, bạn khởi động lại máy một lần (bấm giữ phím Nguồn và một phím âm lượng, kéo thanh trượt tắt nguồn, chờ 30 giây rồi bật lại) và test lại để chắc chắn không phải lỗi treo phần mềm tạm thời. Hướng dẫn từng bước chính thức của Apple (đã kiểm tra còn mở được): https://support.apple.com/en-mk/111772",
+      "steps": [
+        "Nhận biết lúc nên dùng: bạn hay chụp màn hình mà bấm tổ hợp phím Nguồn + Tăng âm lượng toàn trượt tay, hoặc phím cứng đã mòn, bấm lúc ăn lúc không. Tính năng Chạm vào mặt sau (Back Tap) có sẵn trên iPhone 8 trở lên, biến mặt lưng máy thành một nút bấm ẩn: chạm 2 lần làm một việc, chạm 3 lần làm việc khác, không cần cài thêm ứng dụng.",
+        "Bước 1 — Kiểm tra máy có hỗ trợ không: bạn vào Cài đặt > Cài đặt chung > Giới thiệu để xem tên máy, cần iPhone 8 trở lên. Sau đó vào Cài đặt > Cài đặt chung > Cập nhật phần mềm, nếu có bản iOS mới bạn bấm Tải về và cài đặt rồi chờ máy khởi động lại xong mới cài tiếp, vì Apple khuyến nghị dùng iOS mới nhất cho tính năng này.",
+        "Bước 2 — Mở đúng chỗ cài đặt: bạn vào Cài đặt > Trợ năng > Cảm ứng, kéo xuống cuối trang rồi bấm Chạm vào mặt sau. Nếu kéo hết trang Cảm ứng mà không thấy dòng Chạm vào mặt sau, máy của bạn hoặc là đời cũ hơn iPhone 8, hoặc iOS chưa cập nhật — bạn quay lại Bước 1 kiểm tra trước.",
+        "Bước 3 — Gán việc cho chạm 2 lần: trong trang Chạm vào mặt sau, bạn bấm Chạm hai lần, danh sách hành động hiện ra, bạn bấm chọn Chụp ảnh màn hình. Dấu tích xuất hiện cạnh dòng đó nghĩa là đã gán xong, bạn không cần bấm nút Lưu nào cả.",
+        "Bước 4 — Gán việc cho chạm 3 lần: bạn bấm nút quay lại ở góc trên bên trái, bấm Chạm ba lần, rồi chọn Trung tâm điều khiển. Hai việc này ít khi kích hoạt nhầm gây hại: chụp thừa một tấm ảnh thì xóa được, mở Trung tâm điều khiển thì vuốt lên là đóng. Bạn tránh gán Khóa màn hình cho chạm 2 lần vì để máy trong túi, va chạm nhẹ cũng có thể làm máy tự khóa giữa lúc đang dùng.",
+        "Bước 5 — Học cách gõ cho đúng nhịp: bạn cầm máy như bình thường, dùng ngón trỏ gõ nhẹ vào giữa mặt lưng 2 nhịp liên tiếp trong khoảng 1 giây, lực gõ như gõ cửa nhẹ, không cần gõ mạnh. Gõ 3 nhịp liên tiếp để mở Trung tâm điều khiển. Gõ quá chậm, cách nhau hơn 1 giây, máy sẽ hiểu là các lần chạm rời và không làm gì cả.",
+        "Test lại trước khi dùng quen tay: bạn mở một trang bất kỳ, gõ 2 lần vào mặt lưng, màn hình phải nháy và hiện ảnh thu nhỏ ở góc dưới bên trái — đó là đã chụp thành công. Bạn thử liên tiếp 5 lần, được ít nhất 4 lần là nhịp gõ đã đúng. Sau đó gõ 3 lần, Trung tâm điều khiển phải trượt xuống. Nếu bạn đang dùng ốp lưng dày hoặc ốp chống sốc, test thêm một lượt khi tháo ốp: tháo ốp mà gõ ăn ngay, đeo ốp lại không ăn, thì thủ phạm là ốp quá dày chứ không phải máy hỏng.",
+        "Lưu ý để dùng lâu dài không khó chịu: nếu máy hay tự chụp màn hình khi bạn đặt xuống bàn hoặc để trong túi, bạn đổi Chạm hai lần sang việc nhẹ hơn như Trung tâm thông báo, và để Chụp ảnh màn hình ở Chạm ba lần cho khó kích hoạt nhầm hơn. Muốn tắt hẳn, bạn vào lại Cài đặt > Trợ năng > Cảm ứng > Chạm vào mặt sau, bấm từng mục Chạm hai lần và Chạm ba lần rồi chọn Không có ở đầu danh sách."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "iphone back tap",
+        "cham vao mat sau iphone",
+        "cham 2 lan chup man hinh",
+        "iphone",
+        "tro nang iphone"
+      ],
+      "title": "iPhone: chạm 2 lần vào mặt lưng để chụp màn hình, chạm 3 lần mở Trung tâm điều khiển bằng Back Tap — khỏi bấm phím cứng",
+      "id": 226,
+      "img": "assets/iphone-back-tap-cham-mat-sau.jpg"
     }
   ],
   "subs": {
