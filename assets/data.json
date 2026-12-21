@@ -7037,6 +7037,37 @@
       "title": "iPhone: chạm 2 lần vào mặt lưng để chụp màn hình, chạm 3 lần mở Trung tâm điều khiển bằng Back Tap — khỏi bấm phím cứng",
       "id": 226,
       "img": "assets/iphone-back-tap-cham-mat-sau.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Bạn hay ghi nhật ký công việc, sổ theo dõi sửa máy hay ghi chú ca trực mà lần nào cũng phải gõ ngày giờ? Chỉ cần gõ .LOG ở dòng đầu tiên của file Notepad, từ đó mỗi lần mở file máy tự chèn ngày giờ hiện tại ở cuối file cho bạn ghi tiếp.",
+      "mins": 3,
+      "note": "Lưu ý: file nhật ký .txt này không tự sao lưu — nếu ổ cứng hỏng hay lỡ xóa file là mất hết, nên thỉnh thoảng bạn copy file sang USB hoặc thư mục Google Drive/OneDrive. Đừng xóa dòng .LOG ở đầu file và đừng đổi đuôi file sang .docx, tính năng tự chèn ngày giờ sẽ không còn hoạt động. Đây là mẹo phần mềm an toàn, không cần mang ra tiệm; chỉ khi Notepad không mở được, máy báo lỗi file hệ thống hoặc ổ đĩa có dấu hiệu hỏng (máy treo, file tự biến mất) bạn mới nên mang máy đi kiểm tra ổ cứng.",
+      "steps": [
+        "Nhận biết cách dùng phù hợp: tính năng này hợp khi bạn ghi nhật ký theo từng lần mở file — ví dụ sổ nhận máy sửa chữa, nhật ký ca trực, ghi lại chỉ số mỗi ngày. Mỗi lần bạn mở file, Notepad tự thêm 1 dòng ngày giờ ở cuối file, ngay trên chỗ con trỏ chờ bạn gõ tiếp; nó không tự chèn giờ sau từng dòng bạn gõ.",
+        "Bước 1 — Tạo file nhật ký: bấm phím Win, gõ Notepad rồi bấm Enter để mở Notepad. Ở dòng đầu tiên, gõ đúng 4 ký tự .LOG (dấu chấm rồi chữ LOG viết hoa, không có khoảng trắng hay chữ nào khác trên dòng đó), rồi bấm Enter để xuống dòng.",
+        "Bước 2 — Lưu file: bấm Ctrl + Shift + S (hoặc menu File > Save As), chọn thư mục dễ tìm như Desktop hoặc Documents, đặt tên file rõ ràng ví dụ nhat-ky-sua-may.txt, giữ nguyên đuôi .txt rồi bấm Save. Sau đó đóng hẳn cửa sổ Notepad (bấm dấu X góc trên bên phải).",
+        "Bước 3 — Test lại: nhấp đúp vào file nhat-ky-sua-may.txt vừa lưu để mở lại. Bạn sẽ thấy ở cuối file xuất hiện 1 dòng ngày giờ hiện tại (ví dụ dạng giờ kèm ngày/tháng/năm theo định dạng vùng của máy) và con trỏ nằm ở dòng trống ngay dưới đó. Gõ nội dung của bạn, bấm Ctrl + S để lưu, đóng file. Lần sau mở lại, máy chèn thêm 1 mốc ngày giờ mới ở dưới cùng — các dòng cũ vẫn giữ nguyên phía trên.",
+        "Bước 4 — Chèn ngày giờ ở bất kỳ vị trí nào (khi cần gấp): trong bất kỳ file Notepad nào, đặt con trỏ vào chỗ muốn chèn rồi bấm phím F5, hoặc bấm menu Edit > Time/Date. Notepad chèn ngay ngày giờ hiện tại tại vị trí con trỏ, dùng được cả trong file không có .LOG.",
+        "Bước 5 — Nếu mở file mà không thấy ngày giờ tự chèn, kiểm tra theo thứ tự: (1) dòng đầu tiên có đúng là .LOG viết hoa, không thừa khoảng trắng, không có dòng trống phía trên không; (2) bạn đã bấm Ctrl + S lưu file trước khi đóng chưa; (3) file đang mở bằng Notepad của Windows chứ không phải ứng dụng ghi chú khác — chuột phải vào file > Open with > Notepad để chắc chắn. Một nguyên nhân nữa trên Windows 11: Notepad có chế độ khôi phục phiên cũ, file mở lại từ phiên cũ có thể không chèn mốc giờ mới; bạn bấm biểu tượng bánh răng (Settings) trong Notepad, ở mục When Notepad starts chọn Start new session and discard unsaved changes, rồi đóng và mở lại file để test — lưu ý chọn mục này thì các tab chưa lưu sẽ bị bỏ khi mở Notepad lần sau, nên hãy lưu hết việc đang dở trước.",
+        "Bước cuối — Link hướng dẫn chính thức của Microsoft về tạo file log bằng Notepad (đã mở thử, còn dùng được): https://support.microsoft.com/en-us/windows/apps/help-in-notepad"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "notepad",
+        "nhat ky tu ghi gio",
+        ".log",
+        "log file notepad",
+        "chen ngay gio f5",
+        "windows 11",
+        "ghi chu cong viec"
+      ],
+      "title": "Laptop Windows 11: tạo nhật ký tự ghi ngày giờ bằng Notepad (.LOG) — mỗi lần mở file, máy tự chèn mốc thời gian, khỏi gõ tay",
+      "id": 227,
+      "img": "assets/laptop-notepad-nhat-ky-tu-ghi-gio.jpg"
     }
   ],
   "subs": {
