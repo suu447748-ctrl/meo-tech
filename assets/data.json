@@ -7068,6 +7068,37 @@
       "title": "Laptop Windows 11: tạo nhật ký tự ghi ngày giờ bằng Notepad (.LOG) — mỗi lần mở file, máy tự chèn mốc thời gian, khỏi gõ tay",
       "id": 227,
       "img": "assets/laptop-notepad-nhat-ky-tu-ghi-gio.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Bạn có bảng bán hàng dài cả nghìn dòng mà cần biết mỗi tháng, mỗi nhân viên bán được bao nhiêu? PivotTable trong Excel tự cộng và gom nhóm giúp bạn trong vài phút, thêm dữ liệu mới chỉ cần bấm Refresh.",
+      "mins": 4,
+      "note": "PivotTable chỉ là tính năng phần mềm, không liên quan phần cứng nên không cần mang máy ra tiệm. Chỉ nên nhờ người rành Excel hoặc kế toán hỗ trợ khi bảng gốc của bạn rối nhiều năm dữ liệu, nhiều sheet chồng chéo, hoặc số tổng đối chiếu mãi không khớp sổ sách — lúc đó cần rà lại dữ liệu gốc chứ không phải lỗi của PivotTable.",
+      "steps": [
+        "Nhận biết lúc nên dùng: bảng dữ liệu của bạn có các cột như Ngày bán, Nhân viên, Sản phẩm, Số tiền, mỗi dòng là 1 đơn hàng, và bạn cần trả lời kiểu \"tháng này ai bán nhiều nhất\", \"sản phẩm nào chạy nhất\". Cộng tay bằng máy tính hay lọc từng người rồi cộng sẽ rất lâu và dễ sót; PivotTable sinh ra đúng để gom nhóm và cộng tổng tự động.",
+        "Bước 1 — Chuẩn bị bảng gốc cho sạch: hàng đầu tiên phải là tiêu đề cột (Ngày, Nhân viên, Sản phẩm, Số tiền), mỗi cột chỉ chứa 1 loại dữ liệu, không để dòng trống hay cột trống chen giữa bảng, không gộp ô (merge) trong vùng dữ liệu. Cột Số tiền phải là số thật: nếu số đang bị lưu dạng chữ, bạn chọn cột đó rồi vào Data > Text to Columns > Finish để Excel chuyển lại thành số.",
+        "Bước 2 — Biến bảng gốc thành Table để sau này thêm dòng không phải sửa vùng dữ liệu: bấm vào 1 ô bất kỳ trong bảng, nhấn Ctrl + T, kiểm tra ô \"My table has headers\" đã được tick, bấm OK. Từ nay bạn cứ thêm đơn hàng mới vào cuối bảng, Table tự mở rộng theo.",
+        "Bước 3 — Tạo PivotTable: vẫn đứng trong bảng, vào thẻ Insert > PivotTable. Trong hộp thoại Create PivotTable, chọn From Table/Range, ở mục Choose where you want the PivotTable to be placed chọn New Worksheet (đặt ở sheet mới cho gọn), bấm OK. Excel mở sheet mới với khung PivotTable trống bên trái và danh sách trường PivotTable Fields bên phải.",
+        "Bước 4 — Kéo thả các trường vào đúng ô: kéo Nhân viên xuống ô Rows (mỗi nhân viên thành 1 dòng), kéo Số tiền xuống ô Values (Excel tự hiện Sum of Số tiền, tức cộng tổng). Muốn xem theo tháng, kéo Ngày xuống ô Columns — Excel tự gom ngày thành Quarters/Months; nếu chưa gom, bạn bấm chuột phải vào 1 ô ngày trong PivotTable > Group > chọn Months (và Years nếu dữ liệu nhiều năm) > OK.",
+        "Bước 5 — Đổi cách tính nếu cần: bấm vào mũi tên ở Sum of Số tiền trong ô Values > Value Field Settings. Ở mục Summarize value field by, chọn Sum để cộng tiền, Count để đếm số đơn, Average để lấy trung bình. Bấm nút Number Format trong cùng hộp thoại để định dạng tiền có dấu phân cách hàng nghìn, rồi OK.",
+        "Bước 6 — Sắp xếp và lọc cho dễ đọc: bấm mũi tên ở ô Row Labels > Sort Largest to Smallest để người bán nhiều nhất lên đầu. Muốn chỉ xem 1 sản phẩm, kéo Sản phẩm lên ô Filters rồi chọn sản phẩm ở ô lọc phía trên bảng. Muốn xem chi tiết các đơn tạo nên 1 con số, bạn bấm đúp vào chính con số đó — Excel tự mở sheet mới liệt kê từng dòng gốc.",
+        "Bước 7 — Test lại và cập nhật khi có dữ liệu mới: cộng thử 3–5 đơn của 1 nhân viên bằng hàm SUMIF ở sheet gốc để đối chiếu với số trong PivotTable. Sau khi thêm đơn hàng mới vào bảng gốc, quay lại sheet PivotTable, bấm chuột phải vào bảng > Refresh (hoặc thẻ PivotTable Analyze > Refresh). PivotTable không tự cập nhật, quên Refresh là số liệu cũ — đây là lỗi hay gặp nhất.",
+        "Lưu ý: đừng sửa trực tiếp số trong PivotTable, muốn sửa thì sửa ở bảng gốc rồi Refresh. Nếu bạn đổi tên cột ở bảng gốc, PivotTable có thể báo lỗi trường dữ liệu — đổi lại tên cũ hoặc tạo lại PivotTable từ đầu. Hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-us/excel/overview-of-pivottables-and-pivotcharts"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "excel",
+        "pivottable",
+        "tong hop doanh thu",
+        "bao cao excel",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Excel tổng hợp doanh thu theo tháng, theo nhân viên bằng PivotTable — bảng dài nghìn dòng rút còn 1 bảng gọn, khỏi cộng tay từng ô",
+      "id": 228,
+      "img": "assets/pc-excel-pivottable-tong-hop.jpg"
     }
   ],
   "subs": {
