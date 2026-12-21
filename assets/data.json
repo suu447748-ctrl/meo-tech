@@ -7099,6 +7099,33 @@
       "title": "PC: Excel tổng hợp doanh thu theo tháng, theo nhân viên bằng PivotTable — bảng dài nghìn dòng rút còn 1 bảng gọn, khỏi cộng tay từng ô",
       "id": 228,
       "img": "assets/pc-excel-pivottable-tong-hop.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn vừa xóa nhầm ảnh gia đình, video kỷ niệm trong Google Photos? Đừng hoảng và đừng cài app khôi phục lạ: ảnh mới xóa vẫn nằm trong Thùng rác tối đa 30 ngày, bạn chạm giữ rồi bấm Khôi phục là ảnh quay lại thư viện, album cũ và thư viện trên máy.",
+      "mins": 3,
+      "note": "Khi nào cần nhờ người rành hỗ trợ hoặc mang ra tiệm: bạn đã kiểm tra cả Thùng rác, Kho lưu trữ và đúng tài khoản Google mà vẫn không thấy ảnh, hoặc Google Photos báo lỗi không khôi phục được dù mục vẫn còn trong Thùng rác và chưa quá 30 ngày. Bạn cần nói rõ với tiệm rằng ảnh đã quá 30 ngày, đã dọn sạch Thùng rác hay đã xóa vĩnh viễn thì khả năng lấy lại rất thấp — không ai cam kết khôi phục được 100%, và bạn nên cảnh giác với app lạ đòi quyền truy cập toàn bộ ảnh hoặc đòi trả tiền trước khi thấy kết quả. Lưu ý: tên mục Bộ sưu tập/Thư viện có thể khác nhau đôi chút tùy phiên bản ứng dụng. Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/photos/answer/9343482?hl=vi&co=GENIE.Platform%3DAndroid",
+      "steps": [
+        "Nhận biết còn cứu được hay không: bạn chỉ khôi phục được khi ảnh, video vẫn còn trong Thùng rác của Google Photos. Theo chính sách hiện tại của Google, mục trong Thùng rác bị xóa vĩnh viễn sau 30 ngày; nếu bạn đã bấm Dọn sạch Thùng rác hoặc xóa vĩnh viễn từng mục trong đó thì Google Photos không khôi phục lại được nữa. Vì vậy việc đầu tiên là dừng xóa thêm và tuyệt đối không bấm Dọn sạch Thùng rác để “dọn máy”.",
+        "Kiểm tra đúng tài khoản trước: mở ứng dụng Google Photos, bấm ảnh đại diện tài khoản ở góc trên bên phải và nhìn kỹ địa chỉ Gmail đang dùng. Nếu nhà bạn dùng 2 tài khoản Google trên cùng máy, ảnh có thể nằm trong Thùng rác của tài khoản còn lại — bạn bấm chuyển sang tài khoản đó rồi mới kiểm tra tiếp, tránh kết luận nhầm là ảnh đã mất hẳn.",
+        "Vào đúng Thùng rác: ở thanh dưới cùng của Google Photos, bạn bấm Bộ sưu tập (Collections) > Thùng rác (Trash). Trên một số máy, mục Bộ sưu tập có thể ghi là Thư viện (Library), nhưng tên Thùng rác vẫn giữ nguyên. Bạn cuộn danh sách theo ngày xóa gần nhất và tìm đúng ảnh, video đã lỡ tay xóa.",
+        "Chọn và khôi phục: bạn chạm và giữ khoảng 1 giây vào ảnh hoặc video muốn lấy lại cho đến khi hiện dấu chọn, sau đó chạm thêm các mục khác nếu muốn khôi phục nhiều mục cùng lúc (ví dụ chọn 10–20 ảnh của cùng một buổi). Xong, bạn bấm nút Khôi phục (Restore) ở dưới cùng màn hình và chờ vài giây để máy xử lý.",
+        "Test lại kết quả: bạn quay về tab Ảnh (Photos) ở dưới cùng, tìm theo đúng ngày chụp cũ của ảnh — ảnh khôi phục nằm lại ở vị trí ngày chụp ban đầu, không nhảy lên đầu danh sách như ảnh mới chụp. Ảnh cũng quay lại album từng chứa nó và ứng dụng thư viện trên điện thoại. Nếu chưa thấy ngay, bạn đóng Google Photos, mở lại và kiểm tra thêm trong album cũ trước khi làm bước khác.",
+        "Nếu không thấy trong Thùng rác, kiểm tra Kho lưu trữ: có trường hợp bạn không xóa mà chỉ lưu trữ nhầm nên ảnh biến mất khỏi thư viện chính. Bạn vào Bộ sưu tập > Kho lưu trữ (Archive), chạm giữ ảnh nếu tìm thấy rồi chọn Hủy lưu trữ (Unarchive) để ảnh hiện lại trong thư viện Google Photos.",
+        "Phòng lần sau trong 2 phút: bạn bấm ảnh đại diện > Cài đặt Photos (Photos settings) > Sao lưu (Backup) và bật Sao lưu để ảnh mới được đưa lên tài khoản Google, đổi máy hay hỏng máy vẫn còn bản trên đám mây. Bạn cũng nên tự test 1 lần cho quen tay: chụp 1 ảnh màn hình bất kỳ, xóa nó, vào Bộ sưu tập > Thùng rác > chạm giữ > Khôi phục, thấy ảnh quay lại là bạn đã nắm chắc thao tác khi cần thật."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "khoi phuc anh da xoa",
+        "google photos thung rac",
+        "restore deleted photos android",
+        "lay lai anh da xoa dien thoai"
+      ],
+      "title": "Điện thoại Android: lỡ tay xóa ảnh, video trong Google Photos — vào Thùng rác khôi phục trong 30 ngày, đừng bấm Dọn sạch",
+      "id": 229,
+      "img": "assets/dien-thoai-khoi-phuc-anh-da-xoa.jpg"
     }
   ],
   "subs": {
