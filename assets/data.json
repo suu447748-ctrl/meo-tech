@@ -7126,6 +7126,41 @@
       "title": "Điện thoại Android: lỡ tay xóa ảnh, video trong Google Photos — vào Thùng rác khôi phục trong 30 ngày, đừng bấm Dọn sạch",
       "id": 229,
       "img": "assets/dien-thoai-khoi-phuc-anh-da-xoa.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop Windows 11: truyền màn hình lên TV không cần dây HDMI bằng Win + K — xem phim, chiếu slide màn hình lớn trong 2 phút",
+      "excerpt": "TV hoặc máy chiếu hỗ trợ Miracast thì bạn chỉ cần bấm Win + K trên laptop, chọn tên TV là hình và tiếng chuyển lên màn hình lớn, khỏi kéo dây HDMI vòng quanh phòng.",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "truyen man hinh len tv",
+        "win k",
+        "cast",
+        "miracast",
+        "wireless display",
+        "chieu khong day",
+        "ket noi tv"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết cách này hợp với máy nào: laptop Windows 11 và TV/máy chiếu hỗ trợ Miracast (thường ghi Screen Mirroring, Wireless Display hoặc Miracast trong phần cài đặt của TV). Nếu TV quá cũ không có Miracast, bạn cắm thêm một bộ thu Miracast vào cổng HDMI của TV rồi mới làm các bước dưới đây.",
+        "Bước 1 — Bật TV và mở chế độ nhận hình: bật TV, bấm nút Source/Input trên remote và chọn đúng nguồn hình của TV; nếu TV có mục Screen Mirroring/Wireless Display trong Cài đặt, hãy mở mục đó lên và để TV chờ kết nối. Đặt laptop cách TV khoảng 3–7 m, càng ít vật cản ở giữa càng đỡ giật hình.",
+        "Bước 2 — Bật Wi-Fi trên laptop: bấm biểu tượng Wi-Fi ở góc phải thanh tác vụ, chắc chắn công tắc Wi-Fi đang bật. Miracast kết nối trực tiếp giữa laptop và TV nên bạn không cần nhập mật khẩu Wi-Fi nhà, nhưng Wi-Fi của laptop bắt buộc phải bật thì máy mới tìm thấy TV.",
+        "Bước 3 — Bấm Win + K để mở Cast: giữ phím Windows rồi bấm phím K, bảng Cast hiện ở cạnh phải màn hình sẽ liệt kê các TV/màn hình không dây ở gần. Bấm vào đúng tên TV của bạn trong danh sách, rồi làm theo dòng chữ hiện trên TV nếu TV hỏi xác nhận — thường là bấm nút OK/Cho phép trên remote trong vòng khoảng 30 giây.",
+        "Bước 4 — Chọn cách hiển thị bằng Win + P: khi đã kết nối, bấm Win + P và chọn Duplicate nếu muốn TV hiện y hệt màn hình laptop (hợp khi xem phim, chiếu slide cho cả nhà xem), chọn Extend nếu muốn TV thành màn hình thứ hai để kéo cửa sổ phim sang TV còn laptop vẫn làm việc khác, chọn Second screen only nếu chỉ muốn xem trên TV và tắt màn hình laptop.",
+        "Bước 5 — Kiểm tra tiếng: mở một đoạn video khoảng 1 phút, tiếng phải phát ra từ loa TV. Nếu hình lên TV mà tiếng vẫn ở laptop, bấm biểu tượng loa ở góc phải thanh tác vụ > bấm mũi tên chọn thiết bị phát > chọn tên TV trong danh sách. Nếu hình bị cắt mất 4 cạnh, vào Win + I > System > Display, chọn màn hình TV (màn hình số 2) rồi chỉnh Display resolution về đúng độ phân giải của TV, thường là 1920 × 1080 với TV Full HD hoặc 3840 × 2160 với TV 4K.",
+        "Test lại cho chắc: chiếu thử 5–10 phút, tua video tới lui vài lần và mở thử một file slide. Hình mượt, tiếng khớp miệng là đạt. Độ trễ khoảng 0,1–0,3 giây là bình thường với Miracast nên cách này hợp xem phim, chiếu ảnh, thuyết trình; chơi game phản xạ nhanh thì vẫn nên cắm dây HDMI.",
+        "Khi TV không hiện trong bảng Cast: tắt rồi bật lại Wi-Fi trên laptop, khởi động lại TV, rồi bấm Win + K tìm lại. Kiểm tra thêm trong Win + I > System > Display > Multiple displays > Connect to a wireless display > Connect. Nếu vẫn không thấy, nhiều khả năng TV hoặc laptop không hỗ trợ Miracast — lúc đó dùng dây HDMI hoặc bộ thu Miracast cắm cổng HDMI là chắc ăn nhất.",
+        "Ngắt kết nối khi xem xong: bấm Win + K > bấm Disconnect dưới tên TV, hoặc bấm Win + P > PC screen only để hình quay về chỉ hiện trên laptop.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã mở thử còn dùng được): https://support.microsoft.com/en-us/windows/hardware/display-graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display"
+      ],
+      "note": "Mang ra tiệm khi nào: nếu laptop không tìm thấy bất kỳ TV nào dù đã thử với 2 TV khác nhau, Wi-Fi của laptop hay tự tắt, hoặc máy báo lỗi driver màn hình/Wi-Fi sau khi cập nhật Windows — lúc đó nên nhờ thợ kiểm tra driver và card Wi-Fi. Còn nếu chỉ một TV cụ thể không kết nối được trong khi TV khác vẫn chiếu bình thường thì lỗi nằm ở TV đó, bạn không cần mang laptop đi sửa. Hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-us/windows/hardware/display-graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display",
+      "id": 230,
+      "img": "assets/laptop-truyen-man-hinh-len-tv.jpg"
     }
   ],
   "subs": {
