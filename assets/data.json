@@ -7161,6 +7161,38 @@
       "note": "Mang ra tiệm khi nào: nếu laptop không tìm thấy bất kỳ TV nào dù đã thử với 2 TV khác nhau, Wi-Fi của laptop hay tự tắt, hoặc máy báo lỗi driver màn hình/Wi-Fi sau khi cập nhật Windows — lúc đó nên nhờ thợ kiểm tra driver và card Wi-Fi. Còn nếu chỉ một TV cụ thể không kết nối được trong khi TV khác vẫn chiếu bình thường thì lỗi nằm ở TV đó, bạn không cần mang laptop đi sửa. Hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-us/windows/hardware/display-graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display",
       "id": 230,
       "img": "assets/laptop-truyen-man-hinh-len-tv.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Bạn có bảng giá vài trăm dòng, mỗi lần bán hàng lại dò tìm tên và giá theo mã sản phẩm rất mất thời gian và dễ nhầm. Hàm XLOOKUP trong Excel tra đúng dòng theo mã, không tìm thấy thì báo rõ \"Không có mã này\" thay vì lỗi #N/A khó hiểu.",
+      "mins": 4,
+      "note": "Bài này chỉ dùng hàm có sẵn của Excel, bạn tự làm tại nhà là đủ, không cần mang máy ra tiệm. Chỉ nên nhờ người rành Excel hoặc mang ra tiệm khi file báo lỗi không mở được, file bị khóa mật khẩu bạn không nhớ, hoặc bảng dữ liệu bị xáo trộn nặng cần khôi phục bản cũ. Trước khi sửa công thức hàng loạt, bạn nên bấm File > Save a Copy lưu 1 bản dự phòng để lỡ tay còn quay lại được.",
+      "steps": [
+        "Nhận biết nhu cầu: bạn có 1 bảng danh mục (ví dụ sheet BangGia gồm cột A là Mã, cột B là Tên sản phẩm, cột C là Đơn giá, dữ liệu từ dòng 2 đến dòng 500) và 1 bảng bán hàng riêng, muốn gõ mã ở cột A là cột B tự hiện tên, cột C tự hiện giá. XLOOKUP làm đúng việc này và tra được cả khi cột cần lấy nằm bên trái cột mã — điều VLOOKUP không làm được.",
+        "Kiểm tra phiên bản trước: XLOOKUP chỉ có từ Excel 2021, Excel 2024 và Microsoft 365; Excel 2016/2019 không có hàm này. Bấm File > Account để xem phiên bản, hoặc gõ thử =XL vào 1 ô trống — nếu danh sách gợi ý hiện XLOOKUP là dùng được.",
+        "Bước 1 — Tra tên sản phẩm: ở sheet bán hàng, giả sử mã bạn gõ ở ô A2. Bấm vào ô B2 rồi gõ công thức: =XLOOKUP(A2,BangGia!$A$2:$A$500,BangGia!$B$2:$B$500,\"Không có mã này\"). Nghĩa là: lấy mã ở A2, tìm trong cột mã A2:A500 của sheet BangGia, tìm thấy thì trả về tên ở cột B cùng dòng, không tìm thấy thì hiện chữ Không có mã này. Dấu $ khóa vùng tra cứu để khi kéo công thức xuống các dòng dưới, vùng tra không bị trôi.",
+        "Bước 2 — Tra đơn giá: bấm ô C2, gõ: =XLOOKUP(A2,BangGia!$A$2:$A$500,BangGia!$C$2:$C$500,0). Lần này cột trả về là cột C (Đơn giá) và nếu không tìm thấy mã thì hiện số 0 để cột thành tiền không bị lỗi. Muốn định dạng tiền, chọn cột C rồi bấm Ctrl + Shift + 1, hoặc Home > Number Format > chọn #,##0.",
+        "Bước 3 — Kéo công thức xuống: chọn 2 ô B2:C2, đưa chuột vào góc dưới bên phải vùng chọn cho hiện dấu + màu đen, rồi nhấp đúp chuột — Excel tự kéo công thức xuống hết các dòng đã có mã ở cột A, thường là 50–200 dòng trong 1 giây. Nếu không tự kéo, bạn kéo tay xuống tới dòng cuối cần dùng.",
+        "Bước 4 — Test lại với 3 trường hợp: gõ 1 mã có thật trong bảng giá (phải ra đúng tên và giá), gõ 1 mã bịa như XYZ999 (cột B phải hiện Không có mã này, cột C hiện 0), và xóa trắng ô mã (cột B hiện Không có mã này là bình thường). Test thêm 1 mã ở cuối bảng giá, ví dụ mã ở dòng 500, để chắc vùng tra A2:A500 đã phủ hết dữ liệu.",
+        "Bước 5 — Khi bảng giá dài thêm: nếu danh mục vượt quá 500 dòng, sửa vùng tra thành $A$2:$A$2000 và $B$2:$B$2000, $C$2:$C$2000 cho cả 2 công thức rồi kéo lại. Cách gọn hơn: chọn bảng giá rồi bấm Ctrl + T để biến thành Table, đặt tên ở Table Design > Table Name là BangGia — sau này thêm dòng mới, vùng tra tự mở rộng theo.",
+        "Xử lý lỗi thường gặp: hiện #N/A nghĩa là bạn chưa ghi phần \"Không có mã này\" ở cuối công thức; hiện #NAME? nghĩa là Excel của bạn quá cũ, chưa có XLOOKUP; tra ra sai giá thường do mã bị trùng trong bảng giá (XLOOKUP lấy dòng trùng đầu tiên) hoặc mã có dấu cách thừa ở cuối — chọn cột mã, bấm Ctrl + H, tìm 1 dấu cách và thay bằng trống để xóa cách thừa. Lưu ý mã dạng số và mã dạng chữ (ví dụ 00123) phải thống nhất 1 kiểu ở cả 2 bảng thì mới tra khớp.",
+        "Hướng dẫn chính thức của Microsoft về hàm XLOOKUP (đã kiểm tra còn mở được): https://support.microsoft.com/Excel/functions/xlookup-function"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "excel",
+        "xlookup",
+        "tra cuu theo ma",
+        "ham tra cuu excel",
+        "bang gia excel",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Excel tra cứu tên, giá theo mã bằng XLOOKUP — gõ mã là ra đúng dòng, khỏi dò bảng giá bằng mắt",
+      "id": 231,
+      "img": "assets/pc-excel-xlookup-tra-cuu.jpg"
     }
   ],
   "subs": {
