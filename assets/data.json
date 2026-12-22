@@ -7193,6 +7193,34 @@
       "title": "PC: Excel tra cứu tên, giá theo mã bằng XLOOKUP — gõ mã là ra đúng dòng, khỏi dò bảng giá bằng mắt",
       "id": 231,
       "img": "assets/pc-excel-xlookup-tra-cuu.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn dùng gói 4G/5G theo tháng mà cứ cuối kỳ lại hết dung lượng hoặc bị trừ tiền ngoài gói? Bạn chỉ cần đặt 2 mốc trong Cài đặt: cảnh báo ở khoảng 80% gói cước để máy nhắc trước, và giới hạn ở khoảng 90–95% để máy tự tắt dữ liệu di động khi chạm trần.",
+      "mins": 3,
+      "note": "Khi nào cần hỏi nhà mạng hoặc mang ra tiệm: bạn đã đặt đúng 2 mốc và đúng ngày chu kỳ nhưng số GB máy báo lệch quá nhiều so với ứng dụng nhà mạng (lệch trên 10–15% gói cước), máy tự tắt dữ liệu di động dù chưa chạm giới hạn, hoặc vào Cài đặt chỉ thấy mục Wi-Fi mà không thấy nhà mạng (trường hợp này bạn kiểm tra lại SIM đã lắp đúng chưa và SIM có còn gói dữ liệu không trước). Lưu ý quan trọng: mốc cảnh báo và giới hạn là do máy tự đo để nhắc bạn, không thay thế số liệu chính thức của nhà mạng, vì vậy bạn luôn chừa 5–10% dự phòng như hướng dẫn ở trên và thỉnh thoảng đối chiếu với ứng dụng nhà mạng. Tên mục có thể khác nhau đôi chút tùy hãng máy và phiên bản Android (một số bước cần Android 8.0 trở lên). Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/pixelphone/answer/2819524?hl=vi&ref_topic=7084201",
+      "steps": [
+        "Nhận biết đúng vấn đề trước: tính năng này hợp nhất khi bạn dùng gói dữ liệu theo tháng, ví dụ gói 30GB/tháng, và bạn muốn máy tự canh thay vì phải nhớ kiểm tra. Có 2 mốc khác nhau bạn cần phân biệt rõ: Cảnh báo dữ liệu chỉ hiện thông báo nhắc bạn, máy vẫn dùng mạng bình thường; Giới hạn dữ liệu thì khi chạm mốc, máy tự tắt dữ liệu di động luôn nên một số tính năng cần mạng sẽ ngừng hoạt động cho đến khi bạn bật lại. Bạn nên đặt cả hai, cảnh báo trước và giới hạn sau.",
+        "Kiểm tra máy đã dùng bao nhiêu: bạn mở Cài đặt > Mạng và Internet > Internet, rồi bấm biểu tượng bánh răng Cài đặt bên cạnh tên nhà mạng của bạn. Ở trên cùng màn hình hiện tổng lượng dữ liệu đã dùng trong chu kỳ; bạn bấm tiếp Mức sử dụng dữ liệu của ứng dụng để xem ứng dụng nào đang ngốn dữ liệu nhất, cuộn xuống dưới biểu đồ là thấy từng ứng dụng kèm số GB cụ thể. Nếu máy bạn dùng 2 SIM, bạn nhớ chọn đúng SIM đang dùng để vào mạng, vì mỗi SIM có mốc cảnh báo và giới hạn riêng.",
+        "Tính 2 con số trước khi đặt, đừng đặt bằng đúng dung lượng gói: số liệu máy đo và số liệu nhà mạng đo có thể lệch nhau một chút, nên bạn chừa lại khoảng 5–10% làm khoảng an toàn. Ví dụ gói 30GB/tháng: bạn đặt cảnh báo ở 24GB (80% gói, máy nhắc khi còn khoảng 6GB để bạn chủ động giảm xem video), và đặt giới hạn ở 28GB (chừa 2GB dự phòng, tránh trường hợp nhà mạng tính đã hết gói trong khi máy vẫn tưởng còn). Gói 10GB/tháng thì tương ứng là cảnh báo 8GB và giới hạn 9–9,5GB.",
+        "Đặt cảnh báo dữ liệu: bạn vào Cài đặt > Mạng và Internet > Internet > bấm bánh răng bên cạnh nhà mạng > Hạn mức và cảnh báo dữ liệu. Nếu thấy mục Đặt cảnh báo dữ liệu, bạn bật nó lên trước, rồi bấm Cảnh báo dữ liệu, nhập số bạn đã tính (ví dụ 24), bấm mũi tên xuống để chọn đơn vị GB thay vì MB, rồi bấm Đặt. Từ nay khi dùng chạm mốc đó, máy sẽ hiện thông báo nhắc bạn. Trên máy Samsung, đường đi hơi khác: Cài đặt > Kết nối > Sử dụng dữ liệu > Chu kỳ thanh toán và cảnh báo dữ liệu, rồi bật Cảnh báo dữ liệu và nhập số tương tự. Nếu không tìm thấy đúng tên mục, bạn bấm thanh tìm kiếm ở trên cùng của Cài đặt và gõ 'cảnh báo dữ liệu'.",
+        "Đặt giới hạn dữ liệu để máy tự tắt 4G/5G khi chạm trần: vẫn ở màn hình Hạn mức và cảnh báo dữ liệu, bạn bật Đặt hạn mức dữ liệu, đọc thông báo hiện ra rồi bấm Ok, sau đó bấm Giới hạn dữ liệu, nhập số đã tính (ví dụ 28), chọn đơn vị GB bằng mũi tên xuống rồi bấm Đặt. Khi dùng chạm mốc này, máy hiện thông báo và tự tắt dữ liệu di động; Wi-Fi vẫn dùng bình thường. Muốn dùng tiếp, bạn quay lại đúng màn hình này và tắt Đặt hạn mức dữ liệu (trên Samsung là tắt Giới hạn dữ liệu trong Chu kỳ thanh toán và cảnh báo dữ liệu).",
+        "Kiểm tra ngày bắt đầu chu kỳ cho khớp gói cước: nếu trong màn hình Hạn mức và cảnh báo dữ liệu (Samsung: Chu kỳ thanh toán và cảnh báo dữ liệu) có mục ngày bắt đầu chu kỳ thanh toán, bạn đặt đúng ngày gói cước của bạn gia hạn, ví dụ gói gia hạn ngày 15 hằng tháng thì chọn ngày 15. Đặt sai ngày này thì máy đếm lệch chu kỳ với nhà mạng, cảnh báo sẽ báo sớm hoặc muộn hơn thực tế cả tuần. Nếu không chắc ngày gia hạn, bạn xem trong ứng dụng của nhà mạng hoặc tin nhắn đăng ký gói cước.",
+        "Test lại trong vài phút cho chắc chắn: bạn ghi lại số GB đã dùng hiện tại ở bước kiểm tra, tạm đặt Cảnh báo dữ liệu cao hơn số đó khoảng 100MB (ví dụ đang dùng 12,3GB thì đặt cảnh báo 12,4GB), tắt Wi-Fi, mở một video bằng dữ liệu di động khoảng 2–3 phút rồi kéo thanh thông báo xuống xem máy có hiện cảnh báo dữ liệu không. Thấy thông báo là tính năng chạy đúng; bạn đặt lại cảnh báo về mốc thật đã tính ở bước trên (ví dụ 24GB) và bật lại Wi-Fi. Bạn chỉ test kiểu này khi gói cước còn dư nhiều, đừng test lúc sắp hết dung lượng."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "canh bao du lieu di dong",
+        "gioi han du lieu android",
+        "data warning limit",
+        "het dung luong 4g",
+        "kiem soat du lieu di dong"
+      ],
+      "title": "Điện thoại Android: đặt cảnh báo và giới hạn dữ liệu di động — dùng gần hết gói cước là máy báo, chạm trần là tự tắt 4G/5G, khỏi bị trừ tiền oan",
+      "id": 232,
+      "img": "assets/dien-thoai-canh-bao-gioi-han-du-lieu.jpg"
     }
   ],
   "subs": {
