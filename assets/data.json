@@ -7252,6 +7252,40 @@
       "note": "Mang ra tiệm khi nào: nếu laptop Sleep hay Hibernate xong không mở lại được (màn hình đen, phải giữ nút nguồn 10 giây mới tắt), tự thức dậy và nóng lên trong balo nhiều lần dù đã tắt các thiết bị đánh thức, hoặc pin tụt nhanh bất thường cả khi đã Shut down hẳn — lúc đó nên nhờ thợ kiểm tra pin, driver nguồn và phần cứng. Còn nếu máy chỉ không có ô Hibernate trong Control Panel thì đó là giới hạn của dòng máy, không phải lỗi, bạn không cần mang đi sửa. Hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-gb/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc",
       "id": 233,
       "img": "assets/laptop-ngu-dong-hibernate.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Bạn cần in 50–200 giấy mời, thông báo họp hay phong bì mà mỗi tờ chỉ khác tên, địa chỉ, số tiền thì đừng sửa tay từng tờ. Mail Merge trong Word lấy danh sách từ Excel, tự điền vào 1 mẫu chung rồi in hàng loạt, mỗi người 1 tờ riêng.",
+      "mins": 5,
+      "note": "Bài này chỉ dùng tính năng có sẵn của Word và Excel, bạn tự làm tại nhà là đủ, không cần mang máy ra tiệm. Chỉ nên nhờ người rành Word/Excel hỗ trợ khi file danh sách bị khóa mật khẩu bạn không nhớ, dữ liệu bị xáo trộn nặng không khôi phục được, hoặc máy in in lệch khổ giấy mời dù đã chọn đúng khổ trong Layout > Size. Trước khi in hàng loạt, luôn in thử 3 tờ đầu và đếm số tờ in ra khớp với số dòng đã tích trong Edit Recipient List để tránh thiếu hoặc thừa giấy mời.",
+      "steps": [
+        "Nhận biết nhu cầu: bạn có 1 mẫu giấy mời/thông báo giống nhau cho mọi người, chỉ khác vài chỗ như họ tên, địa chỉ, ngày giờ, số tiền; danh sách người nhận nằm trong Excel vài chục đến vài trăm dòng. Sửa tay từng tờ rất lâu và dễ sót 1 người hoặc điền nhầm tên. Mail Merge giải quyết đúng việc này: 1 file Word mẫu + 1 file Excel danh sách = in ra mỗi người 1 tờ đã điền sẵn.",
+        "Bước 1 — Chuẩn bị file Excel danh sách cho đúng chuẩn: dòng 1 là tên cột, ví dụ cột A là HoTen, cột B là DiaChi, cột C là SoDienThoai, cột D là SoTien; dữ liệu bắt đầu từ dòng 2, mỗi người 1 dòng, không để dòng trống ở giữa, không gộp ô (Merge Cells) trong vùng dữ liệu. Tên cột nên viết không dấu, không khoảng trắng (HoTen thay vì Họ tên) để lúc chèn trường không bị lỗi. Toàn bộ danh sách để ở sheet đầu tiên (Sheet1), lưu file .xlsx trên chính máy tính (Desktop hoặc Documents), rồi đóng file Excel lại trước khi trộn.",
+        "Bước 2 — Soạn mẫu trong Word: mở Word, soạn sẵn nội dung giấy mời như bình thường, chừa trống đúng những chỗ sẽ thay đổi theo từng người (chỗ ghi tên, địa chỉ). Bấm File > Save As lưu thành file riêng, ví dụ Mau-Giay-Moi.docx, để sau này dùng lại được nhiều đợt.",
+        "Bước 3 — Nối Word với file Excel: vào tab Mailings trên thanh công cụ > Start Mail Merge > Letters (Thư). Tiếp theo bấm Select Recipients > Use an Existing List, chọn file Excel danh sách rồi bấm Open. Nếu hộp thoại Select Table hiện ra, chọn đúng sheet chứa danh sách (thường là Sheet1) và tích ô First row of data contains column headers rồi bấm OK. Từ lúc này Word đã nhớ danh sách của bạn.",
+        "Bước 4 — Chèn trường dữ liệu vào mẫu: đặt con trỏ chuột đúng vị trí cần điền tên, vào Mailings > Insert Merge Field > chọn HoTen; Word chèn vào dòng chữ «HoTen». Làm tương tự cho «DiaChi», «SoDienThoai», «SoTien» ở các vị trí tương ứng. Lưu ý gõ thêm dấu cách và dấu câu xung quanh trường như văn bản thường, ví dụ: Kính gửi: «HoTen», — khi in, phần «HoTen» sẽ được thay bằng tên thật, phần chữ còn lại giữ nguyên.",
+        "Bước 5 — Lọc người nhận nếu cần: vào Mailings > Edit Recipient List, bỏ tích ô vuông trước tên những người không in đợt này rồi bấm OK. Muốn in theo thứ tự họ tên, bấm vào tiêu đề cột HoTen trong hộp thoại này để sắp xếp. Kiểm tra kỹ số dòng được tích — ví dụ danh sách 120 người mà chỉ tích 118 thì sẽ in đúng 118 tờ.",
+        "Bước 6 — Xem trước và test: bấm Mailings > Preview Results, dùng nút mũi tên Next/Previous (bản ghi tiếp theo/trước đó) để lật xem thử ít nhất 3–5 người đầu, giữa và cuối danh sách; kiểm tra tên có bị tràn dòng, địa chỉ có bị cắt, số tiền có đúng định dạng không. Nếu số tiền hiện dạng 1500000 thay vì 1.500.000, hãy quay lại Excel định dạng cột SoTien dạng Number có dấu phân cách hàng nghìn rồi lưu lại, vì Word lấy đúng giá trị và định dạng từ Excel.",
+        "Bước 7 — In hoặc xuất file: khi xem trước đã đúng, bấm Mailings > Finish & Merge. Chọn Print Documents để in thẳng: hộp thoại Merge to Printer cho chọn All (in tất cả), Current record (chỉ in người đang xem) hoặc From…To… (in từ người số mấy đến số mấy, ví dụ From 1 To 10 để in thử 10 tờ đầu). Nên in thử From 1 To 3 trước, cầm giấy kiểm tra rồi mới in All. Chọn Edit Individual Documents nếu muốn xuất ra 1 file Word mới chứa toàn bộ các tờ để rà soát hoặc gửi file, mỗi người 1 trang.",
+        "Bước 8 — Lưu lại để dùng đợt sau: bấm Ctrl + S lưu file mẫu; Word lưu luôn kết nối tới file Excel. Lần sau mở lại file mẫu, Word hỏi có giữ kết nối dữ liệu không thì bấm Yes, cập nhật danh sách trong Excel (thêm/bớt dòng) rồi Preview Results và in lại, không phải làm lại từ đầu. Nếu bạn đổi tên hoặc dời chỗ file Excel, Word sẽ báo không tìm thấy dữ liệu — lúc đó vào Mailings > Select Recipients > Use an Existing List chọn lại file ở vị trí mới là xong.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/word/mail-merge-using-an-excel-spreadsheet"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "word",
+        "mail merge",
+        "tron thu",
+        "phoi thu",
+        "in giay moi hang loat",
+        "danh sach excel",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Word trộn thư (Mail Merge) in giấy mời, thông báo hàng loạt từ danh sách Excel — soạn 1 mẫu, máy tự điền tên từng người",
+      "id": 234,
+      "img": "assets/pc-word-mail-merge-tron-thu.jpg"
     }
   ],
   "subs": {
