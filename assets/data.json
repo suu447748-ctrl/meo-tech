@@ -7221,6 +7221,37 @@
       "title": "Điện thoại Android: đặt cảnh báo và giới hạn dữ liệu di động — dùng gần hết gói cước là máy báo, chạm trần là tự tắt 4G/5G, khỏi bị trừ tiền oan",
       "id": 232,
       "img": "assets/dien-thoai-canh-bao-gioi-han-du-lieu.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop Windows 11: gập máy để qua đêm mà pin tụt — bật Ngủ đông (Hibernate), mở lại đúng chỗ đang làm, pin gần như không hao",
+      "excerpt": "Sleep tiện nhưng vẫn ăn pin, tắt hẳn (Shut down) thì mất hết cửa sổ đang mở. Hibernate là cách ở giữa: bạn lưu toàn bộ phiên làm việc xuống ổ đĩa rồi tắt máy, hôm sau bấm nút nguồn là quay lại đúng chỗ cũ.",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "hibernate",
+        "ngu dong",
+        "sleep hao pin",
+        "gap may qua dem",
+        "tiet kiem pin laptop",
+        "power options"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết đúng tình huống: bạn gập laptop lúc tối (máy vào Sleep), sáng mở ra pin đã tụt rõ rệt, có hôm máy còn nóng trong balo vì tự thức dậy giữa chừng. Ngược lại, nếu bấm Shut down thì hôm sau phải mở lại từng file Word, từng tab trình duyệt từ đầu. Hibernate giải quyết cả hai: máy tắt hẳn như Shut down nên pin gần như không hao qua đêm, nhưng khi bật lại, mọi cửa sổ và file đang mở vẫn còn nguyên vị trí. Đánh đổi duy nhất là mở máy chậm hơn Sleep vài giây đến vài chục giây, vì máy phải nạp lại phiên làm việc từ ổ đĩa.",
+        "Trước khi bật, bạn lưu (Ctrl + S) các file đang soạn dở cho chắc, rồi kiểm tra máy có hỗ trợ Hibernate không: bấm nút Start > nút Power (biểu tượng nguồn) và xem trong menu có dòng Hibernate chưa. Nếu đã có sẵn thì bạn bỏ qua bước 3, dùng luôn. Nếu chỉ thấy Sleep, Shut down, Restart thì làm tiếp bước 3 để thêm dòng Hibernate vào menu này.",
+        "Bật Hibernate trong Control Panel: bấm ô Search trên thanh taskbar, gõ control panel rồi bấm mở Control Panel. Chọn System and Security > trong mục Power Options bấm Choose what the power buttons do. Bấm dòng Change settings that are currently unavailable ở phía trên (Windows sẽ hỏi quyền quản trị, bạn bấm Yes). Kéo xuống mục Shutdown settings, tích vào ô Hibernate, rồi bấm Save changes ở cuối trang. Quay lại Start > Power, bạn sẽ thấy dòng Hibernate mới xuất hiện.",
+        "Nếu trong Shutdown settings không có ô Hibernate để tích, nhiều khả năng laptop của bạn thuộc dòng Modern Standby/InstantGo và hãng đã bỏ Hibernate — Microsoft cũng ghi rõ một số máy như vậy không có tùy chọn này. Lúc đó bạn đừng cố ép bằng phần mềm lạ; thay vào đó hãy dùng Sleep cho giờ nghỉ ngắn và Shut down khi để máy qua đêm hoặc cho vào balo đi xa.",
+        "Tùy chọn tiện thêm: gập máy là ngủ đông luôn. Vẫn ở trang Choose what the power buttons do, ở dòng When I close the lid, cột On battery bạn chọn Hibernate (cột Plugged in có thể giữ Sleep để lúc cắm sạc mở máy cho nhanh), rồi bấm Save changes. Lưu ý: nếu bạn hay gập máy 5–10 phút rồi mở lại liên tục thì giữ Sleep sẽ nhanh hơn; chỉ nên đặt Hibernate khi thường để máy lâu nhiều giờ.",
+        "Test lại cho chắc: mở sẵn 2–3 thứ dễ nhận biết, ví dụ một file Word đang soạn dở và một trang web, ghi nhớ phần trăm pin ở góc phải thanh taskbar. Bấm Start > Power > Hibernate, đợi đèn nguồn tắt hẳn rồi để máy yên ít nhất 30 phút (lý tưởng là để qua đêm). Sau đó bấm nút nguồn mở máy: Windows phải quay lại đúng màn hình khóa/đăng nhập, đăng nhập xong các cửa sổ cũ còn nguyên và pin gần như giữ nguyên phần trăm như trước. Nếu máy mở lên như khởi động mới, mất hết cửa sổ, thì lần đó máy chưa vào được Hibernate — bạn thử lại và đợi đèn nguồn tắt hẳn mới gập máy.",
+        "Lưu ý khi dùng lâu dài: Hibernate cần một khoảng trống trên ổ C để lưu phiên làm việc (thường vài GB tùy RAM), nên nếu ổ C còn dưới 10GB trống, bạn nên dọn bớt file trước. Trước khi mang máy đi sửa, thay RAM/ổ cứng hoặc cài lại Windows, hãy Shut down hẳn thay vì Hibernate. Và dù Hibernate giữ được phiên làm việc, bạn vẫn nên Ctrl + S thường xuyên — mất điện đột ngột lúc máy đang ghi dữ liệu vẫn có thể làm hỏng file đang mở."
+      ],
+      "note": "Mang ra tiệm khi nào: nếu laptop Sleep hay Hibernate xong không mở lại được (màn hình đen, phải giữ nút nguồn 10 giây mới tắt), tự thức dậy và nóng lên trong balo nhiều lần dù đã tắt các thiết bị đánh thức, hoặc pin tụt nhanh bất thường cả khi đã Shut down hẳn — lúc đó nên nhờ thợ kiểm tra pin, driver nguồn và phần cứng. Còn nếu máy chỉ không có ô Hibernate trong Control Panel thì đó là giới hạn của dòng máy, không phải lỗi, bạn không cần mang đi sửa. Hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-gb/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc",
+      "id": 233,
+      "img": "assets/laptop-ngu-dong-hibernate.jpg"
     }
   ],
   "subs": {
