@@ -7414,6 +7414,38 @@
       "title": "PC: PowerPoint Presenter View — bạn xem ghi chú và slide tiếp theo, khán giả chỉ thấy slide, khỏi quay lưng đọc màn hình",
       "id": 238,
       "img": "assets/pc-powerpoint-presenter-view.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Google Keep có sẵn trên nhiều máy Android: bạn tạo danh sách có ô tích, đặt lời nhắc theo ngày giờ và lặp lại hằng tuần, đổi máy đăng nhập cùng tài khoản Google là danh sách vẫn còn.",
+      "mins": 3,
+      "note": "Lưu ý: đừng ghi mật khẩu ngân hàng, mã OTP hay số thẻ vào Keep vì ai cầm máy mở được Keep là đọc được hết — những thứ đó để trong trình quản lý mật khẩu có khóa vân tay. Nếu Keep không đồng bộ sang máy mới, kiểm tra bạn đã đăng nhập đúng tài khoản Google cũ và bật Wi-Fi/4G rồi kéo xuống để làm mới; vẫn không thấy ghi chú sau 10–15 phút thì mang máy ra tiệm hoặc nhờ người rành kiểm tra tài khoản, đừng xóa ứng dụng hay khôi phục cài đặt gốc vội.",
+      "steps": [
+        "Nhận biết nhu cầu: bạn hay ghi việc cần mua, việc cần làm vào tin nhắn tự gửi cho mình hoặc giấy rời, ra tới chợ lại quên 1–2 món, hoặc quên việc lặp lại như đóng tiền điện, uống thuốc, lấy hàng. Google Keep giải quyết đúng việc này bằng danh sách có ô tích và lời nhắc theo giờ.",
+        "Mở ứng dụng Keep (Google Keep) trên điện thoại Android. Nếu máy chưa có, bạn vào CH Play, tìm đúng \"Google Keep\" của Google rồi bấm Cài đặt. Mở Keep, kiểm tra ảnh đại diện ở góc trên bên phải là đúng tài khoản Google bạn thường dùng, vì ghi chú lưu theo tài khoản đó.",
+        "Tạo danh sách: ở góc dưới bên phải, bấm nút Tạo (+) rồi chọn Danh sách (biểu tượng ô tích). Gõ tiêu đề rõ ràng, ví dụ \"Đi chợ sáng mai\" hoặc \"Việc cần làm tuần này\", rồi gõ từng mục một dòng, mỗi dòng bấm Enter để sang mục mới. Gõ khoảng 5–15 mục một danh sách là vừa nhìn, dài hơn thì tách thành 2 danh sách.",
+        "Khi mua xong hoặc làm xong một mục, bạn chạm vào ô vuông bên trái mục đó để tích dấu ✓; mục đã tích sẽ gạch ngang và dồn xuống dưới, bạn nhìn phát biết còn thiếu món nào. Muốn đổi thứ tự, chạm giữ biểu tượng Di chuyển (6 chấm) ở bên trái mục rồi kéo lên hoặc xuống; kéo sang phải để thụt lề thành mục con (mục đầu tiên không thụt lề được).",
+        "Đặt lời nhắc theo giờ: mở ghi chú hoặc danh sách, bấm biểu tượng Nhắc tôi (hình chuông) ở góc trên bên phải. Trong phần \"Chọn ngày và giờ\", bạn chọn ngày, giờ và tần suất lặp lại (ví dụ lặp lại hằng tuần vào 7:00 sáng thứ Bảy cho danh sách đi chợ), rồi bấm Lưu. Keep sẽ gửi thông báo đúng giờ bạn đặt và nhắc lại sau 24 giờ nếu bạn chưa xử lý.",
+        "Kiểm tra các lời nhắc sắp tới: ở màn hình chính của Keep, bấm biểu tượng Trình đơn (3 gạch) ở góc trên bên trái rồi chọn Lời nhắc. Bạn sẽ thấy tất cả ghi chú đang có hẹn; lời nhắc này cũng xem được trong Google Tasks và Lịch Google cùng tài khoản.",
+        "Ghim danh sách quan trọng lên đầu: mở danh sách, bấm biểu tượng Ghim (hình đinh ghim) ở góc trên, danh sách sẽ luôn nằm trên cùng, khỏi cuộn tìm giữa hàng chục ghi chú. Xong việc lâu dài thì bấm biểu tượng Lưu trữ (hộp có mũi tên xuống) để cất đi mà không xóa, khi cần vào Trình đơn > Lưu trữ để mở lại.",
+        "Test lại trước khi dùng thật: tạo 1 danh sách thử 3 mục, tích thử 1 mục xem có gạch ngang không, đặt lời nhắc sau 5 phút rồi khóa màn hình chờ thông báo có hiện không. Nếu không thấy thông báo, vào Cài đặt > Ứng dụng > Keep > Thông báo và bật Cho phép thông báo, đồng thời tắt chế độ Không làm phiền trong lúc test.",
+        "Hướng dẫn từng bước chính thức của Google: tạo danh sách https://support.google.com/keep/answer/6395451?hl=vi và đặt lời nhắc cho ghi chú https://support.google.com/keep/answer/3187168?hl=vi&co=GENIE.Platform%3DAndroid — bạn mở 2 link này xem hình minh họa từng nút bấm nếu giao diện máy bạn hơi khác."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "google keep",
+        "ghi chu",
+        "danh sach mua sam",
+        "nhac viec",
+        "loi nhac",
+        "checklist",
+        "android"
+      ],
+      "title": "Điện thoại Android: ghi danh sách mua sắm, việc cần làm bằng Google Keep — tích ô khi xong, hẹn giờ nhắc, khỏi quên món nào",
+      "id": 239,
+      "img": "assets/dien-thoai-google-keep-danh-sach-nhac-viec.jpg"
     }
   ],
   "subs": {
