@@ -7380,6 +7380,40 @@
       "note": "Flash Fill có sẵn từ Excel 2013 trở lên, không cần cài thêm gì và không đụng tới phần cứng máy. Nếu Excel của bạn quá cũ (2010 trở xuống) không có nút Data > Flash Fill, hoặc file bị lỗi mở không lên, hãy mang máy/file tới tiệm hoặc nhờ người rành Excel kiểm tra phiên bản Office trước khi cài lại — nhớ sao lưu file gốc trước mọi thao tác.",
       "id": 237,
       "img": "assets/laptop-excel-flash-fill-ctrl-e.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Nối PC với TV, máy chiếu hoặc màn hình thứ hai rồi bật Presenter View trong PowerPoint: màn hình của bạn hiện ghi chú, slide tiếp theo và đồng hồ, còn màn hình khán giả chỉ hiện slide đang chiếu.",
+      "mins": 4,
+      "note": "Mang ra tiệm/kỹ thuật viên khi: PC không nhận màn hình thứ hai dù đã đổi cáp HDMI khác và bấm Win + P chọn Extend, cổng HDMI trên PC lỏng/chập chờn lúc có hình lúc mất, hoặc PowerPoint báo lỗi không mở được file sau khi đã thử mở bằng máy khác. Còn nếu chỉ là ghi chú hiện nhầm màn hình, bạn tự xử lý bằng Display Settings > Swap Presenter View and Slide Show như bước 6, không cần mang máy đi đâu.",
+      "steps": [
+        "Nhận biết đúng nhu cầu: bạn thuyết trình bằng PC nối TV/máy chiếu/màn hình thứ hai, muốn đọc ghi chú riêng mà khán giả không thấy, đồng thời biết trước slide tiếp theo để chuyển ý mượt. Presenter View làm đúng việc này; nếu bạn chỉ có 1 màn hình thì vẫn tập được bằng Alt + F5, nhưng khi chiếu thật nên có 2 màn hình.",
+        "Bước 1 — Viết ghi chú trước khi chiếu: mở file PowerPoint, chọn từng slide, bấm nút Notes ở thanh dưới cùng cửa sổ PowerPoint (nếu chưa thấy khung ghi chú), rồi gõ vào khung Click to add notes ngay dưới slide. Mỗi slide chỉ ghi 3–5 ý ngắn, mỗi ý 1 dòng, ví dụ số liệu cần nói và câu chuyển sang slide sau; đừng chép nguyên cả đoạn văn vì lúc thuyết trình bạn không kịp đọc.",
+        "Bước 2 — Nối màn hình thứ hai và đặt chế độ mở rộng: cắm cáp HDMI từ PC sang TV/máy chiếu, bấm Win + P rồi chọn Extend (Mở rộng), không chọn Duplicate (Nhân bản) vì Duplicate sẽ hiện giống hệt nhau trên 2 màn hình, ghi chú cũng bị khán giả thấy. Chờ 3–5 giây để Windows nhận màn hình thứ hai.",
+        "Bước 3 — Bật Presenter View trong PowerPoint: vào tab Slide Show trên thanh ribbon, tích ô Use Presenter View. Ngay bên cạnh, ở ô chọn màn hình (Monitor), chọn màn hình của bạn là nơi hiện Presenter View; màn hình còn lại (TV/máy chiếu) sẽ chỉ hiện slide. Nếu PowerPoint bản mới tự nhận 2 màn hình, bước này có thể đã được bật sẵn, bạn chỉ cần kiểm tra ô tích.",
+        "Bước 4 — Bắt đầu chiếu: bấm Slide Show > From Beginning để chiếu từ slide đầu, hoặc bấm F5; muốn chiếu từ slide đang mở thì bấm Shift + F5. Màn hình của bạn sẽ hiện slide hiện tại, slide tiếp theo, khung ghi chú bên phải và đồng hồ đếm thời gian; màn hình khán giả chỉ hiện slide. Chuyển slide bằng phím mũi tên phải, phím Space hoặc nút Next trên Presenter View, quay lại bằng mũi tên trái hoặc nút Previous.",
+        "Bước 5 — Dùng các nút khi đang thuyết trình: bấm See all slides để xem lưới toàn bộ slide và nhảy nhanh tới slide cần trả lời câu hỏi; bấm Zoom into slide rồi chỉ vào chi tiết muốn phóng to cho khán giả; bấm Pen and laser pointer tools để chọn bút vẽ hoặc tia laser chỉ vào biểu đồ, xong bấm Esc để tắt bút. Muốn tạm che slide khi thảo luận, bấm Black or unblack slide show hoặc phím B, bấm lại lần nữa để hiện slide.",
+        "Bước 6 — Nếu ghi chú hiện nhầm lên màn hình khán giả: đừng hoảng, trên thanh trên cùng của Presenter View bấm Display Settings > Swap Presenter View and Slide Show để đổi 2 màn hình cho nhau ngay lập tức. Nếu chữ ghi chú nhỏ, bấm 2 nút tăng/giảm cỡ chữ ở góc dưới trái khung ghi chú, hoặc kéo đường kẻ dọc ngăn cách slide và ghi chú sang trái để khung ghi chú rộng hơn.",
+        "Test lại trước giờ chiếu 10 phút: chạy thử từ slide 1 tới slide cuối, kiểm tra 3 việc — khán giả có thấy ghi chú không (đứng ở phía khán giả nhìn thử), slide tiếp theo có hiện đúng trên màn hình của bạn không, và đồng hồ có chạy không. Tập riêng 1 màn hình ở nhà bằng Alt + F5 để quen vị trí nút Next, See all slides và khung ghi chú.",
+        "Lưu ý: nếu bạn gửi file PowerPoint cho người khác, ghi chú trong khung Notes vẫn nằm trong file và người nhận mở lên sẽ đọc được. Trước khi gửi bản cho khán giả, hãy lưu một bản sao riêng, rồi xóa ghi chú nhạy cảm trong bản sao đó; giữ nguyên bản gốc có ghi chú để bạn thuyết trình. Muốn tắt hẳn Presenter View thì bỏ tích Slide Show > Use Presenter View.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã mở thử còn dùng được): https://support.microsoft.com/en-us/powerpoint/training/start-the-presentation-and-see-your-notes-in-presenter-view"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "powerpoint",
+        "presenter view",
+        "thuyet trinh powerpoint",
+        "ghi chu thuyet trinh",
+        "speaker notes",
+        "chieu slide 2 man hinh",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: PowerPoint Presenter View — bạn xem ghi chú và slide tiếp theo, khán giả chỉ thấy slide, khỏi quay lưng đọc màn hình",
+      "id": 238,
+      "img": "assets/pc-powerpoint-presenter-view.jpg"
     }
   ],
   "subs": {
