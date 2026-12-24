@@ -7347,6 +7347,39 @@
       "title": "Điện thoại Android màn hình lớn: bật Chế độ một tay — kéo nửa trên màn hình xuống tầm ngón cái, khỏi với tay hay đổi tay cầm",
       "id": 236,
       "img": "assets/dien-thoai-che-do-mot-tay.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop: Excel tách họ tên, lấy số điện thoại, gộp mã bằng Flash Fill (Ctrl + E) — gõ mẫu 1 dòng, máy tự điền cả cột",
+      "excerpt": "Bạn có cột họ tên đầy đủ mà cần tách riêng tên, hoặc cột mã lẫn chữ và số cần lấy phần số: chỉ gõ mẫu đúng 1–2 dòng rồi bấm Ctrl + E, Excel tự nhận quy luật và điền hết các dòng còn lại, khỏi gõ tay từng người.",
+      "tags": [
+        "laptop",
+        "excel",
+        "flash fill",
+        "ctrl e",
+        "tach ho ten excel",
+        "tu dien du lieu excel",
+        "phan mem"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết việc cần làm: cột A là họ tên đầy đủ (ví dụ A2: Nguyễn Văn An, A3: Trần Thị Bình) và bạn cần cột B chỉ lấy tên (An, Bình), hoặc ngược lại gộp cột Họ và cột Tên thành họ tên đầy đủ. Danh sách từ 20 dòng trở lên là Flash Fill tiết kiệm rõ nhất so với gõ tay.",
+        "Chuẩn bị: chèn 1 cột trống ngay bên phải cột dữ liệu gốc (chuột phải vào chữ cái cột > Insert), đặt tiêu đề ở dòng 1, ví dụ B1 ghi \"Tên\". Giữ nguyên cột gốc, đừng sửa đè lên nó để còn đối chiếu khi máy điền sai.",
+        "Gõ mẫu dòng đầu: ở B2 gõ đúng kết quả bạn muốn cho dòng 2, ví dụ \"An\", rồi nhấn Enter. Xuống B3, bắt đầu gõ tên của dòng 3 (\"Bình\"): Excel thường hiện luôn bản xem trước màu xám cho cả cột — thấy đúng thì nhấn Enter để nhận toàn bộ.",
+        "Nếu không hiện bản xem trước: bấm vào ô B2 (ô mẫu đầu tiên), rồi nhấn Ctrl + E trên bàn phím, hoặc vào thẻ Data > nút Flash Fill ở nhóm Data Tools. Excel sẽ tự điền các dòng còn lại theo mẫu bạn vừa gõ.",
+        "Nếu bấm Ctrl + E vẫn không chạy, kiểm tra tính năng đã bật chưa: File > Options > Advanced > mục Editing options > tick ô \"Automatically Flash Fill\" > OK, rồi đóng và mở lại Excel, thử lại Ctrl + E ở ô B2.",
+        "Dạy thêm mẫu khi máy đoán sai: nếu vài dòng bị điền sai (ví dụ tên có 2 chữ như \"Mỹ Linh\" bị lấy thiếu), bạn sửa tay đúng 1–2 ô sai đó ngay trong cột B, rồi bấm lại vào ô đầu cột và nhấn Ctrl + E — Excel học thêm từ mẫu mới và điền lại cho khớp.",
+        "Áp dụng các kiểu khác cùng cách gõ mẫu 1 dòng rồi Ctrl + E: lấy 4 số cuối số điện thoại, tách mã hàng khỏi tên hàng (ví dụ \"SP001 - Áo thun\" lấy \"SP001\"), đổi \"an.nguyen@gmail.com\" thành \"an.nguyen\", hoặc viết hoa chữ đầu mỗi tên.",
+        "Test lại trước khi dùng thật: cuộn kiểm tra ngẫu nhiên 5–10 dòng ở đầu, giữa và cuối danh sách, đặc biệt các dòng tên dài, tên có dấu gạch nối hoặc ô trống. Đúng hết mới lưu file; nếu sai nhiều, nhấn Ctrl + Z để hoàn tác, gõ thêm 1 dòng mẫu nữa rồi Ctrl + E lại.",
+        "Lưu ý quan trọng: Flash Fill điền giá trị tĩnh, không phải công thức — sau này bạn sửa cột gốc thì cột B không tự cập nhật theo, phải chạy Ctrl + E lại. Với danh sách hay thay đổi, hãy cân nhắc dùng công thức thay vì Flash Fill.",
+        "Hướng dẫn chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-au/excel/using-flash-fill-in-excel và trang bật tính năng: https://support.microsoft.com/en-au/excel/enable-flash-fill-in-excel"
+      ],
+      "note": "Flash Fill có sẵn từ Excel 2013 trở lên, không cần cài thêm gì và không đụng tới phần cứng máy. Nếu Excel của bạn quá cũ (2010 trở xuống) không có nút Data > Flash Fill, hoặc file bị lỗi mở không lên, hãy mang máy/file tới tiệm hoặc nhờ người rành Excel kiểm tra phiên bản Office trước khi cài lại — nhớ sao lưu file gốc trước mọi thao tác.",
+      "id": 237,
+      "img": "assets/laptop-excel-flash-fill-ctrl-e.jpg"
     }
   ],
   "subs": {
