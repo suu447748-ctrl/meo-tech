@@ -7510,6 +7510,35 @@
       "title": "PC: Word sửa bài, hợp đồng bằng Track Changes — thấy rõ ai sửa gì, bấm Accept giữ lại, Reject bỏ đi, khỏi so 2 file bằng mắt",
       "id": 241,
       "img": "assets/pc-word-track-changes.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn để máy úp mặt xuống bàn, tắt chuông trong giờ họp hay ở chỗ ồn nên hay lỡ cuộc gọi? Bật Thông báo bằng đèn flash (Flash notifications) có sẵn trong Cài đặt: đèn flash camera hoặc màn hình sẽ nhấp nháy khi có cuộc gọi, báo thức và thông báo, không cần cài thêm ứng dụng.",
+      "mins": 3,
+      "note": "Lưu ý an toàn: đèn flash nháy mạnh không hợp với người nhạy cảm với ánh sáng nhấp nháy — nếu bạn hoặc người nhà khó chịu với đèn chớp, chỉ dùng Nhấp nháy màn hình màu dịu hoặc tắt hẳn tính năng này. Chỉ mang ra tiệm khi có dấu hiệu lỗi thật: đèn flash không sáng cả khi bạn mở ứng dụng Máy ảnh, bật chế độ đèn flash rồi chụp thử trong phòng tối, hoặc đèn tự sáng liên tục không tắt được dù đã tắt Thông báo bằng đèn flash và khởi động lại máy — lúc đó mới nghi lỗi đèn hoặc mạch đèn. Tên menu có thể khác đôi chút tùy hãng máy và phiên bản Android. Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/accessibility/android/answer/14112710?hl=en-GB",
+      "steps": [
+        "Nhận biết lúc cần dùng: bạn hay để điện thoại úp mặt xuống bàn, để trong túi xách, tắt chuông và tắt rung khi họp, học hoặc làm việc ở xưởng ồn, đến lúc cầm máy lên mới thấy 2–3 cuộc gọi nhỡ. Nhiều máy Android có sẵn tính năng Thông báo bằng đèn flash (Flash notifications): đèn flash ở camera sau hoặc chính màn hình sẽ nhấp nháy để báo, bạn không cần cài ứng dụng lạ xin quyền đọc thông báo.",
+        "Kiểm tra máy có tính năng này không: mở ứng dụng Cài đặt, bấm vào ô tìm kiếm ở trên cùng rồi gõ \"đèn flash\" hoặc \"Flash notifications\". Nếu thấy dòng Thông báo bằng đèn flash thì bấm vào đó. Google ghi rõ đèn flash camera không có trên mọi máy, nên một số máy chỉ có lựa chọn nhấp nháy màn hình, một số máy cũ có thể không có mục này — không thấy thì bạn bỏ qua, đừng cài ứng dụng ngoài hứa hẹn nháy đèn vì loại ứng dụng đó thường xin quyền truy cập thông báo rất rộng.",
+        "Bước 1 — Bật đèn flash camera: vào Cài đặt > Thông báo > Thông báo bằng đèn flash (Flash notifications). Gạt công tắc Đèn flash camera (Camera flash) sang Bật. Đây là lựa chọn hợp nhất khi bạn úp máy xuống bàn, vì đèn ở mặt lưng hướng lên trên, nhấp nháy là thấy ngay từ xa 2–3 mét trong phòng sáng vừa.",
+        "Bước 2 — Bật nhấp nháy màn hình (nếu muốn): vẫn trong trang Thông báo bằng đèn flash, gạt thêm công tắc Nhấp nháy màn hình (Screen flash) sang Bật. Bấm vào dòng Nhấp nháy màn hình để chọn màu nháy, bấm Xem trước (Preview) để xem thử màu đó, rồi bấm Xong (Done) để lưu. Bạn bật một trong hai hoặc bật cả hai đều được: úp máy thì đèn camera báo, ngửa máy thì màn hình nháy màu báo.",
+        "Bước 3 — Test lại ngay trong 1 phút: bấm nút Xem trước (Preview) trong trang cài đặt để máy nháy thử 1 lần. Sau đó khóa màn hình, nhờ người nhà gọi thử hoặc tự đặt báo thức sau 2 phút: khi có cuộc gọi đến, đèn hoặc màn hình nháy liên tục cho tới khi bạn bắt máy; báo thức reo thì nháy tới khi bạn tắt hoặc bấm báo lại; thông báo tin nhắn, Zalo, ngân hàng đến thì nháy vài lần rồi dừng. Thấy đúng như vậy là cài đặt đã ăn.",
+        "Hiểu đúng 2 trường hợp dễ nhầm: một, máy đang im lặng và tắt rung thì đèn vẫn nháy bình thường, đây chính là lúc tính năng này hữu ích nhất. Hai, máy đang bật Không làm phiền (Do Not Disturb) thì đèn vẫn tuân theo chế độ đó — thông báo bị chặn tiếng thì cũng không nháy, trừ báo thức bạn đã cho phép kêu trong Không làm phiền thì vẫn nháy. Nếu bạn bật đèn rồi mà không thấy nháy, kiểm tra trước xem Không làm phiền có đang bật không bằng cách vuốt thanh thông báo xuống xem biểu tượng mặt trăng.",
+        "Chỉnh cho đỡ chói và đỡ hao pin: nếu nháy màn hình làm bạn chói mắt buổi tối, vào lại Cài đặt > Thông báo > Thông báo bằng đèn flash, tắt Nhấp nháy màn hình và chỉ giữ Đèn flash camera. Ngược lại, nếu bạn hay để máy ngửa và không muốn đèn sau chớp làm phiền người đối diện, tắt Đèn flash camera và chỉ giữ Nhấp nháy màn hình với màu dịu. Đèn chỉ nháy vài giây mỗi thông báo nên hao pin không đáng kể, nhưng nếu một ứng dụng gửi thông báo liên tục cả chục lần một giờ, bạn nên tắt thông báo của riêng ứng dụng đó trong Cài đặt > Thông báo > Thông báo ứng dụng."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "den flash thong bao android",
+        "flash notifications",
+        "nhay den khi co cuoc goi",
+        "thong bao bang den flash",
+        "camera flash",
+        "screen flash"
+      ],
+      "title": "Điện thoại Android: bật đèn flash nhấp nháy khi có cuộc gọi, thông báo — úp máy, tắt chuông vẫn biết có người gọi",
+      "id": 242,
+      "img": "assets/dien-thoai-den-flash-thong-bao.jpg"
     }
   ],
   "subs": {
