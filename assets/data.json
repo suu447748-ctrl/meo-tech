@@ -7479,6 +7479,37 @@
       "title": "Laptop Windows 11: đổi tên hàng loạt ảnh, file trong File Explorer bằng F2 — chọn 50 tấm, gõ 1 tên, máy tự đánh số (1), (2), (3)",
       "id": 240,
       "img": "assets/laptop-doi-ten-hang-loat-file.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Khi bạn gửi file Word cho người khác sửa, bật Track Changes trước: chữ thêm vào có gạch chân, chữ xóa bị gạch ngang, mỗi người một màu. Nhận file về, bạn duyệt từng chỗ bằng Accept hoặc Reject thay vì dò lại cả văn bản.",
+      "mins": 4,
+      "note": "Đây là tính năng có sẵn của Word, không cần mang máy ra tiệm. Chỉ cần lưu ý: nếu nút Track Changes bị mờ, không bấm được, thường là file đang bị khóa sửa (thanh vàng Protected View ở trên cùng — bấm Enable Editing) hoặc người gửi đã khóa theo dõi bằng Lock Tracking kèm mật khẩu, khi đó bạn cần xin mật khẩu hoặc xin file chưa khóa từ người gửi, đừng cố phá khóa. Hướng dẫn chính thức: https://support.microsoft.com/Word/training/track-changes-in-word",
+      "steps": [
+        "Nhận biết đúng lúc cần dùng: bạn gửi bài, hợp đồng, báo cáo cho đồng nghiệp, thầy cô hay khách sửa và muốn biết họ đã thêm, xóa, đổi chỗ nào. Nếu sửa trực tiếp không bật tính năng này, file nhận về trông như bản gốc, bạn phải so từng dòng mới biết chỗ nào đã thay đổi.",
+        "Bước 1 — Bật trước khi gửi hoặc trước khi sửa: mở file trong Word, bấm thẻ Review trên thanh menu, trong nhóm Tracking bấm nút Track Changes (hoặc bấm phím tắt Ctrl + Shift + E). Nút sáng lên là đã bật. Muốn theo dõi thay đổi của mọi người, bấm mũi tên nhỏ dưới nút Track Changes rồi chọn For Everyone; chỉ theo dõi phần sửa của mình thì chọn Just Mine.",
+        "Bước 2 — Sửa như bình thường và đọc dấu vết: chữ bạn gõ thêm hiện màu khác kèm gạch chân, chữ bạn xóa không mất ngay mà bị gạch ngang, mỗi người sửa được Word gán một màu riêng. Nếu chỉ thấy một vạch đỏ ở lề trái, vào Review > nhóm Markup > ô chọn kiểu hiển thị, đổi từ Simple Markup sang All Markup để thấy rõ từng chỗ sửa ngay trong văn bản.",
+        "Bước 3 — Duyệt từng chỗ khi nhận file về: bấm Ctrl + Home để về đầu văn bản, vào Review > nhóm Tracking > bấm Next để nhảy tới chỗ sửa đầu tiên. Đọc xong, bấm Accept nếu đồng ý giữ lại hoặc Reject nếu muốn bỏ thay đổi đó; Word tự nhảy sang chỗ sửa kế tiếp. Cứ lặp lại Next → Accept/Reject cho tới khi hết, hợp với file có khoảng 5–30 chỗ sửa cần cân nhắc từng chỗ.",
+        "Bước 4 — Duyệt nhanh khi đã tin toàn bộ bản sửa: bấm mũi tên nhỏ dưới nút Accept rồi chọn Accept All Changes để giữ mọi thay đổi, hoặc mũi tên dưới nút Reject rồi chọn Reject All Changes để trả văn bản về như trước khi sửa. Trước khi bấm, nên lưu một bản sao dự phòng bằng File > Save As với tên thêm chữ '-ban-sua', vì Accept All xong là không tách lại được từng chỗ nữa.",
+        "Bước 5 — Kiểm tra sạch trước khi gửi bản cuối: vào Review > Reviewing Pane, chọn Reviewing Pane Vertical; khung hiện bên cạnh cho biết còn bao nhiêu thay đổi và bình luận chưa xử lý. Chỉ gửi đi khi con số này về 0. Lưu ý: chọn No Markup chỉ ẩn dấu vết cho đỡ rối mắt, không xóa chúng — người nhận mở file vẫn thấy lại, nên đừng dùng cách này thay cho Accept/Reject.",
+        "Test lại trong 2 phút: tạo file Word trắng, gõ 2–3 câu, bấm Ctrl + Shift + E bật Track Changes, sửa 1 từ và xóa 1 từ. Nếu thấy chữ mới có gạch chân, chữ xóa bị gạch ngang, rồi bấm Review > Next và Accept/Reject được từng chỗ, là bạn đã dùng đúng. Xong xuôi nhớ bấm lại Track Changes để tắt, tránh file sau tự ghi dấu vết ngoài ý muốn.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/Word/training/track-changes-in-word"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "word",
+        "track changes",
+        "theo doi thay doi word",
+        "accept reject word",
+        "sua bai word",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Word sửa bài, hợp đồng bằng Track Changes — thấy rõ ai sửa gì, bấm Accept giữ lại, Reject bỏ đi, khỏi so 2 file bằng mắt",
+      "id": 241,
+      "img": "assets/pc-word-track-changes.jpg"
     }
   ],
   "subs": {
