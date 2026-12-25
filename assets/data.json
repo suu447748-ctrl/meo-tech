@@ -7446,6 +7446,39 @@
       "title": "Điện thoại Android: ghi danh sách mua sắm, việc cần làm bằng Google Keep — tích ô khi xong, hẹn giờ nhắc, khỏi quên món nào",
       "id": 239,
       "img": "assets/dien-thoai-google-keep-danh-sach-nhac-viec.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Bạn chép ảnh từ điện thoại sang laptop, tên file toàn IMG_4839, DSC_0123 nhìn không biết tấm nào là tấm nào. Chỉ cần chọn hết, bấm F2 và gõ 1 tên chung, Windows tự đánh số thứ tự cho từng file, khỏi đổi tay từng tấm.",
+      "mins": 3,
+      "note": "Cách đổi tên này chỉ đổi tên hiển thị, không đụng tới nội dung file và không ảnh hưởng phần cứng máy. Nếu File Explorer bị treo, bấm F2 không phản hồi hoặc thư mục báo lỗi không mở được dù đã khởi động lại máy, hãy sao lưu dữ liệu quan trọng rồi mang máy tới tiệm kiểm tra ổ cứng. Hướng dẫn chính thức của Microsoft về File Explorer (mở bằng Win + E, menu chuột phải có Rename): https://support.microsoft.com/en-us/topic/ef370130-1cca-9dc5-e0df-2f7416fe1cb1",
+      "steps": [
+        "Nhận biết việc cần làm: thư mục có từ 10 file trở lên tên lộn xộn kiểu IMG_4839.jpg, IMG_4840.jpg và bạn muốn đổi thành tên dễ tìm như \"sua-dien-thoai (1).jpg\", \"sua-dien-thoai (2).jpg\"... Cách này có sẵn trong Windows 11, không cần cài thêm phần mềm.",
+        "Bước 1 — sắp xếp thứ tự trước khi đổi tên: bấm Win + E mở File Explorer, vào đúng thư mục. Bấm nút View trên thanh công cụ > chọn Details để xem dạng danh sách, rồi bấm vào tiêu đề cột Date modified (ngày sửa) hoặc Name để sắp xếp. Thứ tự đang hiển thị chính là thứ tự máy sẽ đánh số, nên hãy sắp đúng ý trước, ví dụ ảnh chụp trước đứng trước.",
+        "Bước 2 — chọn các file cần đổi tên: bấm Ctrl + A để chọn tất cả trong thư mục. Nếu chỉ đổi một phần, bấm vào file đầu, giữ Shift rồi bấm file cuối để chọn cả đoạn; hoặc giữ Ctrl rồi bấm từng file lẻ. Nhìn góc dưới bên trái cửa sổ, Windows hiện số mục đã chọn, ví dụ \"50 items selected\" — kiểm tra con số này khớp ý bạn rồi mới đi tiếp.",
+        "Bước 3 — đổi tên: bấm phím F2 (hoặc bấm chuột phải vào một file đang chọn > chọn Rename ở hàng biểu tượng trên cùng của menu). Gõ tên chung bạn muốn, ví dụ sua-dien-thoai, rồi bấm Enter. Đừng gõ thêm đuôi .jpg hay .docx ở cuối, máy tự giữ nguyên đuôi file gốc.",
+        "Bước 4 — kiểm tra kết quả: file đầu tiên mang tên sua-dien-thoai.jpg, các file còn lại tự thành sua-dien-thoai (2).jpg, sua-dien-thoai (3).jpg... kéo dài tới hết. Bấm vào cột Name để sắp xếp lại, mở thử 2–3 file đầu và cuối xem đúng thứ tự bạn muốn chưa.",
+        "Nếu đổi nhầm: bấm ngay Ctrl + Z trong cùng cửa sổ File Explorer để hoàn tác toàn bộ lần đổi tên, máy trả lại tên cũ cho tất cả file. Lưu ý chỉ hoàn tác được ngay sau đó; nếu bạn đã đóng cửa sổ hoặc làm thêm thao tác khác thì không quay lại được nữa, nên hãy kiểm tra ngay ở bước 4.",
+        "Mẹo đổi tên từng file liên tiếp cho nhanh: bấm F2, gõ tên cho file đầu, rồi thay vì bấm Enter, hãy bấm phím Tab — Windows lưu tên vừa gõ và tự chuyển sang ô đổi tên của file kế tiếp. Cứ gõ tên rồi Tab, 20 file chỉ mất khoảng 1 phút mà không phải bấm chuột từng file.",
+        "Tránh các lỗi hay gặp: tên file không được chứa 9 ký tự \\ / : * ? \" < > | — gõ vào máy sẽ báo lỗi và không cho lưu. Nếu trong thư mục đã có sẵn file trùng tên, Windows tự nhảy số tiếp theo chứ không ghi đè, nên không sợ mất file. Tên nên ngắn gọn, không dấu, dùng dấu gạch ngang thay khoảng trắng nếu hay gửi file qua Zalo/email.",
+        "Test thử trước khi làm thật: tạo 1 thư mục mới, chép 5 file bất kỳ vào, làm thử các bước trên. Thấy tên đổi đúng và bấm Ctrl + Z quay lại được thì mới áp dụng cho thư mục chính có hàng trăm file."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "doi ten hang loat",
+        "doi ten nhieu file",
+        "file explorer",
+        "f2",
+        "rename",
+        "phan mem"
+      ],
+      "title": "Laptop Windows 11: đổi tên hàng loạt ảnh, file trong File Explorer bằng F2 — chọn 50 tấm, gõ 1 tên, máy tự đánh số (1), (2), (3)",
+      "id": 240,
+      "img": "assets/laptop-doi-ten-hang-loat-file.jpg"
     }
   ],
   "subs": {
