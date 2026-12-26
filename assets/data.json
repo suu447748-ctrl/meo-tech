@@ -7539,6 +7539,37 @@
       "title": "Điện thoại Android: bật đèn flash nhấp nháy khi có cuộc gọi, thông báo — úp máy, tắt chuông vẫn biết có người gọi",
       "id": 242,
       "img": "assets/dien-thoai-den-flash-thong-bao.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Bạn hay mở 20–30 tab Edge rồi để đó cả buổi thì các tab nền vẫn ngốn RAM và CPU. Bật Sleeping tabs, đặt 15 phút không dùng là tab tự ngủ, bấm lại là mở tiếp ngay, máy nhẹ hơn mà không mất tab nào.",
+      "mins": 3,
+      "note": "Lưu ý: đừng để nội dung chưa lưu (bài viết dở, biểu mẫu chưa bấm Gửi) nằm trong tab nền quá lâu rồi trông cậy tab tự giữ — bạn nên bấm lưu trước khi chuyển tab. Nếu đã bật Sleeping tabs, đóng bớt tab thừa mà máy vẫn ì, quạt vẫn kêu to ngay cả khi chỉ mở 1–2 tab, hoặc pin tụt nhanh cả khi không mở trình duyệt, lúc đó mới nên mang máy ra tiệm kiểm tra pin, quạt và tản nhiệt. Hướng dẫn chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-us/edge/learn-about-performance-features-in-microsoft-edge",
+      "steps": [
+        "Nhận biết đúng bệnh: bạn mở khoảng 20–30 tab Microsoft Edge, chuyển tab thấy khựng 1–3 giây, quạt kêu to hơn, rút sạc thì pin tụt nhanh dù chỉ đọc 1 trang. Mở Task Manager bằng Ctrl + Shift + Esc, xem cột Memory: nếu Microsoft Edge chiếm phần lớn RAM (ví dụ máy 8 GB mà Edge đã ăn 3–4 GB) thì thủ phạm thường là các tab nền để quên, không phải máy hỏng.",
+        "Mở Microsoft Edge, bấm nút ba chấm ngang (Settings and more) ở góc trên bên phải > chọn Settings (Cài đặt). Cách nhanh hơn: gõ edge://settings/system vào thanh địa chỉ rồi bấm Enter.",
+        "Ở cột menu bên trái của trang Settings, bấm System and performance (Hệ thống và hiệu suất), rồi chọn mục Performance (Hiệu suất) ở phía trên trang.",
+        "Tìm công tắc Automatically put tabs to sleep (Tự động đưa tab vào trạng thái ngủ) và gạt sang On (Bật). Nếu công tắc bị mờ, không gạt được, máy có thể đang bị quản lý bởi công ty/trường học — trường hợp này bạn bỏ qua, đừng cố sửa registry.",
+        "Ngay dưới công tắc đó, bấm ô Put inactive tabs to sleep after a set time (Đưa tab không hoạt động vào trạng thái ngủ sau khoảng thời gian) và chọn 15 minutes (15 phút). Danh sách thường có các mốc từ 30 giây, 5 phút, 15 phút, 30 phút, 1 giờ tới 12 giờ: máy RAM 8 GB và hay mở nhiều tab thì để 15 phút; bạn chuyển qua lại giữa các tab liên tục thì để 30 phút hoặc 1 giờ cho đỡ phải chờ tab thức dậy.",
+        "Giữ riêng trang quan trọng không cho ngủ: vẫn ở mục Performance, kéo xuống Always keep these sites active (Luôn giữ các trang này hoạt động) > bấm Add site (Thêm trang) > dán địa chỉ đầy đủ của trang cần giữ, ví dụ trang email công việc hoặc trang đang tải file > bấm Add. Chỉ thêm 2–3 trang thật cần, thêm nhiều quá thì tính năng mất tác dụng.",
+        "Test lại: mở thử 5–10 trang tin tức, để yên không bấm vào các tab đó quá 15 phút, chỉ dùng 1 tab chính. Tab đã ngủ sẽ hiện vòng tròn chấm chấm quanh biểu tượng trang; bấm vào tab đó là nội dung hiện lại ngay, không phải tải lại từ đầu như tab đã bị đóng. Lưu ý tab đang phát nhạc/video, đang họp online dùng camera/mic hoặc đang chia sẻ màn hình thì Edge tự giữ không cho ngủ, đó là bình thường.",
+        "Nếu sau 1–2 ngày dùng bạn thấy tab ngủ quá sớm, quay lại Settings > System and performance > Performance, đổi mốc 15 phút thành 30 phút hoặc 1 giờ. Muốn tắt hẳn thì gạt Automatically put tabs to sleep sang Off, các tab sẽ thức như cũ."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "microsoft edge",
+        "sleeping tabs",
+        "tab tu ngu",
+        "edge ngan ram",
+        "tiet kiem pin laptop",
+        "phan mem"
+      ],
+      "title": "Laptop Microsoft Edge mở 20–30 tab mà máy ì, pin tụt nhanh: bật Sleeping tabs cho tab không dùng tự ngủ sau 15 phút",
+      "id": 243,
+      "img": "assets/laptop-edge-sleeping-tabs.jpg"
     }
   ],
   "subs": {
