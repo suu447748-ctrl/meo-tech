@@ -7600,6 +7600,35 @@
       "title": "PC Windows 11: họp online tiếng quá to, nhạc YouTube lại quá nhỏ — chỉnh âm lượng riêng từng ứng dụng bằng Volume mixer (Win + Ctrl + V)",
       "id": 244,
       "img": "assets/pc-volume-mixer-am-luong-tung-ung-dung.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn ở nhà một mình mà mỗi lần cầm máy lên lại phải nhập PIN hoặc quét vân tay? Bật Mở rộng mở khóa (Extend Unlock, tên cũ Smart Lock) có sẵn trong Cài đặt: mở khóa 1 lần, máy tự giữ trạng thái mở khóa khi bạn ở nhà, khi đồng hồ/tai nghe Bluetooth còn kết nối hoặc khi máy còn trong túi — tối đa 4 giờ mỗi lần, ra khỏi nhà là máy tự khóa lại.",
+      "mins": 4,
+      "note": "Lưu ý an toàn: Mở rộng mở khóa tiện nhưng kém an toàn hơn khóa PIN/vân tay thông thường — Google cảnh báo tín hiệu vị trí có thể bị sao chép hoặc giả mạo bằng thiết bị chuyên dụng, và bất kỳ ai cầm máy trong vùng tin cậy hoặc gần thiết bị đáng tin cậy đều mở được máy của bạn. Chỉ thêm nhà riêng, không thêm nơi công cộng; ứng dụng ngân hàng, ví điện tử vẫn nên để khóa riêng bằng PIN/vân tay trong chính ứng dụng đó. Không cần mang ra tiệm vì đây chỉ là cài đặt phần mềm: nếu không tìm thấy mục Mở rộng mở khóa, hãy cập nhật phần mềm trong Cài đặt > Hệ thống > Cập nhật hệ thống rồi tìm lại bằng ô tìm kiếm trong Cài đặt; chỉ mang ra tiệm khi máy không nhận PIN đúng của bạn hoặc cảm biến vân tay hỏng thật. Tên menu có thể khác đôi chút tùy hãng máy và phiên bản Android. Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/android/answer/9075927",
+      "steps": [
+        "Nhận biết lúc nên dùng: bạn hay để điện thoại trên bàn ở nhà, cứ 1–2 phút lại cầm lên xem tin nhắn, mỗi lần đều phải nhập PIN 6 số hoặc quét vân tay dù chẳng có ai lạ ở nhà. Mở rộng mở khóa (Extend Unlock, trước đây tên Smart Lock) giải quyết đúng việc này: bạn mở khóa bằng PIN/mẫu hình/mật khẩu 1 lần, sau đó máy tự giữ mở khóa trong điều kiện bạn chọn, tối đa 4 giờ liên tục rồi sẽ hỏi lại PIN. Đây là tính năng có sẵn của Android, không cần cài thêm ứng dụng.",
+        "Kiểm tra điều kiện trước: máy bắt buộc phải có khóa màn hình bằng PIN, mẫu hình hoặc mật khẩu — nếu bạn đang để khóa kiểu Vuốt (Swipe) hoặc Không có (None) thì mục Mở rộng mở khóa sẽ bị mờ hoặc không hiện. Vào Cài đặt > Bảo mật và quyền riêng tư > Khóa màn hình (tên menu có thể là Màn hình khóa) để đặt PIN trước. Lưu ý quan trọng: chỉ bật tính năng này ở nơi thật sự riêng tư như nhà riêng của bạn; đừng thêm địa điểm quán cà phê, văn phòng đông người hay nhà trọ có người ra vào, vì khi máy đang giữ mở khóa thì bất kỳ ai cầm máy lên cũng mở được.",
+        "Mở đúng chỗ cài đặt: mở ứng dụng Cài đặt, bấm Bảo mật và quyền riêng tư (Security and privacy) > Bảo mật và quyền riêng tư khác (More security and privacy) > Mở rộng mở khóa (Extend Unlock), rồi nhập PIN/mẫu hình/mật khẩu của bạn. Nếu không thấy mục Bảo mật và quyền riêng tư, tìm mục Bảo mật và vị trí (Security and location). Trên Samsung, đường đi thường là Cài đặt > Màn hình khóa và AOD > Mở rộng mở khóa. Mẹo nhanh: bấm vào ô tìm kiếm ở trên cùng của Cài đặt rồi gõ \"Mở rộng mở khóa\" hoặc \"Extend Unlock\".",
+        "Cách 1 — giữ mở khóa khi ở nhà (Địa điểm đáng tin cậy): trong màn hình Mở rộng mở khóa, bấm Địa điểm đáng tin cậy (Trusted places) > bật Sử dụng địa điểm đáng tin cậy cho Mở rộng mở khóa (Use trusted places for Extend Unlock), rồi thêm địa chỉ nhà của bạn theo hướng dẫn trên màn hình. Để máy nhận đúng vị trí, bạn cần bật Vị trí (Cài đặt > Vị trí > Sử dụng vị trí), bật Độ chính xác vị trí (Location Accuracy) và để Wi-Fi luôn bật — Google ghi rõ tính năng này hoạt động tốt nhất khi có Wi-Fi. Cần biết: vùng tin cậy là ước lượng, có thể lan ra bán kính tới khoảng 100 mét quanh nhà, tức là ra đầu ngõ máy vẫn có thể đang mở khóa.",
+        "Cách 2 — giữ mở khóa khi gần đồng hồ/tai nghe (Thiết bị đáng tin cậy): trong Mở rộng mở khóa, bấm Thiết bị đáng tin cậy (Trusted devices) > Thêm thiết bị đáng tin cậy (Add trusted device), chọn đồng hồ thông minh hoặc tai nghe Bluetooth bạn luôn đeo bên người (thiết bị phải đã ghép nối và đang kết nối). Từ đó, chừng nào thiết bị còn kết nối Bluetooth thì máy còn giữ mở khóa; bạn tháo đồng hồ để ở nhà rồi mang điện thoại đi thì máy sẽ khóa lại. Lưu ý: Bluetooth có thể kết nối xa tới khoảng 100 mét tùy máy và môi trường, nên đừng chọn loa Bluetooth để cố định ở quán hay ở văn phòng làm thiết bị đáng tin cậy.",
+        "Cách 3 — giữ mở khóa khi máy còn trong túi (Phát hiện trên cơ thể): trong Mở rộng mở khóa, bấm Phát hiện trên cơ thể (On-body detection) > bật Sử dụng tính năng Phát hiện trên cơ thể (Use On-body detection). Sau khi bạn mở khóa 1 lần, máy dùng cảm biến chuyển động để biết máy đang được cầm/để trong túi và giữ mở khóa; đặt máy xuống bàn thì máy tự khóa trong vòng tối đa khoảng 1 phút, còn khi bạn ngồi trên ô tô, xe buýt, tàu thì có thể mất 5–10 phút máy mới khóa. Tính năng này không phân biệt được bạn với người khác cầm máy, nên chỉ dùng khi bạn kiểm soát được chiếc điện thoại của mình.",
+        "Test lại cho chắc: mở khóa máy bằng PIN 1 lần, tắt màn hình bằng nút nguồn, đợi 10 giây rồi bấm nút nguồn bật màn hình lên — nếu ở nhà (hoặc đồng hồ còn kết nối) bạn vuốt lên là vào thẳng màn hình chính, trên màn hình khóa có biểu tượng ổ khóa đang mở, tức là đã bật đúng. Test ngược lại: tắt Bluetooth của đồng hồ hoặc đi ra khỏi nhà vài trăm mét, tắt màn hình rồi bật lại — máy phải hỏi PIN/vân tay như cũ. Nếu ở nhà mà máy vẫn hỏi PIN, kiểm tra lại 3 thứ: Vị trí đã bật chưa, Độ chính xác vị trí đã bật chưa, Wi-Fi có đang tắt không; sửa xong thì xóa địa điểm nhà cũ rồi thêm lại ngay tại nhà.",
+        "Khóa máy ngay khi cần và cách tắt hẳn: khi có khách lạ đến nhà hoặc bạn sắp đưa máy cho người khác, nhấn đồng thời nút Nguồn + nút Tăng âm lượng rồi bấm Khóa máy (Lockdown) — máy sẽ khóa ngay, tắt tạm Mở rộng mở khóa, vân tay/khuôn mặt và ẩn thông báo trên màn hình khóa cho tới lần mở khóa bằng PIN tiếp theo. Muốn tắt hẳn tính năng: vào Cài đặt > Bảo mật và quyền riêng tư > Bảo mật và quyền riêng tư khác > Mở rộng mở khóa, nhập PIN, tắt Phát hiện trên cơ thể, tắt Sử dụng địa điểm đáng tin cậy cho Mở rộng mở khóa và xóa hết thiết bị đáng tin cậy trong danh sách."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "mo rong mo khoa android",
+        "extend unlock",
+        "smart lock",
+        "dia diem dang tin cay",
+        "thiet bi dang tin cay"
+      ],
+      "title": "Điện thoại Android ở nhà cứ phải nhập PIN, quét vân tay liên tục: bật Mở rộng mở khóa (Extend Unlock) để máy tự giữ mở khóa khi ở nhà, gần đồng hồ",
+      "id": 245,
+      "img": "assets/dien-thoai-mo-rong-mo-khoa.jpg"
     }
   ],
   "subs": {
