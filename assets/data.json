@@ -7570,6 +7570,36 @@
       "title": "Laptop Microsoft Edge mở 20–30 tab mà máy ì, pin tụt nhanh: bật Sleeping tabs cho tab không dùng tự ngủ sau 15 phút",
       "id": 243,
       "img": "assets/laptop-edge-sleeping-tabs.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Âm lượng tổng của máy chỉ là một mức chung, còn Volume mixer cho bạn kéo riêng từng ứng dụng: để Zoom, Teams ở 100%, trình duyệt phát nhạc ở 30% và tắt hẳn tiếng game khi đang họp, không cần chỉnh qua chỉnh lại nút loa.",
+      "mins": 3,
+      "note": "Đây là tính năng có sẵn của Windows 11, bạn tự chỉnh trong vài phút, không cần mang máy ra tiệm. Chỉ nên mang ra tiệm kiểm tra khi mọi ứng dụng đều mất tiếng dù Volume mixer và âm lượng tổng đều ở 100%, đã thử đổi sang tai nghe hoặc loa khác vẫn không có tiếng, hoặc loa phát tiếng rè, nổ lụp bụp liên tục — khi đó khả năng cao là lỗi driver âm thanh hoặc phần cứng loa, không còn là chuyện chỉnh mức âm lượng nữa. Hướng dẫn chính thức: https://support.microsoft.com/en-us/windows/hardware/audio/fix-low-or-quiet-sound-in-windows",
+      "steps": [
+        "Nhận biết đúng lúc cần dùng: bạn đang họp Zoom hoặc Teams thì tiếng người nói rất to, nhưng mở YouTube, Spotify hay game thì lại nhỏ xíu, dù bạn đã kéo âm lượng loa ở góc phải màn hình lên 80–100%. Nguyên nhân thường không phải loa hỏng, mà là từng ứng dụng đang bị đặt mức âm lượng riêng khác nhau trong Volume mixer — có ứng dụng bị kéo xuống 10–20% từ trước nên nghe mãi không rõ.",
+        "Bước 1 — Mở nhanh Volume mixer: bấm tổ hợp phím Win + Ctrl + V, bảng Volume mixer hiện ngay ở góc phải dưới màn hình. Nếu máy chưa có phím tắt này, bạn bấm Win + I mở Settings, vào System > Sound, kéo xuống mục Advanced rồi bấm Volume mixer. Lưu ý: ứng dụng phải đang mở và đang phát tiếng (hoặc vừa phát tiếng) thì mới hiện trong danh sách, nên hãy mở sẵn Zoom, trình duyệt hay game trước khi vào chỉnh.",
+        "Bước 2 — Kéo mức riêng cho từng ứng dụng: trong bảng Volume mixer, mỗi ứng dụng có một thanh trượt riêng kèm con số phần trăm. Bạn kéo ứng dụng họp như Zoom, Teams lên 90–100% để nghe rõ, kéo trình duyệt phát nhạc xuống khoảng 25–40% làm nhạc nền, và kéo game xuống 0% hoặc bấm biểu tượng loa cạnh tên game để tắt tiếng hẳn khi đang họp. Thanh System ở trên cùng là tiếng hệ thống (tiếng thông báo, tiếng bấm), bạn để khoảng 50% là vừa, tránh tiếng 'ting' át mất tiếng người nói.",
+        "Bước 3 — Chọn loa riêng cho từng ứng dụng (khi bạn có cả loa ngoài lẫn tai nghe): bấm mũi tên mở rộng ở đầu dòng ứng dụng trong Volume mixer, ở ô Output device bạn chọn thiết bị muốn phát, ví dụ họp Zoom ra tai nghe, còn nhạc vẫn ra loa ngoài. Cách này tiện khi bạn họp mà người trong nhà vẫn nghe nhạc, hoặc ngược lại. Nếu không thấy tai nghe trong danh sách, kiểm tra tai nghe đã cắm chặt hoặc đã kết nối Bluetooth chưa rồi mở lại Volume mixer.",
+        "Bước 4 — Đặt lại từ đầu nếu chỉnh rối: kéo xuống cuối trang Volume mixer trong Settings > System > Sound, bấm nút Reset ở mục Reset sound devices and volumes for all apps. Windows sẽ đưa mọi ứng dụng về mức mặc định và cùng một thiết bị phát, bạn chỉ cần kéo lại 2–3 ứng dụng hay dùng theo Bước 2. Cách này cũng xử lý trường hợp một ứng dụng bị kẹt ở 0% mà bạn kéo mãi không lên tiếng.",
+        "Test lại trong 2 phút: mở cùng lúc một video YouTube và một ứng dụng họp hoặc một bài nhạc, bấm Win + Ctrl + V, kéo YouTube xuống 30% và ứng dụng còn lại lên 100%. Nếu tiếng hai bên to nhỏ tách bạch đúng như bạn kéo, và tắt tiếng một ứng dụng không làm mất tiếng ứng dụng kia, là bạn đã chỉnh đúng. Từ nay mỗi lần một ứng dụng bỗng nhỏ tiếng bất thường, bạn kiểm tra thanh trượt của nó trong Volume mixer trước khi nghĩ tới lỗi loa.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/windows/hardware/audio/fix-low-or-quiet-sound-in-windows"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "windows 11",
+        "volume mixer",
+        "am luong tung ung dung",
+        "win ctrl v",
+        "chinh am luong pc",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC Windows 11: họp online tiếng quá to, nhạc YouTube lại quá nhỏ — chỉnh âm lượng riêng từng ứng dụng bằng Volume mixer (Win + Ctrl + V)",
+      "id": 244,
+      "img": "assets/pc-volume-mixer-am-luong-tung-ung-dung.jpg"
     }
   ],
   "subs": {
