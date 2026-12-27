@@ -7696,6 +7696,33 @@
       "title": "PC: Excel danh sách khách hàng bị trùng tên, trùng số điện thoại — xóa dòng trùng bằng Remove Duplicates, giữ lại đúng 1 dòng",
       "id": 247,
       "img": "assets/pc-excel-remove-duplicates-xoa-dong-trung.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn cho người khác mượn máy xem ảnh mà sợ lộ ảnh riêng tư, ảnh giấy tờ? Google Photos có sẵn Thư mục bảo mật (Locked Folder): ảnh cho vào đó biến mất khỏi lưới ảnh, album, kỷ niệm và tìm kiếm, chỉ mở lại được bằng chính khóa màn hình của bạn — không cần cài thêm ứng dụng khóa ảnh lạ.",
+      "mins": 4,
+      "note": "Lưu ý an toàn: Thư mục bảo mật chỉ mạnh bằng khóa màn hình của bạn — người biết PIN, hoặc vân tay/khuôn mặt đã đăng ký trên máy, đều mở được; đừng thêm vân tay của người khác vào máy nếu bạn dùng thư mục này cho ảnh thật sự riêng tư. Trước khi khôi phục cài đặt gốc, gỡ Google Photos hoặc đổi máy, hãy kiểm tra lại công tắc Sao lưu Thư mục bảo mật đã bật chưa, vì ảnh chưa sao lưu sẽ mất vĩnh viễn và không tiệm nào lấy lại được. Không cần mang ra tiệm vì đây chỉ là cài đặt phần mềm: nếu không thấy mục Bảo mật trong Bộ sưu tập, bạn cập nhật Google Photos trong CH Play rồi mở lại; chỉ nhờ người rành hỗ trợ khi máy không nhận đúng PIN của bạn hoặc cảm biến vân tay hỏng thật — và tuyệt đối không đưa PIN, mật khẩu Google cho người lạ. Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/photos/answer/10694388?hl=en&co=GENIE.Platform%3DAndroid",
+      "steps": [
+        "Nhận biết lúc nên dùng: bạn có ảnh chụp CMND/CCCD, sổ ngân hàng, hóa đơn, ảnh gia đình riêng tư nằm lẫn trong thư viện. Mỗi lần đưa máy cho người khác xem 1 tấm ảnh, bạn lại lo họ vuốt sang tấm bên cạnh. Thư mục bảo mật (Locked Folder) trong Google Photos giải quyết đúng việc này: ảnh, video cho vào đó sẽ không hiện trong lưới ảnh, album, kỷ niệm (Memories), kết quả tìm kiếm, và ứng dụng khác có quyền xem ảnh cũng không lấy được. Khác với Kho lưu trữ (Archive) chỉ giấu khỏi lưới chính nhưng tìm kiếm vẫn ra, Thư mục bảo mật bắt buộc mở bằng khóa màn hình của máy.",
+        "Kiểm tra điều kiện trước: tính năng có trên máy Android 6 trở lên có ứng dụng Google Photos, và máy bắt buộc phải có khóa màn hình bằng PIN, mẫu hình, mật khẩu hoặc vân tay/khuôn mặt — nếu bạn đang để khóa kiểu Vuốt (Swipe) hoặc Không có (None) thì phải đặt khóa trước trong Cài đặt > Bảo mật và quyền riêng tư > Khóa màn hình. Lưu ý quan trọng: mật khẩu của Thư mục bảo mật chính là khóa màn hình của máy, không đặt được mật khẩu riêng; ai biết PIN của bạn thì người đó cũng mở được thư mục này, nên đừng chia sẻ PIN cho người khác.",
+        "Thiết lập lần đầu (khoảng 1 phút): mở ứng dụng Google Photos, ở thanh dưới cùng bấm Bộ sưu tập (Collections), kéo xuống dưới cùng bấm Bảo mật (Locked), rồi chọn Thiết lập Thư mục bảo mật (Set up Locked Folder) và làm theo hướng dẫn, xác thực bằng PIN/vân tay khi máy hỏi. Thư mục trống sẽ hiện dòng Chưa có gì ở đây (Nothing here yet) — vậy là thiết lập xong. Tên mục có thể ghi là Thư viện (Library) thay cho Bộ sưu tập tùy phiên bản ứng dụng, nhưng tên Bảo mật vẫn giữ nguyên.",
+        "Cho ảnh, video vào thư mục: quay về tab Ảnh (Photos), chạm và giữ khoảng 1 giây vào ảnh muốn giấu cho hiện dấu chọn, chạm thêm các ảnh khác nếu muốn giấu nhiều tấm cùng lúc (ví dụ chọn 10–20 tấm của cùng một đợt), rồi bấm Thêm vào (Add to) > Di chuyển vào Thư mục bảo mật (Move to Locked Folder) > Di chuyển (Move). Nếu chỉ giấu 1 tấm, bạn mở tấm ảnh đó lên rồi bấm Thêm vào > Di chuyển vào Thư mục bảo mật cũng được. Cần biết: khi di chuyển, ảnh bị gỡ khỏi thư viện trên máy; bản sao, bản đã chỉnh sửa và bản người khác chia sẻ cho bạn không tự chuyển theo — bạn phải tự kiểm tra và chuyển/xóa riêng từng bản đó, nếu không bản sao vẫn hiện ngoài thư viện.",
+        "Bật sao lưu cho thư mục — bước nhiều người bỏ qua rồi mất ảnh: nếu không bật sao lưu, ảnh trong Thư mục bảo mật chỉ nằm trên đúng chiếc máy này; bạn gỡ ứng dụng Google Photos, xóa dữ liệu ứng dụng hay khôi phục cài đặt gốc là mất vĩnh viễn, đổi máy mới cũng không thấy. Cách bật: bấm ảnh đại diện tài khoản ở góc trên bên phải > Cài đặt Photos (Photos settings) > Sao lưu (Backup) > Tùy chọn sao lưu (Backup options), kéo xuống dưới cùng mở Thư mục bảo mật (Locked Folder), xác thực khóa màn hình, rồi gạt bật Sao lưu Thư mục bảo mật (Back up Locked Folder). Điều kiện: bạn phải bật Sao lưu cho toàn bộ Google Photos trước thì mới bật được sao lưu riêng cho thư mục này. Khi đã bật, bạn mở được thư mục trên máy khác hoặc trên máy tính tại photos.google.com khi đăng nhập cùng tài khoản Google.",
+        "Test lại cho chắc trong 2 phút: chụp 1 ảnh màn hình bất kỳ, cho vào Thư mục bảo mật theo bước trên, rồi quay về tab Ảnh kiểm tra — ảnh đó phải biến mất khỏi lưới ảnh; bấm biểu tượng tìm kiếm gõ thử nội dung liên quan cũng không được ra kết quả. Sau đó vào Bộ sưu tập > Bảo mật, xác thực PIN/vân tay, thấy ảnh nằm trong đó là đúng. Test thêm: mở ứng dụng thư viện mặc định của máy (Gallery) hoặc mở Zalo/Facebook bấm đính kèm ảnh — ảnh trong Thư mục bảo mật không được xuất hiện trong danh sách chọn ảnh.",
+        "Lấy ảnh ra lại khi cần gửi: vào Bộ sưu tập > Bảo mật, xác thực khóa màn hình, chạm và giữ các ảnh muốn lấy ra, rồi bấm Di chuyển (Move) ở dưới cùng để đưa ảnh về lại thư viện chính. Lý do phải lấy ra trước: ảnh đang trong Thư mục bảo mật không chia sẻ được, không thêm vào album được, không chỉnh sửa được và trên Android còn không chụp màn hình được — đây là chủ đích của Google để tránh lộ ảnh. Muốn xóa hẳn thì cũng vào thư mục, chọn ảnh rồi bấm Xóa vĩnh viễn; ảnh trong thư mục không đi qua Thùng rác nên xóa là mất luôn, bạn cân nhắc kỹ trước khi bấm."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "thu muc bao mat google photos",
+        "locked folder",
+        "an anh rieng tu android",
+        "khoa anh bang van tay"
+      ],
+      "title": "Điện thoại Android: ảnh riêng tư cho vào Thư mục bảo mật của Google Photos — vân tay/PIN mới mở được, không hiện trong thư viện hay tìm kiếm",
+      "id": 248,
+      "img": "assets/dien-thoai-thu-muc-bao-mat-google-photos.jpg"
     }
   ],
   "subs": {
