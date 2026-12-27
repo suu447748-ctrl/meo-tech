@@ -7629,6 +7629,39 @@
       "title": "Điện thoại Android ở nhà cứ phải nhập PIN, quét vân tay liên tục: bật Mở rộng mở khóa (Extend Unlock) để máy tự giữ mở khóa khi ở nhà, gần đồng hồ",
       "id": 245,
       "img": "assets/dien-thoai-mo-rong-mo-khoa.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Tay đang bận, chuột hết pin hay bạn muốn mở ứng dụng, cuộn trang, bấm nút mà không chạm máy: bật Voice Access có sẵn trong Windows 11, đọc lệnh tiếng Anh ngắn là máy làm theo. Lưu ý quan trọng: tính năng này chưa có tiếng Việt, lệnh phải đọc bằng tiếng Anh.",
+      "mins": 4,
+      "note": "Lưu ý: vì lệnh phải đọc bằng tiếng Anh nên Voice Access hợp nhất khi bạn cần rảnh tay mở ứng dụng, cuộn trang, bấm nút đơn giản; soạn văn bản tiếng Việt dài thì vẫn dùng bàn phím hoặc Voice Typing (Win + H) như thường. Đừng bật Voice Access rồi để máy ở nơi đông người nói chuyện, máy có thể nghe nhầm và tự thao tác. Nếu đã bật đúng đường dẫn, đã cho phép micro ở Privacy & security > Microphone mà thanh Voice Access vẫn không hiện, hoặc micro không thu được tiếng nào kể cả khi gọi Zalo/Teams thử, lúc đó mới nên mang máy ra tiệm kiểm tra micro và driver âm thanh. Hướng dẫn chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-us/accessibility/windows/voice-access/set-up-voice-access",
+      "steps": [
+        "Nhận biết đúng nhu cầu và điều kiện: bạn muốn mở ứng dụng, chuyển cửa sổ, cuộn trang, bấm nút mà không dùng chuột/bàn phím. Voice Access khác Voice Typing (Win + H) ở chỗ Voice Typing chỉ gõ chữ vào ô nhập, còn Voice Access điều khiển cả máy. Tính năng cần Windows 11 phiên bản 22H2 trở lên: bấm Win + I mở Settings (Cài đặt) > System > About, xem dòng Version; nếu thấp hơn 22H2 thì vào Windows Update cập nhật trước. Và nhớ kỹ: Voice Access hiện chưa hỗ trợ tiếng Việt — các ngôn ngữ có sẵn gồm tiếng Anh (Mỹ, Anh, Ấn Độ...), Tây Ban Nha, Đức, Pháp, Trung, Nhật, Ý — nên bạn sẽ đọc lệnh bằng tiếng Anh, ví dụ \"Open Edge\".",
+        "Bật Voice Access: bấm Win + I > chọn Accessibility (Trợ năng) ở cột trái > cuộn xuống nhóm Interaction, bấm Speech > gạt công tắc Voice access sang On. Cách khác: bấm phím Win, gõ voice access rồi chọn Open. Nếu muốn lần sau máy tự bật sẵn, tích thêm ô \"Start voice access after you sign into your PC\" (tự chạy sau khi đăng nhập) ngay dưới công tắc đó.",
+        "Thiết lập lần đầu (cần Internet đúng 1 lần): màn hình chào hiện ra, ở ô chọn ngôn ngữ bạn chọn English (United States) rồi bấm Agree and continue. Máy sẽ tải gói nhận diện giọng nói về, thường mất vài phút tùy mạng; tải xong thì dùng được cả khi không có Internet. Tiếp theo ở màn hình Setup microphone, kiểm tra đúng micro của laptop đang được chọn, nói thử vài tiếng xem cột âm lượng có nhảy không, rồi bấm Continue để xem hướng dẫn tương tác ngắn (khoảng 2–3 phút, nên xem hết 1 lần cho quen lệnh).",
+        "Nếu máy không nghe thấy bạn nói: vào Settings > Privacy & security > Microphone, bật cả hai công tắc \"Let apps access your microphone\" và \"Let desktop apps access your microphone\". Ngồi cách laptop khoảng 30–60 cm, nói rõ từng chữ, tránh tiếng quạt/TV ồn phía sau. Khi Voice Access đang chạy, một thanh ngang cố định ở trên cùng màn hình cho bạn thấy máy nghe được gì — bạn nói gì, chữ hiện ngay trên thanh đó, sai là biết ngay.",
+        "Học 6 lệnh dùng nhiều nhất (đọc bằng tiếng Anh): \"Voice access wake up\" để đánh thức khi máy đang ngủ nghe, \"Voice access sleep\" để tạm dừng nghe, \"Open Edge\" (thay Edge bằng tên ứng dụng khác như Word, Excel, Calculator) để mở ứng dụng, \"Switch to Edge\" để chuyển sang cửa sổ đang mở, \"Scroll down\" / \"Scroll up\" để cuộn trang, \"Close Edge\" để đóng ứng dụng. Đọc xong mỗi lệnh, chờ khoảng 1 giây cho máy làm rồi mới đọc lệnh tiếp theo.",
+        "Bấm bất cứ nút nào mà không biết tên nút: nói \"Show numbers\" — máy đánh số lên mọi mục bấm được trên màn hình, bạn đọc số của mục muốn bấm, ví dụ \"Click 7\" hoặc đọc riêng số \"Seven\". Muốn chỉ đánh số trong cửa sổ đang dùng thì nói \"Show numbers here\", chỉ thanh tác vụ thì \"Show numbers on taskbar\"; xong việc nói \"Hide numbers\" để tắt số. Gặp điểm không có nút nào để đánh số, nói \"Show grid\" để hiện lưới ô đánh số, đọc số ô để phóng dần vào đúng điểm rồi nói \"Click\".",
+        "Test lại trong 2 phút: nói \"Voice access wake up\", rồi \"Open Calculator\", chờ máy tính mở ra, nói \"Show numbers\" và đọc số của một phím số bất kỳ xem máy có bấm đúng không, cuối cùng nói \"Close Calculator\" và \"Voice access sleep\". Làm đúng cả 5 lệnh này là bạn đã dùng được phần cốt lõi. Khi không dùng nữa, nói \"Turn off voice access\" hoặc vào lại Settings > Accessibility > Speech tắt công tắc Voice access, tránh máy nghe nhầm tiếng TV rồi tự mở ứng dụng."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "voice access",
+        "dieu khien bang giong noi",
+        "giong noi",
+        "tro nang",
+        "accessibility",
+        "microphone",
+        "show numbers",
+        "open edge"
+      ],
+      "title": "Laptop Windows 11: điều khiển máy bằng giọng nói với Voice Access — nói \"Open Edge\", \"Show numbers\" là máy tự bấm, khỏi chạm chuột",
+      "id": 246,
+      "img": "assets/laptop-voice-access-dieu-khien-giong-noi.jpg"
     }
   ],
   "subs": {
