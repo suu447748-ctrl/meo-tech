@@ -7662,6 +7662,40 @@
       "title": "Laptop Windows 11: điều khiển máy bằng giọng nói với Voice Access — nói \"Open Edge\", \"Show numbers\" là máy tự bấm, khỏi chạm chuột",
       "id": 246,
       "img": "assets/laptop-voice-access-dieu-khien-giong-noi.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Bạn gộp danh sách từ nhiều file nên một khách hàng xuất hiện 2–3 lần? Hãy tô màu dòng trùng để kiểm tra trước, rồi dùng Data > Remove Duplicates chọn đúng cột làm chuẩn để Excel giữ lại dòng đầu tiên và xóa các dòng lặp.",
+      "mins": 4,
+      "note": "Lưu ý: Remove Duplicates không phân biệt được hai khách hàng thật sự dùng chung một số điện thoại, cũng không tự hiểu 0901234567 và +84901234567 là cùng một số. Nếu danh sách là dữ liệu bán hàng, kế toán hoặc chấm công quan trọng, hãy giữ sheet gốc và kiểm tra các dòng bị xóa trước khi gửi file đi. Việc này làm hoàn toàn trong Excel, không cần mang máy ra tiệm; chỉ cần nhờ người rành Excel kiểm tra lại khi tiêu chí trùng chưa rõ, vì chọn sai cột chuẩn có thể xóa nhầm khách hàng thật.",
+      "steps": [
+        "Nhận biết đúng việc cần làm: ví dụ danh sách có 500 dòng nhưng cùng một số điện thoại xuất hiện 2–3 lần do bạn gộp file Zalo, Facebook và file bán hàng. Nếu chỉ trùng số điện thoại mà tên hoặc địa chỉ khác nhau, bạn phải quyết định trước cột nào là chuẩn: thường chọn Số điện thoại hoặc Mã khách hàng, không chọn cột Họ tên vì hai người khác nhau vẫn có thể trùng tên.",
+        "Sao lưu trước khi xóa: chuột phải vào tên sheet ở dưới cùng > Move or Copy > tích Create a copy > OK, rồi đổi tên sheet bản sao thành Goc-2026-12-27. Remove Duplicates xóa dòng thật, không phải ẩn dòng; nếu xóa nhầm sau khi đã đóng file, sheet gốc này là đường cứu dữ liệu.",
+        "Tô màu để xem trước các ô trùng: bấm vào ô đầu tiên của cột Số điện thoại, nhấn Ctrl + Shift + Mũi tên xuống để chọn tới cuối cột, vào Home > Conditional Formatting > Highlight Cells Rules > Duplicate Values > chọn Light Red Fill with Dark Red Text > OK. Các số bị lặp sẽ đỏ lên; bạn kiểm tra thử 5–10 số đỏ bằng Ctrl + F, gõ số đó rồi bấm Find All để xem Excel báo có bao nhiêu kết quả.",
+        "Chuẩn hóa số điện thoại trước khi lọc: kiểm tra các số có dấu cách thừa ở đầu/cuối hoặc mất số 0 đầu, ví dụ 0901234567 và 901234567 sẽ bị Excel coi là khác nhau. Nếu cột số đang lưu dạng chữ, giữ nguyên số 0; nếu bạn thấy tam giác xanh ở góc ô, đừng bấm Convert to Number hàng loạt vì số điện thoại 10 số sẽ mất số 0 đầu.",
+        "Chọn đúng vùng dữ liệu: bấm vào ô A1 của bảng, nhấn Ctrl + A để chọn toàn bộ bảng liên tục. Kiểm tra dòng 1 phải là tiêu đề như Họ tên, Số điện thoại, Địa chỉ; không để dòng trống chen giữa bảng, vì Excel có thể chỉ chọn phần phía trên dòng trống và bỏ sót phần dưới.",
+        "Mở công cụ xóa trùng: vào thẻ Data > nhóm Data Tools > Remove Duplicates. Trong hộp thoại, tích My data has headers nếu dòng 1 là tiêu đề. Bấm Unselect All để bỏ chọn tất cả cột, sau đó chỉ tích cột Số điện thoại nếu bạn muốn mỗi số điện thoại chỉ còn 1 dòng; nếu muốn chỉ xóa khi toàn bộ dòng giống hệt nhau, bấm Select All để tích mọi cột.",
+        "Bấm OK và đọc kỹ thông báo kết quả: Excel sẽ báo dạng “X duplicate values found and removed; Y unique values remain”, tức đã xóa X dòng trùng và còn Y dòng duy nhất. Ghi lại 2 con số này, bấm OK để đóng thông báo. Excel giữ lại dòng xuất hiện đầu tiên và xóa các dòng trùng phía sau, nên nếu dòng đầu thiếu địa chỉ còn dòng sau đầy đủ, bạn cần sắp xếp hoặc sửa dữ liệu trước khi chạy lại từ sheet gốc.",
+        "Test lại sau khi xóa: bấm vào ô cuối cột Số điện thoại, nhìn thanh trạng thái ở góc dưới Excel để xem Count; hoặc chọn cột rồi nhấn Ctrl + Shift + Mũi tên xuống. Lấy 3 số từng bị tô đỏ, nhấn Ctrl + F > Find All, mỗi số đúng chuẩn chỉ còn 1 kết quả. Kiểm tra thêm tổng số dòng: số dòng ban đầu trừ X dòng đã xóa phải khớp số dòng còn lại, không lệch.",
+        "Nếu kết quả sai, nhấn Ctrl + Z ngay để hoàn tác, hoặc xóa sheet đã lọc và làm lại từ sheet Goc-2026-12-27 với tiêu chí khác, ví dụ tích thêm cột Họ tên bên cạnh Số điện thoại. Chỉ lưu file chính thức bằng Ctrl + S sau khi đã kiểm tra xong; giữ sheet gốc ít nhất vài ngày trước khi xóa.",
+        "Hướng dẫn từng bước chính thức của Microsoft về tìm và xóa giá trị trùng trong Excel: https://support.microsoft.com/en-us/excel/find-and-remove-duplicates"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "excel",
+        "remove duplicates",
+        "xoa dong trung excel",
+        "loc trung excel",
+        "trung so dien thoai",
+        "danh sach khach hang",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Excel danh sách khách hàng bị trùng tên, trùng số điện thoại — xóa dòng trùng bằng Remove Duplicates, giữ lại đúng 1 dòng",
+      "id": 247,
+      "img": "assets/pc-excel-remove-duplicates-xoa-dong-trung.jpg"
     }
   ],
   "subs": {
