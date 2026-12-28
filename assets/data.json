@@ -7723,6 +7723,40 @@
       "title": "Điện thoại Android: ảnh riêng tư cho vào Thư mục bảo mật của Google Photos — vân tay/PIN mới mở được, không hiện trong thư viện hay tìm kiếm",
       "id": 248,
       "img": "assets/dien-thoai-thu-muc-bao-mat-google-photos.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop Windows 11: hay chạm nhầm Caps Lock viết HOA cả đoạn, Num Lock tắt làm gõ số không ra — bật Toggle Keys cho máy kêu bíp mỗi lần chạm",
+      "excerpt": "Bật Toggle Keys trong Trợ năng của Windows 11, mỗi lần bạn chạm Caps Lock, Num Lock hay Scroll Lock máy sẽ kêu một tiếng bíp: tiếng cao là vừa BẬT, tiếng trầm là vừa TẮT, nghe là biết ngay khỏi nhìn đèn.",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "toggle keys",
+        "caps lock",
+        "num lock",
+        "scroll lock",
+        "viet hoa",
+        "phim khoa",
+        "tro nang",
+        "accessibility",
+        "ban phim"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết đúng lỗi này: bạn đang gõ bình thường bỗng cả đoạn thành CHỮ HOA vì ngón tay chạm nhầm Caps Lock (phím nằm ngay trên phím Shift trái), hoặc gõ dãy số ở cụm phím số bên phải mà không ra số vì Num Lock đang tắt, hoặc bấm phím mũi tên thì cả trang cuộn theo vì Scroll Lock đang bật. Nhiều laptop không có đèn báo Caps Lock/Num Lock, có đèn thì cũng nhỏ xíu, nên bạn thường gõ sai cả một đoạn dài mới phát hiện. Toggle Keys là tính năng Trợ năng có sẵn của Windows: bật lên thì mỗi lần chạm 1 trong 3 phím khóa đó, máy kêu một tiếng bíp báo cho bạn biết ngay.",
+        "Bật Toggle Keys (làm 1 lần, khoảng 1 phút): bấm Win + U để mở thẳng trang Accessibility (Trợ năng), hoặc bấm Win + I mở Settings (Cài đặt) rồi chọn Accessibility ở cột trái. Cuộn xuống nhóm Interaction, bấm mục Keyboard (Bàn phím). Tìm dòng Toggle keys và gạt công tắc sang On. Không cần khởi động lại máy, bật xong dùng được ngay. Nếu giao diện Windows của bạn là tiếng Việt, các mục tương ứng là: Cài đặt > Trợ năng > Bàn phím > Phím chuyển đổi (Toggle keys).",
+        "Nghe để phân biệt BẬT hay TẮT: tiếng bíp CAO (nghe thanh, chói hơn) nghĩa là phím khóa vừa được BẬT, tiếng bíp TRẦM (nghe đục, thấp hơn) nghĩa là vừa TẮT. Áp dụng cho cả 3 phím Caps Lock, Num Lock và Scroll Lock. Ví dụ bạn đang gõ mà nghe tiếng bíp cao thì biết ngay mình vừa chạm Caps Lock, bấm lại Caps Lock một lần nữa — nghe tiếng trầm là đã tắt, gõ tiếp bình thường, khỏi phải xóa cả đoạn chữ hoa viết lại.",
+        "Cách bật/tắt nhanh không cần mở Cài đặt: nếu bàn phím laptop của bạn có phím Num Lock riêng (thường ở cụm phím số bên phải của laptop 15,6 inch trở lên), hãy nhấn giữ Num Lock đủ 5 giây. Một hộp thoại hiện ra hỏi có bật Toggle Keys không, bấm Yes (Có) là xong. Muốn tắt nhanh cũng giữ Num Lock 5 giây lần nữa. Lưu ý: laptop mỏng nhẹ 13–14 inch thường không có phím Num Lock riêng nên cách giữ phím này không dùng được — bạn cứ bật/tắt bằng công tắc trong Cài đặt như bước trên. Nếu giữ 5 giây mà không thấy hộp thoại nào, vào lại Settings > Accessibility > Keyboard, bấm vào dòng Toggle keys để mở rộng và tích ô cho phép dùng phím tắt (Keyboard shortcut for Toggle keys) rồi thử lại.",
+        "Test lại trong 30 giây: mở Notepad hoặc Word, bấm Caps Lock — nghe tiếng bíp cao, gõ thử vài chữ sẽ ra CHỮ HOA; bấm Caps Lock lần nữa — nghe tiếng trầm, gõ lại ra chữ thường. Làm tương tự với Num Lock: tắt Num Lock (tiếng trầm) thì cụm phím số bên phải gõ không ra số, bật lên (tiếng cao) thì gõ số bình thường. Nghe rõ cả hai tiếng cao/thấp là cài đặt đã đúng.",
+        "Không nghe thấy tiếng bíp thì kiểm tra 3 chỗ này: một là âm lượng máy — bấm biểu tượng loa ở góc phải thanh tác vụ, kéo âm lượng lên khoảng 40–60% và chắc chắn không bị tắt tiếng (Mute), vì tiếng bíp đi theo loa chính của máy; hai là tai nghe — nếu bạn đang cắm tai nghe hoặc kết nối loa Bluetooth, tiếng bíp phát qua tai nghe/loa đó chứ không phát ra loa laptop; ba là công tắc Toggle keys — vào lại Settings > Accessibility > Keyboard xem công tắc còn ở On không, vì giữ Num Lock 5 giây lúc nào đó cũng có thể đã tắt nó đi. Kiểm tra xong bấm Caps Lock test lại.",
+        "Hướng dẫn từng bước chính thức của Microsoft (trang Make your mouse, keyboard, and other input devices easier to use, mục Make the keyboard easier to use): https://support.microsoft.com/en-us/topic/1c313f8f-8bc3-4e1c-c1c8-efe173a94845"
+      ],
+      "note": "Lưu ý: Toggle Keys chỉ kêu báo khi bạn chạm phím khóa, nó không tự sửa chữ hoa đã gõ sai và không khóa cứng phím Caps Lock — bạn vẫn bấm Caps Lock để viết hoa tiêu đề như bình thường được. Nếu bạn đã bật Toggle Keys, âm lượng để 40–60% mà bấm Caps Lock vẫn không kêu, đồng thời phím Caps Lock/Num Lock cũng không còn tác dụng (gõ không đổi hoa/thường), thì khả năng cao là phím hoặc mạch bàn phím có vấn đề thật — lúc đó bạn nên mang máy ra tiệm kiểm tra bàn phím, đừng tự tháo máy. Còn nếu chỉ đơn giản là hay chạm nhầm, bật tính năng này là đủ, không cần mang ra tiệm.",
+      "id": 249,
+      "img": "assets/laptop-toggle-keys-caps-lock-bip.jpg"
     }
   ],
   "subs": {
