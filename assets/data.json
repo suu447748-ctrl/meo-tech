@@ -7790,6 +7790,37 @@
       "title": "PC: Excel gửi file cho người khác nhập số mà sợ họ xóa nhầm công thức — khóa ô công thức bằng Protect Sheet, chỉ chừa ô trống cho nhập",
       "id": 250,
       "img": "assets/pc-excel-khoa-o-cong-thuc-protect-sheet.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Một bản cập nhật vài trăm MB chạy bằng dữ liệu di động là gói cước tụt thấy rõ. Vào Google Play > ảnh hồ sơ > Cài đặt > Lựa chọn ưu tiên về mạng > Tự động cập nhật ứng dụng, chọn Chỉ qua Wi-Fi là máy chỉ cập nhật khi nối Wi-Fi nhà.",
+      "mins": 3,
+      "note": "Không cần mang ra tiệm cho việc này. Chỉ cần nhờ thợ khi Google Play không mở được, báo lỗi đăng nhập tài khoản, hoặc máy không nối được Wi-Fi nhà dù đã thử quên mạng và nối lại — lúc đó mang máy tới tiệm để kiểm tra phần mềm và Wi-Fi.",
+      "steps": [
+        "Nhận biết đúng nguyên nhân: bạn không tải gì nặng mà dung lượng 4G/5G vẫn tụt, máy nóng và chậm từng lúc, mở Google Play thì thấy hàng loạt ứng dụng vừa cập nhật. Nhiều ứng dụng mỗi bản cập nhật nặng 50–300 MB, cộng dồn 10 ứng dụng là vài GB dữ liệu di động đi mất nếu máy đang để cập nhật qua bất kỳ mạng nào.",
+        "Mở ứng dụng Cửa hàng Google Play, bấm biểu tượng hồ sơ (ảnh đại diện tài khoản) ở góc trên bên phải. Trong menu hiện ra, bấm Cài đặt.",
+        "Trong Cài đặt, bấm Lựa chọn ưu tiên về mạng, rồi bấm Tự động cập nhật ứng dụng. Một bảng chọn hiện ra với các lựa chọn: Qua bất kỳ mạng nào, Chỉ qua Wi-Fi, Không tự động cập nhật ứng dụng (một số máy còn có Cập nhật bằng một lượng dữ liệu di động hạn chế).",
+        "Chọn Chỉ qua Wi-Fi rồi bấm Xong/OK nếu máy hỏi xác nhận. Từ lúc này, Google Play chỉ tự tải bản cập nhật khi máy đang nối Wi-Fi; ra đường dùng 4G/5G, ứng dụng giữ nguyên phiên bản cũ, không âm thầm ăn dữ liệu nữa.",
+        "Muốn chắc ăn hơn nữa với gói cước ít: chọn Không tự động cập nhật ứng dụng. Khi đó không bản cập nhật nào tự chạy cả, bạn tự quyết lúc nào cập nhật — đổi lại phải nhớ kiểm tra tay khoảng 1 lần mỗi tuần để không bỏ lỡ bản vá bảo mật.",
+        "Cập nhật tay khi về nhà có Wi-Fi: mở Google Play > biểu tượng hồ sơ > Quản lý ứng dụng và thiết bị. Ở mục Đã có bản cập nhật, bấm Xem chi tiết để xem danh sách, bấm Cập nhật cạnh từng ứng dụng bạn muốn, hoặc bấm Cập nhật tất cả để cập nhật một lượt.",
+        "Ngoại lệ cho 1 ứng dụng quan trọng (ví dụ ứng dụng ngân hàng hay Zalo bạn muốn luôn mới nhất): tìm ứng dụng đó trong Google Play, mở trang chi tiết của nó, bấm biểu tượng ba chấm ở góc trên bên phải và tick Bật tự động cập nhật. Ứng dụng này sẽ tự cập nhật kể cả khi cài đặt chung đang tắt, các ứng dụng còn lại vẫn theo cài đặt chung.",
+        "Test lại: tắt Wi-Fi, chỉ để 4G/5G, vào Google Play > Quản lý ứng dụng và thiết bị xem còn ứng dụng chờ cập nhật không — để yên máy 15–30 phút, các ứng dụng đó không tự tải xuống nữa là cài đặt đã ăn. Bật lại Wi-Fi nhà, máy sẽ tự cập nhật dần khi rảnh và đang sạc.",
+        "Lưu ý: cài đặt này chỉ chặn cập nhật ứng dụng trong Google Play, không chặn sao lưu ảnh, đồng bộ hay tải file trong ứng dụng khác. Nếu dữ liệu vẫn tụt nhanh, kiểm tra thêm mục sử dụng dữ liệu của từng ứng dụng trong Cài đặt của máy để tìm đúng thủ phạm.",
+        "Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/googleplay/answer/113412?hl=vi"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "tu dong cap nhat ung dung google play",
+        "chi cap nhat qua wifi",
+        "tat cap nhat bang 4g 5g",
+        "google play auto update",
+        "tiet kiem du lieu di dong"
+      ],
+      "title": "Điện thoại Android: ứng dụng tự cập nhật ăn hết 4G/5G — đặt Google Play chỉ cập nhật khi có Wi-Fi",
+      "id": 251,
+      "img": "assets/dien-thoai-cap-nhat-ung-dung-chi-wifi.jpg"
     }
   ],
   "subs": {
