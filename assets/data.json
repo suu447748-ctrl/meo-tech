@@ -7757,6 +7757,39 @@
       "note": "Lưu ý: Toggle Keys chỉ kêu báo khi bạn chạm phím khóa, nó không tự sửa chữ hoa đã gõ sai và không khóa cứng phím Caps Lock — bạn vẫn bấm Caps Lock để viết hoa tiêu đề như bình thường được. Nếu bạn đã bật Toggle Keys, âm lượng để 40–60% mà bấm Caps Lock vẫn không kêu, đồng thời phím Caps Lock/Num Lock cũng không còn tác dụng (gõ không đổi hoa/thường), thì khả năng cao là phím hoặc mạch bàn phím có vấn đề thật — lúc đó bạn nên mang máy ra tiệm kiểm tra bàn phím, đừng tự tháo máy. Còn nếu chỉ đơn giản là hay chạm nhầm, bật tính năng này là đủ, không cần mang ra tiệm.",
       "id": 249,
       "img": "assets/laptop-toggle-keys-caps-lock-bip.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "File báo cáo, bảng lương, phiếu nhập hàng gửi đi mà người nhận gõ đè lên ô công thức là cả bảng sai theo. Bạn chỉ cần mở khóa đúng các ô cho nhập, rồi bật Protect Sheet: ô công thức bấm vào cũng không sửa được, ô nhập vẫn gõ bình thường.",
+      "mins": 4,
+      "note": "Mang ra tiệm hoặc nhờ người rành Excel khi: file đã bị người khác khóa Protect Sheet mà bạn không có mật khẩu (đừng tải phần mềm bẻ khóa lạ trên mạng, dễ dính virus); hoặc file mở lên báo lỗi, công thức cho kết quả sai hàng loạt dù ô nhập đúng — lúc đó cần kiểm tra lại công thức gốc chứ không phải do khóa trang. Hướng dẫn chính thức: https://support.microsoft.com/en-us/excel/protect-a-worksheet",
+      "steps": [
+        "Nhận biết đúng nhu cầu: bạn có file Excel mẫu (bảng lương, báo cáo bán hàng, phiếu nhập kho) trong đó cột Thành tiền, Tổng cộng là công thức, còn cột Số lượng, Đơn giá là ô để người khác nhập. Bạn muốn người nhận chỉ nhập được vào ô trống, không gõ đè, không xóa được công thức. Excel làm việc này trong 2 bước: mở khóa ô cho nhập trước, rồi khóa cả trang sau — làm ngược thứ tự là khóa luôn cả ô nhập.",
+        "Bước 1 — chọn các ô cho phép nhập: mở file, bấm vào tab trang tính cần khóa ở dưới cùng. Kéo chuột chọn vùng ô nhập, ví dụ C2:C50 (cột Số lượng) và D2:D50 (cột Đơn giá). Muốn chọn nhiều vùng rời nhau, giữ phím Ctrl rồi kéo chọn từng vùng. Mẹo dễ nhìn: tô nền vàng nhạt cho các ô nhập này trước (tab Home > nút Fill Color hình thùng sơn) để người nhận biết ngay chỗ nào được gõ.",
+        "Bước 2 — mở khóa các ô vừa chọn: khi vùng ô nhập vẫn đang được chọn, bấm Ctrl + 1 để mở hộp Format Cells, bấm tab Protection ở trên cùng, bỏ dấu tick ở ô Locked, rồi bấm OK. Lưu ý quan trọng: mặc định mọi ô trong Excel đều đang ở trạng thái Locked, nhưng khóa chỉ có tác dụng sau khi bạn bật Protect Sheet ở bước sau — nên bước này là chừa đường cho ô nhập.",
+        "Bước 3 — bật khóa trang: bấm tab Review trên thanh công cụ, bấm nút Protect Sheet. Trong hộp thoại hiện ra, giữ dấu tick ở dòng 'Protect worksheet and contents of locked cells'. Ở danh sách 'Allow all users of this worksheet to' bên dưới, chỉ để tick 2 dòng đầu là Select locked cells và Select unlocked cells; các dòng như Format cells, Insert rows, Delete rows, Sort để trống nếu bạn không muốn người nhận chèn/xóa dòng hay đổi định dạng.",
+        "Bước 4 — đặt mật khẩu mở khóa: gõ mật khẩu vào ô 'Password to unprotect sheet' rồi bấm OK, Excel hỏi lại ở hộp Confirm Password, gõ lại đúng mật khẩu đó rồi bấm OK. Microsoft khuyên mật khẩu từ 8 ký tự trở lên, trộn chữ hoa, chữ thường, số và ký tự đặc biệt. Bạn cũng có thể để trống mật khẩu nếu chỉ muốn chống sửa nhầm — nhưng khi đó ai cũng bấm Unprotect Sheet mở khóa được, nên file gửi ra ngoài nên đặt mật khẩu.",
+        "Bước 5 — test lại trước khi gửi: bấm vào một ô công thức, ví dụ ô Thành tiền E2, rồi thử gõ số bất kỳ và bấm Enter — Excel phải hiện hộp cảnh báo ô đang bị khóa và không cho sửa. Sau đó bấm vào ô nhập màu vàng, gõ thử số lượng, bấm phím Tab để nhảy sang ô nhập tiếp theo: gõ được và cột Thành tiền tự tính lại là đúng. Nhìn tab Review, nút Protect Sheet đã đổi thành Unprotect Sheet nghĩa là trang đang khóa.",
+        "Khi cần sửa lại mẫu: bấm Review > Unprotect Sheet, nhập mật khẩu rồi bấm OK là mở khóa toàn trang. Sửa xong, lặp lại bước 3–4 để khóa lại — các ô nhập bạn đã mở khóa ở bước 2 vẫn giữ nguyên, không phải làm lại. Nếu file có nhiều trang tính, bạn phải khóa từng trang riêng: bấm tab trang thứ hai rồi lặp lại bước 3–4, vì Protect Sheet chỉ khóa trang đang mở.",
+        "Lưu ý để khỏi mất file: quên mật khẩu Protect Sheet thì Microsoft cũng không lấy lại được cho bạn, nên hãy ghi mật khẩu vào sổ hoặc ứng dụng quản lý mật khẩu trước khi gửi file đi, và giữ lại 1 bản file gốc chưa khóa trên máy của bạn. Khóa trang chỉ chống sửa nhầm và sửa cố ý ở mức thông thường, không phải mã hóa bảo mật — đừng dùng nó để giấu số liệu nhạy cảm như lương từng người.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/excel/protect-a-worksheet"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "excel",
+        "protect sheet",
+        "khoa o",
+        "khoa cong thuc",
+        "bao ve trang tinh",
+        "mat khau excel",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Excel gửi file cho người khác nhập số mà sợ họ xóa nhầm công thức — khóa ô công thức bằng Protect Sheet, chỉ chừa ô trống cho nhập",
+      "id": 250,
+      "img": "assets/pc-excel-khoa-o-cong-thuc-protect-sheet.jpg"
     }
   ],
   "subs": {
