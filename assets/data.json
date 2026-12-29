@@ -7852,6 +7852,38 @@
       "title": "Laptop: Excel tính ngược bằng Goal Seek — biết trước muốn lãi 2 triệu, máy tự tính giá bán cần đặt, khỏi thử đi thử lại",
       "id": 252,
       "img": "assets/laptop-excel-goal-seek-tinh-nguoc.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Địa chỉ cửa hàng, thông tin chuyển khoản, đoạn mở đầu báo giá hay chữ ký cuối thư, bạn chỉ cần lưu 1 lần vào Quick Parts trong Word. Lần sau đặt con trỏ đúng chỗ, vào Insert > Quick Parts rồi bấm vào đoạn mẫu là cả khối chữ hiện ra, khỏi mở file cũ copy rồi sửa từng số.",
+      "mins": 4,
+      "note": "Đây là tính năng có sẵn của Word trên Windows, bạn tự làm trong vài phút, không cần mang máy ra tiệm. Chỉ nên nhờ người rành máy tính khi Word không hiện nút Quick Parts trong tab Insert dù đã mở đúng bản Word cài trên máy (bản Word trên web không có đầy đủ tính năng này), khi đóng Word luôn báo lỗi không lưu được mẫu, hoặc khi bạn cần chuyển toàn bộ khối mẫu sang máy mới mà không muốn tạo lại từng khối.",
+      "steps": [
+        "Nhận biết đúng lúc cần dùng: mỗi tuần bạn gõ lại cùng một khối chữ từ 3 lần trở lên, ví dụ 3 dòng thông tin chuyển khoản (tên chủ tài khoản, số tài khoản, ngân hàng), địa chỉ nhận hàng, đoạn cam kết bảo hành 12 tháng hay chữ ký gồm họ tên, chức vụ, số điện thoại. Copy từ file cũ rất dễ sót số cũ, còn gõ tay lại thì tốn 1–2 phút mỗi lần. Quick Parts lưu khối chữ đó ngay trong Word trên máy này, dùng được cho mọi file Word mới.",
+        "Bước 1 — Soạn khối chữ mẫu cho thật chuẩn rồi bôi đen: mở Word, gõ khối chữ đúng như bạn muốn chèn sau này, kiểm tra kỹ từng con số, dấu chấm, khoảng trắng. Bôi đen toàn bộ khối chữ. Nếu muốn giữ nguyên căn lề, khoảng cách dòng của đoạn, bạn bật Home > nút ¶ (Show/Hide) trong nhóm Paragraph rồi bôi đen luôn cả dấu ¶ ở cuối đoạn; không cần giữ định dạng đoạn thì chỉ bôi đen phần chữ là đủ.",
+        "Bước 2 — Lưu vào Quick Parts: giữ nguyên phần đã bôi đen, bấm tab Insert trên thanh công cụ, trong nhóm Text ở phía phải bấm Quick Parts, rồi bấm Save Selection to Quick Part Gallery. Cách nhanh hơn: bấm Alt + F3, hộp thoại Create New Building Block cũng mở ra. Trong hộp thoại, ở ô Name bạn đặt tên ngắn, dễ nhớ, không dấu càng tốt, ví dụ chuyenkhoan, diachi, baohanh, chuky. Ô Gallery để nguyên Quick Parts, ô Category để General, ô Save in để nguyên mặc định, rồi bấm OK.",
+        "Bước 3 — Chèn lại trong 2 lần bấm: mở file Word bất kỳ, đặt con trỏ đúng vị trí muốn chèn, bấm Insert > Quick Parts, thư viện hiện ra các khối chữ bạn đã lưu, bấm vào khối cần dùng là chữ được chèn ngay tại con trỏ. Tạo thêm 4–5 khối hay dùng nhất trước (chuyển khoản, địa chỉ, chữ ký, bảo hành, lời cảm ơn) là đủ cho hầu hết công việc hằng ngày, đừng lưu tràn lan hàng chục khối rồi tìm còn lâu hơn gõ tay.",
+        "Bước 4 — Sửa nội dung khi thông tin thay đổi: ví dụ đổi số tài khoản, bạn chèn khối cũ ra một file trống, sửa lại cho đúng, bôi đen toàn bộ khối đã sửa, bấm Insert > Quick Parts > Save Selection to Quick Part Gallery, gõ đúng tên cũ (ví dụ chuyenkhoan), giữ nguyên Category và Gallery như cũ, bấm OK, Word hỏi có ghi đè khối cũ không thì bấm Yes. Từ đó mọi lần chèn sau đều ra số mới, bạn không phải sửa từng file đã gửi đi.",
+        "Bước 5 — Đổi tên hoặc xóa khối không dùng nữa: bấm Insert > Quick Parts > Building Blocks Organizer, bấm vào cột Name để sắp xếp theo tên cho dễ tìm, chọn khối cần xử lý. Muốn đổi tên thì bấm Edit Properties, sửa ô Name, bấm OK rồi bấm Yes khi Word hỏi xác nhận. Muốn xóa hẳn thì bấm Delete rồi bấm Yes. Lưu ý: xóa khối mẫu không làm mất phần chữ đã chèn trong các file cũ, những file đó vẫn nguyên vẹn.",
+        "Test lại trong 2 phút: bấm Ctrl + N tạo file Word trắng mới, đặt con trỏ ở dòng đầu, bấm Insert > Quick Parts rồi chèn thử 1 khối, kiểm tra chữ ra đủ, đúng số, đúng định dạng. Chèn thử tiếp khối thứ hai ở dòng dưới. Nếu đóng Word mà máy hỏi có lưu thay đổi cho mẫu Normal không, bạn bấm Save để lần mở sau các khối mẫu vẫn còn. Nếu mở file mới mà không thấy khối nào trong Quick Parts, nhiều khả năng lần trước bạn đã bấm Don't Save ở câu hỏi đó, hãy tạo lại theo Bước 2 và nhớ bấm Save.",
+        "Lưu ý quan trọng: Quick Parts lưu trên chính máy tính này, không tự đi theo file Word khi bạn gửi file sang máy khác, máy kia muốn dùng thì phải tạo lại. Vì vậy đừng lưu mật khẩu hay thông tin quá nhạy cảm vào đây, nhất là máy dùng chung nhiều người. Hướng dẫn từng bước chính thức của Microsoft (đã mở thử, còn dùng được): https://support.microsoft.com/en-gb/word/use-quick-parts-and-autotext-in-word-and-outlook"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "word",
+        "quick parts",
+        "autotext",
+        "doan van mau",
+        "chen nhanh word",
+        "building blocks",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Word đoạn văn, địa chỉ, số tài khoản gõ đi gõ lại mỗi ngày — lưu thành Quick Parts, lần sau bấm 2 cái là chèn xong",
+      "id": 253,
+      "img": "assets/pc-word-quick-parts-doan-van-mau.jpg"
     }
   ],
   "subs": {
