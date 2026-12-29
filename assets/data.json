@@ -7821,6 +7821,37 @@
       "title": "Điện thoại Android: ứng dụng tự cập nhật ăn hết 4G/5G — đặt Google Play chỉ cập nhật khi có Wi-Fi",
       "id": 251,
       "img": "assets/dien-thoai-cap-nhat-ung-dung-chi-wifi.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Bạn biết kết quả muốn đạt (lãi 2 triệu, trả góp 5 triệu/tháng) nhưng không biết số đầu vào phải là bao nhiêu? Goal Seek trong Excel tự dò ngược giúp bạn trong vài giây, chỉ cần 1 công thức và 3 ô khai báo.",
+      "mins": 3,
+      "note": "Goal Seek chỉ là tính năng phần mềm có sẵn của Excel, không đụng gì tới máy. Chỉ cần mang ra tiệm/kỹ thuật viên khi Excel không mở được, file báo lỗi hỏng (corrupt) không sửa được bằng File > Open > nút mũi tên cạnh Open > Open and Repair, hoặc laptop tự tắt khi mở file nặng — lúc đó là lỗi máy/phần mềm khác, không phải do Goal Seek. Link hướng dẫn chính thức của Microsoft: https://support.microsoft.com/Excel/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value",
+      "steps": [
+        "Nhận biết lúc nên dùng: bạn đã biết kết quả cuối cùng muốn đạt — ví dụ bán 50 món muốn lãi đúng 2.000.000đ, hoặc vay ngân hàng muốn trả đúng 5.000.000đ/tháng — nhưng chưa biết số đầu vào (giá bán, lãi suất) phải đặt bao nhiêu. Thay vì gõ thử từng giá rồi nhìn kết quả, bạn để Goal Seek tự dò ngược. Lưu ý ngay từ đầu: Goal Seek chỉ dò được 1 ô đầu vào duy nhất; muốn dò cùng lúc 2 số trở lên thì phải dùng Solver.",
+        "Bước 1 — Dựng bảng mẫu 4 dòng để tập trước khi áp vào file thật: ô A1 gõ Giá vốn, B1 gõ 80000; A2 gõ Giá bán, B2 gõ tạm 100000; A3 gõ Số lượng, B3 gõ 50; A4 gõ Lợi nhuận, B4 gõ công thức =(B2-B1)*B3 rồi nhấn Enter. Lúc này B4 hiện 1.000.000đ (lãi 20.000đ/món × 50 món). Bắt buộc ô kết quả B4 phải là công thức có chứa ô sẽ thay đổi B2, nếu B4 là số gõ tay thì Goal Seek sẽ báo lỗi không chạy được.",
+        "Bước 2 — Mở Goal Seek: bấm vào ô kết quả B4 trước, rồi vào thẻ Data trên thanh menu > nhóm Forecast > bấm What-If Analysis > chọn Goal Seek. Hộp thoại Goal Seek hiện ra với đúng 3 ô cần điền, đừng bấm OK vội khi chưa điền đủ cả 3 ô.",
+        "Bước 3 — Điền 3 ô theo đúng thứ tự: ô Set cell để nguyên $B$4 (ô công thức lợi nhuận); ô To value gõ 2000000 (kết quả bạn muốn đạt, gõ số thuần không gõ dấu chấm phân cách nghìn, không gõ chữ đ); ô By changing cell bấm chọn ô B2 (giá bán — ô Excel được phép tự sửa). Sau đó bấm OK và chờ 1–3 giây.",
+        "Bước 4 — Đọc kết quả và quyết định giữ hay bỏ: hộp thoại Goal Seek Status báo Found a solution, ô B2 tự đổi thành 120000 và B4 thành đúng 2.000.000đ. Bấm OK để giữ giá bán 120.000đ này, hoặc bấm Cancel nếu chỉ muốn xem thử mà không đổi số cũ 100.000đ. Nếu lỡ bấm OK rồi mới đổi ý, nhấn Ctrl + Z ngay để hoàn tác về số trước khi dò.",
+        "Bước 5 — Định dạng cho dễ đọc: chọn ô B1:B4 > thẻ Home > nhóm Number > bấm nút dấu phẩy , (Comma Style) hoặc phím tắt Ctrl + Shift + 1 để hiện dấu phân cách nghìn. Nếu ô thay đổi là lãi suất (ví dụ dò lãi suất vay), chọn ô đó > Home > nhóm Number > bấm nút % (Percentage), rồi bấm Increase Decimal để hiện 2 số thập phân như 7,25%.",
+        "Bước 6 — Test lại bằng 1 bài toán bạn tự tính nhẩm được: đổi To value thành 500000, Goal Seek phải cho B2 = 90000 (lãi 10.000đ/món × 50 = 500.000đ). Ra đúng 90.000đ là bạn đã điền đúng 3 ô. Nếu hộp thoại báo Goal Seek may not have found a solution, kiểm tra lại 3 lỗi hay gặp: Set cell không phải ô công thức, By changing cell không nằm trong công thức đó, hoặc To value gõ kèm dấu chấm/chữ nên Excel hiểu sai.",
+        "Lưu ý khi dùng cho việc thật: trước khi dò trên file quan trọng, chuột phải tên sheet ở dưới > Move or Copy > tích Create a copy > OK để có bản dự phòng, vì bấm OK là số cũ bị ghi đè. Với bài toán trả góp, công thức mẫu là =PMT(lãi suất/12, số tháng, số tiền vay) và To value phải gõ số âm (ví dụ -5000000) vì tiền trả ra được Excel tính là số âm. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/Excel/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "excel",
+        "goal seek",
+        "tinh nguoc",
+        "what-if analysis",
+        "gia ban",
+        "loi nhuan",
+        "laptop"
+      ],
+      "title": "Laptop: Excel tính ngược bằng Goal Seek — biết trước muốn lãi 2 triệu, máy tự tính giá bán cần đặt, khỏi thử đi thử lại",
+      "id": 252,
+      "img": "assets/laptop-excel-goal-seek-tinh-nguoc.jpg"
     }
   ],
   "subs": {
