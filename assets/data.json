@@ -7884,6 +7884,41 @@
       "title": "PC: Word đoạn văn, địa chỉ, số tài khoản gõ đi gõ lại mỗi ngày — lưu thành Quick Parts, lần sau bấm 2 cái là chèn xong",
       "id": 253,
       "img": "assets/pc-word-quick-parts-doan-van-mau.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Đóng tiền điện ngày 5 hằng tháng, họp sáng thứ Hai, nhắc sinh nhật người thân: bạn tạo 1 sự kiện định kỳ trong Google Lịch, đặt 2 mốc thông báo là máy tự nhắc đều đặn, khỏi tạo lại từng tháng và khỏi sợ quên.",
+      "mins": 3,
+      "note": "Đây là tính năng có sẵn của Google Lịch, không cần cài thêm ứng dụng và không cần mang máy ra tiệm. Chỉ lưu ý: sự kiện định kỳ gắn với tài khoản Google bạn đang đăng nhập trong ứng dụng Lịch, đổi điện thoại chỉ cần đăng nhập lại đúng tài khoản đó là lịch tự hiện lại. Nếu máy không đổ thông báo dù đã bật quyền thông báo, bạn thử khởi động lại máy và cập nhật ứng dụng Lịch trong Google Play trước khi nghĩ tới lỗi phần cứng.",
+      "steps": [
+        "Nhận biết việc nên dùng cách này: việc cứ lặp lại đúng chu kỳ như đóng tiền điện, tiền nước, tiền nhà ngày 5 hằng tháng; họp nhóm 9 giờ sáng thứ Hai hằng tuần; hoặc sinh nhật người thân đúng 1 ngày mỗi năm. Tạo tay từng lần rất dễ sót 1 tháng, còn sự kiện định kỳ chỉ tạo 1 lần rồi máy tự sinh các lần sau.",
+        "Mở ứng dụng Lịch Google trên điện thoại Android. Ở góc dưới cùng bên phải, bạn chạm biểu tượng Tạo (dấu +) rồi chọn Sự kiện. Gõ tiêu đề rõ ràng, ví dụ \"Đóng tiền điện\" hoặc \"Họp nhóm\", rồi chạm Xong.",
+        "Chọn ngày và giờ cho lần đầu tiên, ví dụ ngày 5 của tháng này, từ 19:00 đến 19:30. Nếu là sinh nhật hoặc việc cả ngày, bạn bật công tắc Cả ngày để máy nhắc theo ngày, không phụ thuộc giờ giấc.",
+        "Ngay dưới phần thời gian, bạn chạm dòng Không lặp lại rồi chọn tần suất: Hằng tuần cho buổi họp thứ Hai, Hằng tháng cho tiền điện ngày 5, Hằng năm cho sinh nhật. Cần chu kỳ lạ hơn như 2 tuần 1 lần thì chọn Tùy chỉnh rồi đặt Lặp lại mỗi 2 tuần. Lưu ý của Google: một sự kiện định kỳ có giới hạn tối đa 730 lần xuất hiện, thừa dùng cho nhiều năm.",
+        "Đặt 2 mốc nhắc để khỏi quên: chạm vào dòng thông báo đang có (thường là 30 phút trước) và đổi thành 1 ngày trước, rồi chạm Thêm thông báo và chọn tiếp 1 giờ trước. Như vậy tối hôm trước máy đã nhắc bạn chuẩn bị, trước giờ hẹn 1 giờ máy nhắc lại lần nữa. Với sinh nhật, mốc 1 tuần trước và 1 ngày trước sẽ hợp hơn để kịp mua quà.",
+        "Chạm Lưu ở góc trên bên phải. Sau đó bạn vuốt lịch sang tháng sau, tháng sau nữa để kiểm tra: sự kiện phải tự xuất hiện đúng ngày 5 mỗi tháng. Nếu thấy sai ngày, mở sự kiện đó, chạm biểu tượng Chỉnh sửa (hình bút chì), sửa lại rồi chạm Lưu.",
+        "Khi sửa một sự kiện định kỳ, Google sẽ hỏi phạm vi áp dụng, bạn chọn đúng nhu cầu: Sự kiện này (chỉ đổi riêng lần này, các lần khác giữ nguyên — hợp khi tháng này dời lịch đóng tiền sang ngày 7), Sự kiện này và các sự kiện tiếp theo (đổi từ lần này trở đi), hoặc Tất cả sự kiện (đổi toàn bộ chuỗi, kể cả các lần đã qua). Chọn nhầm Tất cả sự kiện là giờ giấc cũ trong lịch cũng bị đổi theo, nên bạn đọc kỹ trước khi chạm.",
+        "Test lại trong 2 phút: tạo thử 1 sự kiện tên \"Test nhắc việc\" đặt giờ bắt đầu sau 3 phút, thông báo 1 phút trước, lặp lại Hằng ngày, rồi khóa màn hình chờ xem máy có đổ thông báo không. Nếu không thấy thông báo, bạn vào Cài đặt > Ứng dụng > Xem tất cả ứng dụng > Lịch > Thông báo và bật công tắc cho phép thông báo, đồng thời tắt chế độ Không làm phiền nếu đang bật. Test xong bạn xóa sự kiện thử đi là được.",
+        "Hướng dẫn từng bước chính thức của Google về tạo sự kiện định kỳ trên Android: https://support.google.com/calendar/answer/37115?co=GENIE.Platform%3DAndroid&hl=vi"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "dien-thoai",
+        "android",
+        "google-lich",
+        "google-calendar",
+        "su-kien-dinh-ky",
+        "lap-lai",
+        "nhac-viec",
+        "thong-bao",
+        "dong-tien-dien",
+        "sinh-nhat"
+      ],
+      "title": "Điện thoại Android: việc lặp lại mỗi tuần, mỗi tháng cứ tạo sự kiện định kỳ trong Google Lịch — tạo 1 lần, máy tự nhắc trước 1 ngày và 1 giờ",
+      "id": 254,
+      "img": "assets/dien-thoai-google-lich-su-kien-dinh-ky.jpg"
     }
   ],
   "subs": {
