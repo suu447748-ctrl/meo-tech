@@ -7953,6 +7953,39 @@
       "note": "Bộ lọc màu không sửa được màn hình hỏng: nếu màn hình bị ám vàng/ám hồng một vùng, sọc, nhấp nháy hoặc màu sai cả khi đã tắt bộ lọc (Win + Ctrl + C) và khởi động lại máy, bạn nên mang ra tiệm kiểm tra cáp màn hình và tấm nền. Còn nếu chỉ khó phân biệt một cặp màu nhất định thì cứ dùng Color filters, không tốn tiền sửa.",
       "id": 255,
       "img": "assets/laptop-bo-loc-mau-color-filters.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Bảng giá, danh sách hàng hay bảng lương in ra 3–5 trang, từ trang 2 là không biết cột nào là cột nào. Bạn chỉ cần vào Page Layout > Print Titles, gõ $1:$1 vào ô Rows to repeat at top là Excel tự in lại hàng tiêu đề ở đầu mọi trang, khỏi chèn tay từng trang.",
+      "mins": 3,
+      "note": "Bạn không cần mang máy ra tiệm cho việc này, Print Titles là tính năng có sẵn trong Excel và làm xong trong khoảng 1 phút. Chỉ nên nhờ người rành máy tính hoặc tiệm in hỗ trợ khi bấm Ctrl + P mà khung xem trước trắng trơn, không hiện trang nào, hoặc máy in in lệch hẳn sang một bên dù xem trước đúng — lúc đó lỗi nằm ở driver máy in hoặc khổ giấy A4/Letter đang chọn sai, không phải ở bảng Excel của bạn.",
+      "steps": [
+        "Nhận biết đúng lỗi: bạn in một bảng dài khoảng 100–300 dòng, trang 1 có đủ hàng tiêu đề như Tên hàng, Số lượng, Đơn giá, Thành tiền, nhưng sang trang 2, 3, 4 chỉ còn toàn số, người cầm giấy phải lật lại trang 1 để đoán cột. Đây không phải lỗi máy in, chỉ là Excel chưa được dặn lặp lại hàng tiêu đề khi in.",
+        "Mở đúng sheet cần in rồi bấm Ctrl + P xem trước: ở khung xem trước bên phải, bấm nút mũi tên trang tiếp theo (hoặc gõ số 2 vào ô trang) để xác nhận trang 2 đang thiếu hàng tiêu đề. Xong bấm Esc quay lại bảng, đừng bấm Print vội.",
+        "Bấm vào tab Page Layout trên thanh công cụ, nhìn nhóm Page Setup rồi bấm nút Print Titles. Hộp thoại Page Setup hiện ra, Excel tự mở sẵn tab Sheet. Nếu nút Print Titles bị mờ, bạn đang sửa dở một ô (bấm Enter hoặc Esc trước) hoặc đang chọn biểu đồ (bấm vào một ô trống bất kỳ trong bảng), và máy cần có ít nhất 1 máy in đã cài.",
+        "Trong mục Print titles, bấm vào ô Rows to repeat at top rồi gõ $1:$1 nếu hàng tiêu đề của bạn nằm ở hàng 1. Nếu bảng có 2 hàng đầu là tiêu đề (ví dụ hàng 1 là tên cửa hàng, hàng 2 mới là Tên, Số lượng, Giá) thì gõ $1:$2, còn tiêu đề nằm ở hàng 3 thì gõ $3:$3. Bạn cũng có thể bấm nút thu gọn ở cuối ô rồi dùng chuột bấm thẳng vào số hàng ở mép trái bảng để Excel tự điền.",
+        "Nếu bảng rất rộng, in ngang bị cắt sang trang bên phải và trang đó mất cột Tên ở đầu, bạn điền thêm ô Columns to repeat at left là $A:$A để cột A lặp lại ở mép trái mọi trang. Chỉ điền khi thật sự cần, vì cột lặp lại sẽ chiếm thêm khoảng 2–4 cm chiều ngang mỗi trang.",
+        "Bấm OK để đóng hộp thoại, rồi bấm Ctrl + P xem lại: chuyển sang trang 2, 3 trong khung xem trước, hàng tiêu đề phải xuất hiện ở đầu mỗi trang giống hệt trang 1. Kiểm tra luôn tổng số trang ở góc dưới, ví dụ từ 4 trang vẫn là 4 trang, nếu nhảy lên 5 trang là bạn đã lặp thừa quá nhiều hàng, quay lại sửa thành chỉ 1–2 hàng.",
+        "In thử trước 2 trang đầu để test: trong màn hình Ctrl + P, ở mục Pages gõ 1-2, bấm Print, cầm 2 tờ giấy đối chiếu xem hàng tiêu đề trang 2 có đúng thứ tự cột với trang 1 không. Đúng rồi mới in toàn bộ, tránh in hỏng cả tập 20–30 tờ mới phát hiện.",
+        "Lưu ý 2 điều hay gây rối: một là Print Titles chỉ lặp khi in và xem trước khi in, trên màn hình sửa bảng bạn sẽ không thấy hàng tiêu đề nhân bản, đó là bình thường; hai là nếu bạn chọn nhiều sheet cùng lúc (giữ Ctrl bấm nhiều tab sheet ở dưới) thì 2 ô Rows to repeat at top và Columns to repeat at left sẽ bị khóa không gõ được, hãy bấm lại chỉ 1 sheet rồi làm lại.",
+        "Muốn bỏ lặp lại sau này, bạn vào lại Page Layout > Print Titles, xóa trắng ô Rows to repeat at top (và ô Columns to repeat at left nếu có) rồi bấm OK. Cài đặt này được lưu theo từng sheet, nên file có 5 sheet thì bạn phải làm riêng cho từng sheet cần in, sheet nào không làm thì sheet đó vẫn in như cũ.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-au/excel/repeat-specific-rows-or-columns-on-every-printed-page"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "excel",
+        "print titles",
+        "lap hang tieu de",
+        "in excel nhieu trang",
+        "rows to repeat at top",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Excel in bảng dài nhiều trang mà trang 2 trở đi mất hàng tiêu đề — bật Print Titles để hàng Tên, Số lượng, Giá tự lặp lại trên mọi trang",
+      "id": 256,
+      "img": "assets/pc-excel-print-titles-lap-hang-tieu-de.jpg"
     }
   ],
   "subs": {
