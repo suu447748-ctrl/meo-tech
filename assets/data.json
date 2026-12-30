@@ -7986,6 +7986,41 @@
       "title": "PC: Excel in bảng dài nhiều trang mà trang 2 trở đi mất hàng tiêu đề — bật Print Titles để hàng Tên, Số lượng, Giá tự lặp lại trên mọi trang",
       "id": 256,
       "img": "assets/pc-excel-print-titles-lap-hang-tieu-de.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn hay gõ số điện thoại 10 số, số tài khoản, giá tiền mà mỗi lần lại phải bấm ?123 rồi bấm ABC quay lại: bật hàng số 1–0 cố định trên cùng bàn phím Gboard, gõ số thẳng luôn, khỏi chuyển qua chuyển lại.",
+      "mins": 3,
+      "note": "Bài này chỉ chỉnh cài đặt có sẵn của Gboard, không đụng phần cứng, không mất dữ liệu. Nếu bàn phím không hiện lên ở bất kỳ ứng dụng nào, gõ chữ bị liệt 1 vùng màn hình, hoặc chạm phím này lại ăn phím khác dù đã đổi bàn phím khác để test, đó có thể là lỗi cảm ứng/màn hình — bạn nên mang máy ra tiệm kiểm tra cảm ứng trước khi cài lại máy, và nhớ sao lưu ảnh, danh bạ trước mọi thao tác khôi phục cài đặt gốc.",
+      "steps": [
+        "Nhận biết đúng việc cần làm: bạn đang dùng bàn phím Gboard của Google (bấm vào ô gõ chữ trong Zalo, Tin nhắn hay Ghi chú, bàn phím hiện lên có thanh gợi ý từ ở trên cùng), nhưng muốn gõ số lại phải bấm phím ?123 ở góc trái dưới, gõ xong bấm ABC mới quay lại chữ. Gõ 1 số điện thoại 10 số là phải chuyển qua chuyển lại 2 lần, rất mất công.",
+        "Mở cài đặt Gboard ngay từ bàn phím: bấm vào bất kỳ ô gõ chữ nào cho bàn phím hiện lên, rồi bấm biểu tượng bánh răng (Cài đặt) trên thanh công cụ phía trên hàng phím đầu tiên. Nếu không thấy bánh răng, bấm biểu tượng 4 ô vuông ở đầu thanh công cụ, chọn Cài đặt. Cách khác: vào Cài đặt của máy > Hệ thống > Ngôn ngữ và nhập liệu > Bàn phím ảo > Gboard (một số máy ghi là Cài đặt bổ sung > Ngôn ngữ và nhập liệu, hoặc Quản lý chung > Ngôn ngữ và bàn phím).",
+        "Bật hàng phím số: trong cài đặt Gboard, bấm Tùy chọn (Preferences) > bật công tắc Hàng số (Number row) sang màu xanh/bật. Quay lại ô gõ chữ, bạn sẽ thấy ngay 1 hàng số 1 2 3 4 5 6 7 8 9 0 nằm cố định trên cùng, trên cả hàng chữ Q W E R T Y.",
+        "Test ngay trong 30 giây: gõ thử 1 số điện thoại 10 số, ví dụ 0901234567, rồi gõ tiếp chữ ngay sau đó mà không cần bấm ?123 hay ABC nữa. Nếu hàng số làm bàn phím cao thêm khoảng 1 hàng phím và che mất nội dung phía trên, bạn vào lại Tùy chọn > Chiều cao bàn phím (Keyboard height) và chọn mức thấp hơn 1 nấc (ví dụ từ Bình thường xuống Thấp) để bù lại.",
+        "Bật thêm gõ vuốt cho chữ dài: quay lại cài đặt Gboard > bấm mục Gõ vuốt (Glide typing) > bật công tắc Bật gõ vuốt (Enable glide typing), và bật luôn Hiển thị vệt vuốt (Show gesture trail) để thấy đường ngón tay đi qua các chữ. Lưu ý của Google: gõ vuốt không hỗ trợ mọi ngôn ngữ, nên bạn test trước với ngôn ngữ đang dùng.",
+        "Cách gõ vuốt đúng: đặt ngón tay lên chữ cái đầu tiên của từ, trượt liên tục qua từng chữ cái của từ đó mà không nhấc tay, hết từ mới nhấc tay lên, máy tự điền từ vào ô gõ và tự thêm dấu cách. Ví dụ vuốt qua h-e-l-l-o là ra chữ hello. Gõ vuốt hợp nhất với từ tiếng Anh và từ không dấu; từ tiếng Việt có dấu, bạn cứ gõ Telex từng phím như thường cho chắc, đừng ép vuốt.",
+        "Sửa nhanh khi máy đoán sai từ: đừng xóa cả từ gõ lại. Bạn nhìn thanh gợi ý ngay trên bàn phím, từ đúng thường nằm ở 1 trong 3 ô gợi ý — bấm vào từ đúng là máy thay thế luôn. Muốn xóa hẳn 1 từ sai: chạm đúp vào từ đó để chọn, rồi bấm phím xóa (⌫) 1 lần.",
+        "Nếu bật hàng số rồi mà vẫn không thấy: kiểm tra bạn có đang dùng đúng Gboard không — bấm biểu tượng quả địa cầu hoặc giữ phím cách để xem tên bàn phím đang chọn; nhiều máy Samsung, OPPO, Xiaomi mặc định dùng bàn phím của hãng, không phải Gboard. Muốn đổi: vào Cài đặt > Ngôn ngữ và nhập liệu > Bàn phím mặc định (hoặc Bàn phím ảo > Quản lý bàn phím) > chọn Gboard. Chưa có Gboard thì cài miễn phí trên Google Play, tìm đúng tên Gboard của Google LLC.",
+        "Test lại lần cuối trước khi dùng thật: mở Zalo hoặc Tin nhắn, gõ 1 câu có cả chữ và số, ví dụ 'Mai 7h30 giao 2 thùng, giá 150000' — gõ được liền 1 mạch, không bấm ?123 lần nào, số hiện đúng hàng trên cùng là xong. Cả việc bật hàng số và gõ vuốt làm 1 lần khoảng 2 phút, tắt đi lúc nào cũng được bằng đúng các công tắc ở trên.",
+        "Hướng dẫn chính thức của Google về gõ vuốt trên Gboard (đã kiểm tra còn mở được): https://support.google.com/gboard/answer/2811346?hl=vi&co=GENIE.Platform%3DAndroid"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "dien thoai",
+        "android",
+        "gboard",
+        "hang phim so",
+        "number row",
+        "go vuot",
+        "glide typing",
+        "ban phim",
+        "phan mem"
+      ],
+      "title": "Điện thoại Android: gõ số điện thoại, giá tiền cứ phải bấm ?123 — bật hàng phím số trên Gboard, kèm gõ vuốt cho nhanh",
+      "id": 257,
+      "img": "assets/dien-thoai-gboard-hang-phim-so-go-vuot.jpg"
     }
   ],
   "subs": {
