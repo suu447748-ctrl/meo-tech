@@ -7919,6 +7919,40 @@
       "title": "Điện thoại Android: việc lặp lại mỗi tuần, mỗi tháng cứ tạo sự kiện định kỳ trong Google Lịch — tạo 1 lần, máy tự nhắc trước 1 ngày và 1 giờ",
       "id": 254,
       "img": "assets/dien-thoai-google-lich-su-kien-dinh-ky.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop Windows 11: khó phân biệt màu đỏ – xanh lá, xanh dương – vàng trên biểu đồ, file Excel — bật Bộ lọc màu (Color filters), bấm Win + Ctrl + C bật/tắt trong 1 giây",
+      "excerpt": "Nếu bạn hay nhầm các cột màu, trạng thái đỏ/xanh trong biểu đồ hoặc file Excel, Windows 11 có sẵn Bộ lọc màu cho từng kiểu nhìn màu. Bật một lần trong Cài đặt, sau đó bấm Win + Ctrl + C để bật/tắt nhanh, không cần cài thêm phần mềm.",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "color filters",
+        "bo loc mau",
+        "mu mau",
+        "do xanh la",
+        "win ctrl c",
+        "accessibility",
+        "tro nang"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết đúng nhu cầu: bạn nhìn biểu đồ, bảng Excel tô màu, đèn trạng thái đỏ/xanh mà hai màu cứ giống nhau, hoặc màn hình màu quá chói muốn chuyển tạm sang trắng đen để đọc chữ. Đây là việc của Bộ lọc màu (Color filters) có sẵn trong Windows 11, không phải lỗi màn hình — bạn đừng vội mang máy ra tiệm.",
+        "Mở đúng trang cài đặt: bấm Win + U để mở Trợ năng (Accessibility), hoặc bấm Win + I rồi chọn Accessibility ở cột trái. Kéo xuống nhóm Vision, bấm Color filters.",
+        "Bật công tắc Color filters ở đầu trang. Ngay khi bật, toàn bộ màn hình đổi màu theo bộ lọc đang chọn, kể cả thanh tác vụ và mọi ứng dụng — bạn sẽ thấy ngay để chọn đúng loại.",
+        "Chọn đúng bộ lọc trong danh sách: Red-green (green weak, deuteranopia) nếu bạn yếu phân biệt xanh lá; Red-green (red weak, protanopia) nếu bạn yếu phân biệt đỏ; Blue-yellow (tritanopia) nếu bạn nhầm xanh dương với vàng. Muốn đọc chữ đỡ chói thì chọn Grayscale (trắng đen) hoặc Inverted (đảo ngược màu, nền trắng thành đen).",
+        "Kiểm tra bằng vòng màu xem trước ngay trên trang đó: khi chọn đúng bộ lọc, cả 9 ô của vòng màu đều nhìn tách bạch, không ô nào trùng màu với ô bên cạnh. Nếu vẫn có 2 ô giống nhau, bạn thử bộ lọc kế tiếp rồi so lại.",
+        "Bật phím tắt để dùng hằng ngày: vẫn ở trang Color filters, tích vào ô Keyboard shortcut for color filters. Từ nay bấm Win + Ctrl + C là bật bộ lọc, bấm lại lần nữa là tắt, đổi qua lại chỉ mất khoảng 1 giây — tiện khi bạn chỉ cần lọc màu lúc xem biểu đồ, xem xong trả màu gốc để xem ảnh, xem phim.",
+        "Test lại với file thật của bạn trong 2 phút: mở file Excel hoặc biểu đồ hay nhầm màu nhất, bấm Win + Ctrl + C, kiểm tra các cột/trạng thái đã tách màu rõ chưa. Mở thêm trình duyệt và Word xem chữ có dễ đọc không, vì bộ lọc áp cho toàn máy chứ không riêng một ứng dụng.",
+        "Lưu ý khi chỉnh ảnh, in ấn: bộ lọc chỉ đổi cách bạn nhìn trên màn hình, không đổi màu thật của file. Trước khi gửi file cho khách hoặc in màu, bạn bấm Win + Ctrl + C tắt bộ lọc rồi kiểm tra lại màu gốc một lần, tránh gửi nhầm bản mình nhìn đã bị lọc.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/accessibility/windows/use-color-and-contrast-for-accessibility-in-microsoft-365 — xem mục I'm colorblind and want to adjust the colors on my screen và mục I want to turn my mostly white screen into a mostly black one."
+      ],
+      "note": "Bộ lọc màu không sửa được màn hình hỏng: nếu màn hình bị ám vàng/ám hồng một vùng, sọc, nhấp nháy hoặc màu sai cả khi đã tắt bộ lọc (Win + Ctrl + C) và khởi động lại máy, bạn nên mang ra tiệm kiểm tra cáp màn hình và tấm nền. Còn nếu chỉ khó phân biệt một cặp màu nhất định thì cứ dùng Color filters, không tốn tiền sửa.",
+      "id": 255,
+      "img": "assets/laptop-bo-loc-mau-color-filters.jpg"
     }
   ],
   "subs": {
