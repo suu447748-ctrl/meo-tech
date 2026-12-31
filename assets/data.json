@@ -8021,6 +8021,39 @@
       "title": "Điện thoại Android: gõ số điện thoại, giá tiền cứ phải bấm ?123 — bật hàng phím số trên Gboard, kèm gõ vuốt cho nhanh",
       "id": 257,
       "img": "assets/dien-thoai-gboard-hang-phim-so-go-vuot.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop Windows 11: gõ Word, Excel cứ lạc mất dấu nháy đang gõ ở đâu — bật Text cursor indicator cho dấu nháy to, có màu nổi bật, nhìn 1 giây là thấy",
+      "excerpt": "Dấu nháy gõ chữ mảnh như sợi chỉ, quay đi nghe điện thoại là không biết đang gõ ở dòng nào. Bật Text cursor indicator trong Accessibility, dấu nháy sẽ có 2 lá cờ màu trên dưới và dày hơn hẳn.",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "text cursor indicator",
+        "dau nhay go chu",
+        "con tro van ban",
+        "accessibility",
+        "tro nang",
+        "word",
+        "excel"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết đúng vấn đề: bạn đang gõ Word, Excel hay gõ tin nhắn trên laptop, dấu nháy dọc mảnh nhấp nháy rất khó thấy, nhất là khi chữ nhỏ khoảng 11–12 pt, màn hình 13–14 inch hoặc bạn vừa quay đi rồi quay lại. Đây là dấu nháy văn bản (chỗ chữ sắp xuất hiện), khác con trỏ chuột hình mũi tên — chỉnh tốc độ chuột không giúp gì cho dấu nháy này.",
+        "Mở đúng chỗ cài đặt: bấm Win + U để mở thẳng Accessibility, hoặc bấm Start > Settings > Accessibility. Ở nhóm Vision, bấm Text cursor. Bạn sẽ thấy khung xem trước (preview) ở trên cùng — mọi thay đổi đều hiện ngay trong khung này, chưa cần mở Word để thử.",
+        "Bật lá cờ màu cho dấu nháy: gạt công tắc Text cursor indicator sang On. Ngay lập tức dấu nháy trong khung xem trước có thêm 2 dấu màu hình tam giác ở trên và dưới. Kéo thanh trượt Size sang phải khoảng 2–3 nấc so với mặc định cho dễ thấy, nhưng đừng kéo hết cỡ nếu bạn gõ chữ nhỏ vì lá cờ sẽ che mất chữ bên cạnh.",
+        "Chọn màu tương phản nhất với nền bạn hay gõ: trong mục Recommended colors, bấm chọn 1 màu nổi như hồng đậm, xanh dương đậm hoặc tím. Nếu bạn hay gõ trên nền trắng của Word, tránh màu vàng nhạt và xanh lá nhạt vì rất chìm. Muốn màu riêng, bấm Choose another color rồi chọn màu và bấm Done.",
+        "Làm dấu nháy dày thêm: kéo xuống mục Text cursor thickness, kéo thanh trượt sang phải 2–4 nấc rồi nhìn khung xem trước. Dấu nháy dày vừa phải giúp bạn thấy ngay cả khi lá cờ màu bị chữ che một phần. Nếu kéo quá dày, dấu nháy sẽ trông như một vệt đen che mất 1 ký tự — kéo lùi lại 1 nấc.",
+        "Test lại trong 1 phút: mở Word hoặc Notepad, gõ thử 3–4 dòng, bấm chuột vào giữa một dòng bất kỳ rồi nhìn xem có thấy lá cờ màu trong khoảng 1 giây không. Bấm phím mũi tên Trái/Phải, Lên/Xuống để dấu nháy chạy qua các dòng — nếu vẫn lạc, quay lại Text cursor tăng Size thêm 1 nấc hoặc đổi sang màu đậm hơn.",
+        "Nếu thấy rối mắt khi gõ lâu: bạn không cần tắt hẳn. Giảm Size xuống 1 nấc, giữ nguyên độ dày ở bước 5, hoặc đổi màu sang xanh dương dịu hơn. Muốn bỏ hoàn toàn thì gạt Text cursor indicator về Off, dấu nháy trở lại mảnh như cũ, không ảnh hưởng file hay ứng dụng nào.",
+        "Lưu ý: tính năng này có sẵn trong Windows 11, không cần cài thêm phần mềm và không làm chậm máy. Một số ứng dụng cũ có thể không hiện lá cờ màu dù đã bật — khi đó độ dày dấu nháy ở bước 5 vẫn giúp ích. Hướng dẫn từng bước chính thức của Microsoft: https://support.microsoft.com/en-us/topic/1c313f8f-8bc3-4e1c-c1c8-efe173a94845"
+      ],
+      "note": "Đây chỉ là cài đặt hiển thị, không phải lỗi máy nên không cần mang ra tiệm. Chỉ nên mang máy đi kiểm tra khi dấu nháy tự nhảy sang chỗ khác dù bạn không chạm chuột/touchpad, hoặc bàn phím tự gõ thêm ký tự — đó mới là dấu hiệu lỗi touchpad hoặc bàn phím. Link hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-us/topic/1c313f8f-8bc3-4e1c-c1c8-efe173a94845",
+      "id": 258,
+      "img": "assets/laptop-dau-nhay-go-chu-text-cursor.jpg"
     }
   ],
   "subs": {
