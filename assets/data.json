@@ -8054,6 +8054,38 @@
       "note": "Đây chỉ là cài đặt hiển thị, không phải lỗi máy nên không cần mang ra tiệm. Chỉ nên mang máy đi kiểm tra khi dấu nháy tự nhảy sang chỗ khác dù bạn không chạm chuột/touchpad, hoặc bàn phím tự gõ thêm ký tự — đó mới là dấu hiệu lỗi touchpad hoặc bàn phím. Link hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-us/topic/1c313f8f-8bc3-4e1c-c1c8-efe173a94845",
       "id": 258,
       "img": "assets/laptop-dau-nhay-go-chu-text-cursor.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Bảng doanh thu theo tháng toàn số, muốn biết mặt hàng nào đang lên phải dò từng cột rất lâu. Bạn chèn Sparklines vào ô cuối mỗi hàng là Excel vẽ sẵn một biểu đồ đường/cột mini ngay trong ô đó, sửa số là biểu đồ tự đổi theo.",
+      "mins": 3,
+      "note": "Bạn không cần mang máy ra tiệm cho việc này, Sparklines là tính năng có sẵn trong Excel trên PC và làm xong trong khoảng 2 phút. Chỉ nên nhờ người rành máy tính hỗ trợ khi tab Insert không thấy nhóm Sparklines (thường do đang dùng Excel bản web bị hạn chế hoặc file đang mở ở chế độ chỉ đọc), hoặc bấm OK mà Excel báo lỗi vùng dữ liệu không khớp — lúc đó kiểm tra lại Data Range và Location Range có cùng số hàng không trước khi gọi thợ.",
+      "steps": [
+        "Nhận biết đúng nhu cầu: bạn có bảng doanh thu kiểu hàng là mặt hàng/nhân viên, cột B đến M là 12 tháng, mỗi hàng 12 con số. Nhìn số thì không biết hàng nào đang tăng đều, hàng nào tụt 3 tháng cuối, mà chèn biểu đồ lớn cho từng hàng thì bảng phình to, in ra rối. Sparklines sinh ra đúng cho việc này: biểu đồ nhỏ xíu nằm gọn trong 1 ô ở cuối hàng.",
+        "Chuẩn bị 1 cột trống ở cuối bảng để chứa biểu đồ mini: ví dụ số liệu tháng 1–12 nằm ở B2:M2, bạn dùng cột N, gõ tiêu đề ở N1 là Xu hướng. Kéo cột N rộng khoảng 18–22 (bấm chuột phải vào chữ N trên đầu cột > Column Width > gõ 20 > OK) để biểu đồ có chỗ thở, hẹp quá đường sẽ dồn cục khó nhìn.",
+        "Bấm vào ô trống N2 (ô cuối hàng dữ liệu đầu tiên), rồi bấm tab Insert trên thanh công cụ, nhìn nhóm Sparklines ở phía bên phải. Bạn sẽ thấy 3 nút: Line (đường), Column (cột) và Win/Loss (thắng/thua, chỉ hợp khi số có âm dương như lãi/lỗ). Doanh thu theo tháng nên chọn Line để thấy lên xuống mượt, hoặc Column nếu muốn so độ cao từng tháng.",
+        "Hộp thoại Create Sparklines hiện ra: ở ô Data Range bạn gõ B2:M2 (đúng vùng 12 tháng của hàng 2), ô Location Range Excel đã tự điền N2. Bạn cũng có thể bấm nút thu gọn ở cuối ô Data Range rồi dùng chuột quét chọn B2:M2 trên bảng cho khỏi gõ sai. Xong bấm OK, biểu đồ mini hiện ngay trong ô N2.",
+        "Áp cho cả bảng trong vài giây: bấm lại vào ô N2, đưa chuột vào góc dưới bên phải của ô cho con trỏ thành dấu + màu đen, rồi kéo xuống tới hàng cuối, ví dụ N2:N21 nếu bảng có 20 mặt hàng. Cách khác: chọn vùng N2:N21 rồi bấm Ctrl + D (Fill Down). Mỗi hàng sẽ có biểu đồ riêng theo đúng số của hàng đó, bạn không phải làm lại từng hàng.",
+        "Làm nổi bật tháng cao nhất và thấp nhất: bấm vào bất kỳ ô biểu đồ mini nào, thanh công cụ sẽ hiện thêm tab Sparkline. Trong nhóm Show, bạn tích High Point (điểm cao nhất) và Low Point (điểm thấp nhất) — 2 điểm này sẽ đổi màu khác, nhìn là biết ngay tháng đỉnh và tháng đáy của từng hàng. Muốn đổi màu đường, bạn chọn trong nhóm Style một mẫu có sẵn, hoặc bấm Sparkline Color để chọn màu riêng.",
+        "Test lại trong 1 phút: sửa thử 1 con số, ví dụ ô M2 (tháng 12) tăng gấp đôi, biểu đồ ở N2 phải vọt lên ở đầu bên phải ngay lập tức. Sửa xong nhớ bấm Ctrl + Z trả số về cũ nếu đó chỉ là số test. Nếu biểu đồ không đổi, bạn kiểm tra lại Data Range có đang trỏ đúng B2:M2 không bằng cách bấm vào ô N2 rồi vào tab Sparkline > Edit Data.",
+        "Lưu ý 3 điều hay gặp: một là ô chứa biểu đồ mini mà bạn gõ thêm chữ vào thì chữ sẽ đè lên biểu đồ làm nền, rất khó đọc, nên để ô đó trống hẳn; hai là tháng nào chưa có số (ô trống) đường sẽ bị đứt đoạn, bạn vào Sparkline > Edit Data > Hidden and Empty Cells > chọn Connect data points with line để nối liền, hoặc Zero nếu muốn coi tháng trống là 0; ba là mỗi hàng biểu đồ tự co giãn theo số của chính hàng đó, nên 2 hàng đường dốc giống nhau chưa chắc doanh thu bằng nhau, muốn so công bằng bạn vào Sparkline > Axis > Vertical Axis Minimum/Maximum Value Options > chọn Same for All Sparklines để mọi hàng dùng chung một thang.",
+        "Muốn bỏ biểu đồ mini, bạn chọn các ô N2:N21 rồi vào tab Sparkline > nút Clear ở cuối thanh công cụ > Clear Selected Sparklines. Đừng bấm phím Delete, vì Delete chỉ xóa chữ trong ô chứ không xóa được biểu đồ mini, nhiều bạn tưởng đã xóa mà biểu đồ vẫn còn nguyên.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/excel/analyze-trends-in-data-using-sparklines"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "excel",
+        "sparklines",
+        "bieu do mini",
+        "xu huong doanh thu",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Excel doanh thu 12 tháng nhìn số không biết tháng nào lên, tháng nào xuống — vẽ biểu đồ mini Sparklines ngay trong ô, liếc 1 giây là thấy xu hướng",
+      "id": 259,
+      "img": "assets/pc-excel-sparklines-bieu-do-mini.jpg"
     }
   ],
   "subs": {
