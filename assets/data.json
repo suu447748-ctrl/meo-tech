@@ -8086,6 +8086,39 @@
       "title": "PC: Excel doanh thu 12 tháng nhìn số không biết tháng nào lên, tháng nào xuống — vẽ biểu đồ mini Sparklines ngay trong ô, liếc 1 giây là thấy xu hướng",
       "id": 259,
       "img": "assets/pc-excel-sparklines-bieu-do-mini.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn có số tài khoản trên hóa đơn giấy, địa chỉ trên biển hiệu hay đoạn chữ trong ảnh chụp màn hình mà gõ tay vừa lâu vừa dễ sai 1 con số: mở Google Lens, chạm vào chữ, bấm Chọn văn bản rồi Sao chép là dán được vào Zalo, ghi chú hay tin nhắn.",
+      "mins": 3,
+      "note": "Lưu ý riêng tư: ảnh bạn đưa vào Lens được gửi lên máy chủ Google để xử lý, nên đừng quét giấy tờ quá nhạy cảm như mật khẩu, mã OTP, mặt sau thẻ ngân hàng. Chữ viết tay, chữ in quá nhỏ dưới khoảng 8 pt hoặc ảnh mờ thường đọc sai — luôn đối chiếu lại số tiền, số tài khoản trước khi bấm gửi/chuyển khoản. Đây là tính năng phần mềm có sẵn, không cần mang ra tiệm; chỉ khi camera chụp mờ ở mọi ảnh, lấy nét không được thì mới nên mang máy đi kiểm tra camera. Hướng dẫn chính thức: https://support.google.com/photos/answer/7539151?hl=en-IN",
+      "steps": [
+        "Nhận biết đúng lúc dùng: bạn cần lấy chữ từ thứ không gõ trực tiếp được — hóa đơn giấy, tờ rơi, biển hiệu, danh thiếp, hoặc ảnh chụp màn hình người khác gửi qua Zalo. Cách cũ là nhìn rồi gõ lại từng ký tự, số tài khoản 10–16 số gõ sai 1 số là chuyển nhầm. Google Lens đọc chữ trong ảnh rồi cho bạn sao chép thành văn bản thật.",
+        "Cách 1 — chữ đang ở trước mặt (hóa đơn, biển hiệu): mở ứng dụng Google (biểu tượng chữ G nhiều màu) > chạm biểu tượng Google Lens (hình máy ảnh có chấm ở giữa) ở bên phải thanh tìm kiếm > ở hàng dưới cùng chạm mục Tìm kiếm > đưa camera cách tờ giấy khoảng 20–30 cm, giữ máy song song với mặt giấy, đủ sáng và không bị bóng tay che > chạm nút chụp tròn ở giữa màn hình.",
+        "Cách 2 — chữ đã nằm trong ảnh có sẵn: mở ứng dụng Google Photos > chạm mở đúng tấm ảnh (ảnh chụp màn hình, ảnh hóa đơn đã chụp) > chạm biểu tượng Google Lens ở hàng nút phía dưới ảnh; nếu không thấy, chạm dấu ba chấm ⋮ ở góc trên bên phải rồi chọn Google Lens. Đợi 2–5 giây để máy nhận diện, các đoạn chữ sẽ được tô sáng.",
+        "Sao chép đúng đoạn cần lấy: chạm trực tiếp vào dòng chữ bạn cần, hoặc kéo 4 góc của khung chọn bao quanh đúng đoạn đó (giữ và kéo giữa khung để di chuyển cả khung) > chạm nút Chọn văn bản > kéo 2 đầu mút để lấy đủ, không thừa dòng trên dưới > chạm Sao chép. Máy sẽ báo đã sao chép vào bộ nhớ tạm.",
+        "Dán và kiểm tra lại trước khi gửi: mở Zalo, ứng dụng Ghi chú hay tin nhắn > chạm giữ vào ô nhập chữ khoảng 1 giây > chạm Dán. Đọc lại 1 lượt, đặc biệt là số điện thoại, số tài khoản, số tiền và tên riêng — chữ in mờ, ảnh nghiêng hoặc lóa sáng có thể làm Lens đọc nhầm số 0 thành chữ O, số 1 thành chữ l.",
+        "Mẹo lấy nhanh số điện thoại, địa chỉ, đường link: khi đoạn bạn chọn là số điện thoại, Lens hiện thêm nút Gọi và Nhắn tin; là địa chỉ thì hiện nút Maps để mở bản đồ; là email thì hiện nút gửi thư và Thêm vào danh bạ. Bạn chạm thẳng nút đó, khỏi sao chép rồi dán qua ứng dụng khác.",
+        "Test lại trong 1 phút: chụp thử 1 tờ hóa đơn hoặc mở 1 ảnh chụp màn hình có chữ > làm theo Cách 2 > sao chép 1 dòng số > dán vào Ghi chú và so từng số với ảnh gốc. Khớp 100% là bạn đã làm đúng; lần sau cứ đúng 4 thao tác: mở ảnh > Lens > Chọn văn bản > Sao chép.",
+        "Nếu Lens không nhận ra chữ: chụp lại gần hơn cho chữ chiếm ít nhất nửa chiều rộng màn hình, lau ống kính, bật đèn hoặc ra chỗ sáng hơn, giữ máy thẳng không nghiêng quá 45 độ. Nếu vẫn không có nút Lens, vào Google Play cập nhật 2 ứng dụng Google và Google Photos lên bản mới nhất rồi mở lại ảnh; máy cũng cần có mạng Wi-Fi hoặc 4G/5G vì Lens xử lý trên máy chủ của Google.",
+        "Hướng dẫn từng bước chính thức của Google (đã kiểm tra còn mở được): https://support.google.com/photos/answer/7539151?hl=en-IN"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "dien thoai",
+        "android",
+        "google lens",
+        "sao chep chu trong anh",
+        "copy text",
+        "quet chu",
+        "hoa don",
+        "phan mem"
+      ],
+      "title": "Điện thoại Android: hóa đơn, biển hiệu, ảnh chụp màn hình toàn chữ phải gõ lại — dùng Google Lens sao chép chữ trong ảnh trong 30 giây",
+      "id": 260,
+      "img": "assets/dien-thoai-google-lens-sao-chep-chu-trong-anh.jpg"
     }
   ],
   "subs": {
