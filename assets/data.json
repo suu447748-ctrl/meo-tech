@@ -8153,6 +8153,41 @@
       "title": "Laptop Windows 11: đeo 1 tai nghe bị mất nửa tiếng, tắt chuông lại hay lỡ thông báo — bật Mono audio và nhấp nháy màn hình khi có tiếng báo",
       "id": 261,
       "img": "assets/laptop-mono-audio-mot-tai-nhap-nhay-thong-bao.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Báo cáo, luận văn hay hợp đồng dài 10–30 trang in ra mà không có số trang thì rất khó đối chiếu, nhưng chèn số rồi trang bìa lại hiện số 1 trông rất kỳ. Bạn chỉ cần Insert > Page Number, tích Different First Page và đặt Start at là 0 là trang bìa sạch, trang kế tiếp hiện đúng số 1.",
+      "mins": 3,
+      "note": "Bạn không cần mang máy ra tiệm cho việc này, đánh số trang là tính năng có sẵn trong Word và làm xong trong khoảng 2 phút. Chỉ nên nhờ người rành máy tính hỗ trợ khi file của bạn cần nhiều kiểu số khác nhau trong cùng một file (ví dụ mục lục đánh số La Mã i, ii, iii còn nội dung đánh 1, 2, 3) vì lúc đó phải chia Section bằng Layout > Breaks > Next Page và tắt Link to Previous cho từng phần — làm sai một bước là số trang nhảy loạn cả file, nên sao lưu một bản copy trước khi thử.",
+      "steps": [
+        "Nhận biết đúng nhu cầu: bạn có file Word khoảng 10–30 trang, trang đầu là bìa (tên báo cáo, tên người làm), các trang sau mới là nội dung. Bạn muốn cuối mỗi trang nội dung có số 1, 2, 3... để in ra sắp xếp không lẫn, nhưng trang bìa tuyệt đối không được hiện số. Đây không phải lỗi máy, Word có sẵn đúng tính năng cho việc này.",
+        "Chèn số trang trước: mở file, bấm tab Insert trên thanh công cụ, bấm nút Page Number ở nhóm Header & Footer, chọn Bottom of Page (số ở cuối trang, cách dùng phổ biến nhất) rồi chọn mẫu Plain Number 2 để số nằm chính giữa cuối trang, hoặc Plain Number 3 nếu bạn muốn số ở góc phải. Số sẽ hiện ngay trên mọi trang, kể cả trang bìa — cứ để vậy, bước sau sẽ xử lý trang bìa.",
+        "Bỏ số ở trang bìa: sau khi chèn số, Word tự mở tab Header & Footer ở trên cùng. Bạn tích vào ô Different First Page trong nhóm Options của tab này. Ngay lập tức số ở trang 1 biến mất, còn trang 2 trở đi vẫn giữ số như cũ. Nếu không thấy tab Header & Footer, bạn nhấp đúp chuột vào vùng cuối trang bất kỳ (vùng footer) là tab này hiện ra.",
+        "Cho trang 2 bắt đầu là số 1: lúc này trang 2 đang hiện số 2 vì Word vẫn đếm trang bìa là trang 1 dù không in số. Bạn bấm Insert > Page Number > Format Page Numbers, trong hộp thoại hiện ra, ở mục Page numbering bạn chọn Start at rồi gõ số 0, bấm OK. Kết quả: trang bìa không số, trang kế tiếp hiện số 1, trang sau nữa số 2, đúng ý bạn. Ngược lại, nếu bạn muốn trang 2 hiện số 2 như bình thường thì bỏ qua bước này.",
+        "Đổi kiểu số nếu cần: vẫn trong hộp thoại Format Page Numbers, mục Number format cho bạn chọn kiểu 1, 2, 3 hoặc i, ii, iii (số La Mã, hay dùng cho phần mục lục, lời mở đầu) hoặc a, b, c. Chọn xong bấm OK. Lưu ý đổi kiểu ở đây áp dụng cho toàn bộ file, nếu bạn cần nửa đầu số La Mã, nửa sau số thường thì phải chia Section — việc đó phức tạp hơn, bạn nên làm riêng khi thật sự cần.",
+        "Chỉnh cỡ chữ, vị trí số cho đẹp: nhấp đúp vào số trang ở cuối một trang bất kỳ để vào vùng footer, bôi đen con số rồi chỉnh font, cỡ chữ như chữ thường, ví dụ Times New Roman cỡ 12 cho khớp nội dung, hoặc bấm Ctrl + L đưa số sang trái, Ctrl + R đưa sang phải, Ctrl + E đưa ra giữa. Chỉnh ở 1 trang là mọi trang tự theo, bạn không phải sửa từng trang.",
+        "Xong thì thoát vùng footer: bấm nút Close Header and Footer ở góc phải tab Header & Footer, hoặc bấm phím Esc, hoặc nhấp đúp vào vùng nội dung chính giữa trang. Sau đó bạn cuộn kiểm tra 3 trang đầu: trang bìa không có số, trang 2 là số 1, trang 3 là số 2 là đạt.",
+        "Test lại trước khi in: bấm Ctrl + P xem trước, bấm mũi tên chuyển trang ở khung xem trước để lật qua trang 1, 2, 3 xác nhận số hiện đúng như trên màn hình sửa. In thử 3 trang đầu bằng cách gõ 1-3 vào ô Pages rồi bấm Print, cầm giấy kiểm tra số không bị cắt sát mép dưới. Nếu số bị cắt, bạn vào Layout > Margins > Custom Margins, tăng Bottom lên khoảng 2 cm và mục Footer lên khoảng 1,25 cm rồi bấm OK.",
+        "Hai lỗi hay gặp: một là bạn gõ tay số 1, 2, 3 vào cuối từng trang — cách này sai ngay khi thêm hoặc xóa 1 đoạn làm nội dung tràn trang, hãy xóa số gõ tay và dùng Page Number tự động như trên; hai là số trang hiện thành chữ { PAGE } thay vì con số, bạn bấm Alt + F9 một lần để Word hiện lại kết quả số thay vì mã trường.",
+        "Muốn gỡ bỏ toàn bộ số trang sau này: bấm Insert > Page Number > Remove Page Numbers, rồi bấm Esc. Số ở mọi trang sẽ mất cùng lúc, nội dung chính không bị ảnh hưởng gì.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-us/word/training/insert-page-numbers"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "word",
+        "danh so trang",
+        "page number",
+        "different first page",
+        "trang bia khong so",
+        "header footer",
+        "pc",
+        "phan mem"
+      ],
+      "title": "PC: Word đánh số trang mà trang bìa vẫn bị số 1 — bật Different First Page để bìa sạch, trang 2 bắt đầu là số 1",
+      "id": 262,
+      "img": "assets/pc-word-danh-so-trang.jpg"
     }
   ],
   "subs": {
