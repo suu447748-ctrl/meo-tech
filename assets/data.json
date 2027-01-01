@@ -8188,6 +8188,39 @@
       "title": "PC: Word đánh số trang mà trang bìa vẫn bị số 1 — bật Different First Page để bìa sạch, trang 2 bắt đầu là số 1",
       "id": 262,
       "img": "assets/pc-word-danh-so-trang.jpg"
+    },
+    {
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Điện thoại Android: file Google Drive mất mạng là không mở được — bật Make available offline trước khi đi, vào vùng sóng yếu vẫn xem và sửa được",
+      "excerpt": "Bảng giá, hợp đồng, danh sách khách hàng để trên Google Drive mà đi đường mất sóng là mở không ra. Bạn chỉ cần chạm dấu ba chấm bên cạnh file, bật Make available offline lúc còn Wi-Fi, file sẽ nằm sẵn trong máy để mở bất cứ lúc nào.",
+      "tags": [
+        "dien-thoai",
+        "android",
+        "google-drive",
+        "ngoai-tuyen",
+        "offline",
+        "make-available-offline",
+        "file",
+        "phan-mem"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết đúng lúc cần dùng: bạn sắp đi tỉnh, về quê, vào công trình hay lên xe đường dài, nơi sóng 4G/5G chập chờn, mà file quan trọng như bảng giá, hợp đồng, danh sách khách hàng lại đang nằm trên Google Drive. File trên Drive bình thường phải có mạng mới tải về mở được, mất mạng là chỉ thấy tên file chứ không xem được nội dung. Cách này lưu sẵn 1 bản vào bộ nhớ máy trước khi đi.",
+        "Làm lúc còn mạng, tốt nhất là khi đang có Wi-Fi ở nhà hoặc ở tiệm: mở ứng dụng Google Drive trên điện thoại, tìm đúng file bạn cần mang theo. Nếu file nằm sâu trong thư mục, bạn chạm biểu tượng kính lúp ở trên cùng, gõ tên file rồi chọn đúng kết quả. Kiểm tra trước dung lượng trống của máy nếu file lớn: vào Cài đặt > Bộ nhớ, nên còn trống ít nhất gấp 2 lần dung lượng file.",
+        "Chạm dấu ba chấm ⋮ ở bên phải tên file (không chạm vào tên file, chạm vào tên là mở file luôn) > trong bảng menu hiện lên từ dưới, bạn chạm mục Make available offline (Có sẵn ngoại tuyến). Đợi vài giây tới khi biểu tượng đám mây có dấu tích hoặc dấu mũi tên tải xuống hiện cạnh tên file — đó là dấu hiệu bản sao đã nằm trong máy. File càng lớn càng đợi lâu: file văn bản vài trăm KB chỉ mất vài giây, file PDF vài MB có thể mất 10–30 giây tùy tốc độ Wi-Fi.",
+        "Lặp lại thao tác trên cho từng file cần mang theo, vì tính năng này bật theo từng file một, không bật cho cả thư mục trong 1 lần chạm. Mẹo cho gọn: gom trước 3–5 file hay dùng nhất vào 1 thư mục trên Drive, ví dụ đặt tên \"Mang theo\", rồi mở thư mục đó và bật offline lần lượt từng file, sau này kiểm tra cũng nhanh.",
+        "Muốn xem lại các file đã lưu offline nằm ở đâu: mở ứng dụng Google Drive (hoặc Google Docs, Sheets, Slides) > chạm biểu tượng menu ☰ ở góc trên bên trái > chạm mục Offline (Ngoại tuyến). Tất cả file bạn đã bật sẽ nằm trong danh sách này, mở thẳng từ đây là chắc chắn đang mở bản trong máy, không phụ thuộc mạng.",
+        "Lưu ý về sửa file khi mất mạng: file Google Docs, Sheets, Slides mở và sửa được ngay cả khi không có mạng, nhưng bạn nên mở bằng đúng ứng dụng Docs, Sheets hoặc Slides thay vì xem trong Drive. Phần bạn sửa sẽ được lưu tạm trong máy, khi máy có mạng trở lại thì tự đồng bộ lên Drive. Với file PDF, ảnh hay file Word .docx, bản offline chủ yếu để xem; muốn sửa file .docx bạn cần ứng dụng xử lý được định dạng đó.",
+        "Test lại trong 1 phút trước khi đi: bật Chế độ máy bay (vuốt từ trên cùng màn hình xuống, chạm biểu tượng máy bay) > mở Drive > menu ☰ > Offline > chạm mở file vừa lưu. File mở ra đầy đủ nội dung, cuộn được tới trang cuối là đạt. Test xong bạn tắt Chế độ máy bay đi. Nếu file không mở được, quay lại lúc có mạng, chạm dấu ba chấm ⋮ bên cạnh file, tắt rồi bật lại Make available offline và đợi biểu tượng tải xong hẳn mới test lại.",
+        "Khi về nhà và không cần nữa, bạn nên tắt offline cho file lớn để trả lại dung lượng cho máy: mở Drive > menu ☰ > Offline > chạm dấu ba chấm ⋮ bên cạnh file > chạm lại Make available offline để tắt. File gốc trên Drive vẫn còn nguyên, bạn chỉ xóa bản sao trong máy, không mất dữ liệu.",
+        "Hướng dẫn từng bước chính thức của Google về dùng file Drive khi không có mạng trên Android (đã kiểm tra còn mở được): https://support.google.com/drive/answer/2375012?co=GENIE.Platform%3DAndroid&hl=en-uk"
+      ],
+      "note": "Đây là tính năng có sẵn của Google Drive, không cần cài thêm ứng dụng và không cần mang máy ra tiệm. Nhớ 2 điểm: phải bật offline TRƯỚC khi mất mạng, vì lúc đã mất mạng thì không tải bản sao về được nữa; và bản offline chiếm dung lượng thật trong máy nên file vài trăm MB bạn cân nhắc trước. Nếu chạm dấu ba chấm mà không thấy mục Make available offline, bạn vào Google Play cập nhật ứng dụng Google Drive lên bản mới nhất, đồng thời kiểm tra bạn đang đăng nhập đúng tài khoản Google chứa file đó.",
+      "id": 263,
+      "img": "assets/dien-thoai-google-drive-ngoai-tuyen.jpg"
     }
   ],
   "subs": {
