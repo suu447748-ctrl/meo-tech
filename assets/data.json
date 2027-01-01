@@ -8119,6 +8119,40 @@
       "title": "Điện thoại Android: hóa đơn, biển hiệu, ảnh chụp màn hình toàn chữ phải gõ lại — dùng Google Lens sao chép chữ trong ảnh trong 30 giây",
       "id": 260,
       "img": "assets/dien-thoai-google-lens-sao-chep-chu-trong-anh.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "excerpt": "Bạn hay đeo 1 bên tai nghe để nghe tiếng xung quanh, hoặc tắt chuông khi họp nên hay lỡ tin nhắn? Bật Mono audio để gộp tiếng trái – phải vào 1 tai, và cho màn hình nhấp nháy mỗi khi có tiếng thông báo, cài 1 lần khoảng 2 phút.",
+      "mins": 3,
+      "note": "Mang ra tiệm khi nào: nếu bạn đã bật Mono audio mà 1 bên tai nghe vẫn im hẳn, đổi sang tai nghe khác cũng mất tiếng 1 bên, hoặc loa laptop chỉ kêu 1 bên dù đã tắt Mono audio và để cân bằng âm thanh ở giữa, thì khả năng cao là lỗi phần cứng (hỏng tai nghe, lỏng giắc 3.5 mm, hỏng loa) chứ không phải cài đặt — bạn mang máy và tai nghe ra tiệm để kiểm tra trực tiếp, đừng tự mở máy. Hướng dẫn chính thức của Microsoft: https://support.microsoft.com/en-us/accessibility/windows/make-windows-easier-to-hear",
+      "steps": [
+        "Nhận biết đúng trường hợp: bạn đeo 1 tai nghe (tai còn lại để nghe người xung quanh, nghe con nhỏ, nghe chuông cửa) thì nhạc, phim, cuộc gọi stereo bị mất phần tiếng nằm ở kênh bên kia — có đoạn nghe rõ, có đoạn hụt hẳn. Còn khi bạn tắt chuông, để âm lượng 0% lúc họp hoặc học, thông báo Zalo, Teams, Outlook đến mà bạn không biết. Cả 2 việc này Windows 11 đều có sẵn nút bật, không cần cài thêm phần mềm.",
+        "Bước 1 — Bật Mono audio (âm thanh đơn kênh): bạn bấm Win + U để mở nhanh trang Accessibility (Trợ năng), hoặc bấm Win + I rồi chọn Accessibility ở cột trái. Trong nhóm Hearing (Thính giác), bạn bấm Audio, rồi gạt công tắc Mono audio sang On. Từ lúc này Windows gộp kênh trái và kênh phải thành 1 kênh duy nhất, nên đeo tai nào bạn cũng nghe đủ cả 2 phía.",
+        "Bước 2 — Test ngay trong 1 phút: bạn đeo 1 tai nghe, mở 1 bài nhạc hoặc đoạn phim bạn thuộc, để âm lượng khoảng 50–70%. Trước khi bật Mono audio, một số nhạc cụ, tiếng hát bè nằm hẳn 1 bên; sau khi bật, bạn nghe đủ ở tai đang đeo. Nếu nghe vẫn thiếu tiếng, bạn kiểm tra lại công tắc Mono audio đã On chưa và tai nghe đang kết nối đúng thiết bị phát (bấm biểu tượng loa ở góc phải thanh tác vụ, xem tên tai nghe ở dòng trên cùng).",
+        "Bước 3 — Cho màn hình nhấp nháy khi có tiếng thông báo: vẫn ở trang Accessibility > Audio, bạn bấm vào mục Flash my screen during audio notifications (Nhấp nháy màn hình khi có thông báo âm thanh) để mở danh sách chọn. Bạn có 3 mức: Flash title bar of active window (chỉ nhấp nháy thanh tiêu đề cửa sổ đang mở — nhẹ nhất, nên thử trước), Flash active window (nhấp nháy cả cửa sổ đang mở), Flash entire screen (nhấp nháy toàn bộ màn hình — dễ thấy nhất, hợp khi bạn hay rời mắt khỏi máy). Bạn chọn 1 mức rồi đóng Cài đặt, không cần bấm Lưu.",
+        "Bước 4 — Kéo dài thời gian thông báo hiện trên màn hình (nếu bạn hay đọc không kịp): mặc định thông báo của Windows chỉ hiện 5 giây rồi tự biến mất. Bạn vào Accessibility > Visual effects (Hiệu ứng hình ảnh), mục Dismiss notifications after this amount of time (Tắt thông báo sau khoảng thời gian này), chọn 15 giây hoặc 30 giây thay vì 5 giây. Như vậy bạn quay lại nhìn máy chậm vài giây vẫn đọc được nội dung thông báo.",
+        "Bước 5 — Test lại cả 2 tính năng: bạn tắt chuông hoặc kéo âm lượng về 0%, nhờ người khác nhắn 1 tin Zalo/Teams, hoặc tự gửi email cho chính mình. Đúng là khi thông báo đến, thanh tiêu đề, cửa sổ hoặc toàn màn hình nhấp nháy 1 lần tùy mức bạn chọn, và thông báo ở góc phải dưới ở lại đủ 15–30 giây. Sau đó bạn đeo lại 1 tai nghe, mở nhạc 30 giây để chắc tiếng vẫn đủ 2 kênh.",
+        "Lưu ý khi dùng lâu dài: Mono audio làm mất hiệu ứng stereo — nghe nhạc bằng 2 tai, chơi game cần phân biệt tiếng trái/phải (nghe bước chân địch) sẽ kém chính xác, nên khi đeo đủ 2 tai bạn nên tắt Mono audio đi (Win + U > Audio > gạt Mono audio sang Off, tắt/mở chỉ mất khoảng 10 giây). Nhấp nháy toàn màn hình cũng có thể làm bạn giật mình hoặc khó chịu nếu thông báo đến dồn dập, khi đó hạ xuống mức Flash title bar of active window.",
+        "Hướng dẫn từng bước chính thức của Microsoft (bạn mở để xem thêm): https://support.microsoft.com/en-us/accessibility/windows/make-windows-easier-to-hear"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "laptop",
+        "windows 11",
+        "mono audio",
+        "am thanh don kenh",
+        "mot tai nghe",
+        "flash my screen",
+        "nhap nhay man hinh",
+        "thong bao",
+        "accessibility",
+        "tro nang"
+      ],
+      "title": "Laptop Windows 11: đeo 1 tai nghe bị mất nửa tiếng, tắt chuông lại hay lỡ thông báo — bật Mono audio và nhấp nháy màn hình khi có tiếng báo",
+      "id": 261,
+      "img": "assets/laptop-mono-audio-mot-tai-nhap-nhay-thong-bao.jpg"
     }
   ],
   "subs": {
