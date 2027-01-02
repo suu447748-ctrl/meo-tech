@@ -8254,6 +8254,37 @@
       "note": "Lưu ý: Watermark chỉ là dấu nhận biết, không khóa được file — người nhận vẫn sửa được nội dung trong Word, và ai biết cách cũng xóa được Watermark bằng Design > Watermark > Remove Watermark. Muốn gửi bản khách không sửa được, hãy xuất thêm bản PDF (File > Save As > PDF) và gửi PDF thay vì file Word. Đừng chèn chữ mờ chứa thông tin nhạy cảm như mật khẩu, số tài khoản đầy đủ. Bài này chỉ dùng tính năng có sẵn của Word trên laptop, không cần cài thêm phần mềm; nếu tab Design không có nút Watermark, máy bạn đang dùng Word bản web/thu gọn — hãy mở file bằng Word cài trên máy. Không cần mang ra tiệm, trừ khi Word trên máy lỗi mở file, lúc đó sao lưu file ra USB trước khi đem máy đi kiểm tra.",
       "id": 264,
       "img": "assets/laptop-word-watermark-hinh-mo.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "pc",
+      "catLabel": "PC",
+      "excerpt": "Tạo thêm 1 tài khoản riêng trong Settings > Accounts > Other user: mỗi người có Desktop, Documents và trình duyệt riêng, tài khoản Standard User không tự cài phần mềm hay đổi cài đặt hệ thống được.",
+      "mins": 3,
+      "note": "Lưu ý: tài khoản riêng chỉ tách file và cài đặt, không phải két sắt — người có tài khoản Administrator vẫn xem được file của tài khoản khác, và file lưu ở ổ D:, E: dùng chung thì ai đăng nhập cũng thấy. Muốn file thật sự riêng tư, hãy lưu trong Documents của chính bạn và đặt mật khẩu đăng nhập cho tài khoản của bạn. Nếu máy không hiện mục Other user, bạn đang dùng bản Windows bị quản lý bởi công ty/trường học — lúc đó cần hỏi bộ phận quản trị, mang ra tiệm cũng không bỏ qua được chính sách đó.",
+      "steps": [
+        "Nhận biết lúc cần làm: bạn cho nhân viên, người nhà hoặc khách dùng chung 1 máy mà vẫn đăng nhập bằng tài khoản của bạn thì họ thấy hết Desktop, Documents, lịch sử trình duyệt đã đăng nhập sẵn. Cách đúng là tạo cho họ 1 tài khoản riêng, bạn giữ tài khoản Administrator của mình.",
+        "Kiểm tra trước: bấm Win + I mở Settings > Accounts > Your info, nhìn dưới tên của bạn có chữ Administrator không. Chỉ tài khoản Administrator mới thêm được người dùng mới; nếu máy ghi Standard User thì bạn phải đăng nhập bằng tài khoản quản trị trước.",
+        "Tạo tài khoản: trong Settings bấm Accounts > Other user, ở mục Add other user bấm nút Add account. Nếu người kia có sẵn tài khoản Microsoft, nhập email của họ rồi bấm Next. Nếu không có, bấm dòng I don't have this person's sign-in information, rồi bấm Add a user without a Microsoft account để tạo tài khoản cục bộ ngay trên máy.",
+        "Đặt tên và mật khẩu: nhập tên người dùng (ví dụ: NhanVien, Khach), đặt mật khẩu ít nhất 8 ký tự gồm chữ và số, nhập lại ở ô Confirm password. Windows sẽ hỏi 3 câu hỏi bảo mật — chọn câu dễ nhớ và ghi đáp án ra giấy cất riêng, vì quên mật khẩu tài khoản cục bộ là không khôi phục qua email được.",
+        "Giữ đúng loại Standard User: tài khoản mới tạo mặc định là Standard User, cứ để nguyên như vậy. Đừng bấm Change account type đổi sang Administrator trừ khi người đó thật sự cần cài phần mềm: tài khoản Administrator đổi được mọi cài đặt, cài được mọi thứ và xem được file của người khác, còn Standard User thì mỗi lần cài phần mềm hay đổi cài đặt hệ thống máy đều hỏi mật khẩu Administrator của bạn.",
+        "Test lại: bấm Start > bấm vào ảnh đại diện/tên của bạn ở góc dưới bên trái > chọn tài khoản mới, đăng nhập bằng mật khẩu vừa đặt. Lần đầu vào máy mất khoảng 1–3 phút để Windows tạo Desktop và thư mục riêng. Kiểm tra: Desktop trống, Documents không có file của bạn, mở trình duyệt không còn đăng nhập sẵn tài khoản của bạn là đúng.",
+        "Chuyển qua lại nhanh: khi đang làm việc mà muốn đổi người, bấm Win + L để khóa máy rồi chọn tài khoản ở góc dưới bên trái màn hình khóa, hoặc Start > ảnh đại diện > chọn tên người kia. Lưu ý: nếu người trước chưa đăng xuất mà bạn tắt máy, Windows sẽ cảnh báo Someone else is using this PC — bấm Shut down anyway là chương trình của họ bị đóng, file chưa lưu sẽ mất.",
+        "Xóa khi không dùng nữa: Settings > Accounts > Other user, bấm vào tên tài khoản cần xóa > ở mục Account and data bấm Remove, rồi bấm Delete account and data. Việc này xóa toàn bộ file trong Desktop, Documents của tài khoản đó trên máy này (không xóa tài khoản Microsoft của họ), nên hãy sao lưu file cần giữ trước khi bấm.",
+        "Hướng dẫn từng bước chính thức của Microsoft (đã kiểm tra còn mở được): https://support.microsoft.com/en-my/help/13951/windows-create-user-account"
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "windows 11",
+        "tai khoan nguoi dung",
+        "other user",
+        "standard user",
+        "accounts",
+        "dung chung may"
+      ],
+      "title": "PC Windows 11 cho nhân viên, người nhà dùng chung mà sợ đụng file của bạn — tạo tài khoản người dùng khác riêng, để Standard User là đủ",
+      "id": 265,
+      "img": "assets/pc-tai-khoan-nguoi-dung-khac.jpg"
     }
   ],
   "subs": {
