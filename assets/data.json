@@ -8285,6 +8285,39 @@
       "title": "PC Windows 11 cho nhân viên, người nhà dùng chung mà sợ đụng file của bạn — tạo tài khoản người dùng khác riêng, để Standard User là đủ",
       "id": 265,
       "img": "assets/pc-tai-khoan-nguoi-dung-khac.jpg"
+    },
+    {
+      "brand": "Chung",
+      "cat": "phone",
+      "catLabel": "Điện thoại",
+      "excerpt": "Bạn hay mở cả chục tab Chrome rồi đóng nhầm mất bài hay, hoặc sắp đi xe, về quê sóng yếu. Chỉ cần bấm dấu sao lưu vào Reading List, rồi bấm nút tải xuống để đọc ngoại tuyến, khỏi giữ tab treo máy.",
+      "mins": 3,
+      "note": "Đây là tính năng có sẵn của Chrome, không cần cài thêm app và không tốn dung lượng đáng kể; trang tải xuống lâu ngày không dùng thì vào ⋮ > Tải xuống xóa bớt cho nhẹ máy. Chỉ lưu bài từ trang web tin cậy, đừng bấm nút tải xuống trên trang lạ hiện quảng cáo. Hướng dẫn chính thức của Google (đã mở thử, còn dùng được): https://support.google.com/chrome/answer/7343019?hl=en-GB&co=GENIE.Platform=Android",
+      "steps": [
+        "Nhận biết đúng nhu cầu: bạn đang đọc dở một bài hướng dẫn sửa máy, bài tin tức hay trang giá linh kiện trên Chrome mà phải dừng lại, hoặc sắp vào vùng sóng yếu, đi xe đường dài. Đừng giữ 10–20 tab mở sẵn cho nặng máy và dễ đóng nhầm — Chrome có sẵn 2 cách lưu: Reading List (Danh sách đọc) để đọc sau, và Tải trang xuống để đọc khi không có mạng.",
+        "Cách 1 — Lưu vào Reading List: mở bài web trong Chrome, bấm nút ⋮ (ba chấm) ở góc trên bên phải cạnh thanh địa chỉ, rồi bấm biểu tượng ngôi sao ở hàng trên cùng của menu. Ở thanh thông báo hiện ra phía dưới, bấm Chỉnh sửa (Edit), bấm vào dòng Thư mục (Folder) và chọn Reading list. Xong, bạn đóng tab đó đi cũng không mất bài.",
+        "Mở lại bài đã lưu: bấm ⋮ > Dấu trang (Bookmarks) > Reading list, danh sách bài chờ đọc hiện ra, bấm vào tên bài là mở. Đọc xong rồi thì trong Reading list, bấm ⋮ cạnh tên bài và chọn Xóa (Delete) cho gọn; muốn gửi cho người khác thì chọn Chia sẻ (Share) trong cùng menu đó.",
+        "Cách 2 — Tải trang để đọc ngoại tuyến: khi còn Wi-Fi hoặc 4G/5G, mở bài cần đọc, bấm ⋮ rồi bấm biểu tượng mũi tên tải xuống ở hàng trên cùng của menu. Chờ thông báo tải xong (thường chỉ vài giây với bài chữ). Lưu ý quan trọng: phải tải trước khi mất mạng, vì lúc không còn kết nối thì Chrome không tải thêm được nữa.",
+        "Đọc bài đã tải khi mất mạng: bấm ⋮ > Tải xuống (Downloads), bấm vào tên trang đã tải là đọc được ngay, kể cả khi bật Chế độ máy bay. Cách này hợp khi bạn lưu sẵn 3–5 bài hướng dẫn trước chuyến đi, vào hầm hay lên vùng núi vẫn mở ra xem được.",
+        "Phân biệt 2 cách cho khỏi nhầm: Reading List là danh sách chờ đọc, mở bài vẫn cần mạng để tải nội dung mới nhất; trang đã Tải xuống thì đọc được ngoại tuyến nhưng nội dung là bản tại thời điểm tải, giá cả hay tin tức có thể đã cũ. Bài quan trọng cần đọc chắc chắn khi mất sóng thì làm cả 2: lưu Reading List để khỏi quên, và tải xuống để khỏi phụ thuộc mạng.",
+        "Test lại trong 1 phút: lưu thử 1 bài vào Reading List và tải xuống 1 bài khác, sau đó bật Chế độ máy bay, vào ⋮ > Tải xuống mở bài đã tải — đọc được là đúng. Tắt Chế độ máy bay, vào ⋮ > Dấu trang > Reading list kiểm tra bài kia còn nằm đó. Nếu menu không có mục Reading list, bạn cập nhật Chrome trong CH Play trước rồi thử lại."
+      ],
+      "sub": "Phần mềm",
+      "tags": [
+        "dien thoai",
+        "android",
+        "chrome",
+        "reading list",
+        "doc sau",
+        "tai trang web",
+        "doc ngoai tuyen",
+        "offline",
+        "luu bai viet",
+        "dau trang"
+      ],
+      "title": "Điện thoại Android: bài web hay mà chưa kịp đọc — lưu vào Reading List của Chrome, tải luôn trang để đọc sau khi mất mạng",
+      "id": 266,
+      "img": "assets/dien-thoai-chrome-reading-list-doc-sau.jpg"
     }
   ],
   "subs": {
