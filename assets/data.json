@@ -8221,6 +8221,39 @@
       "note": "Đây là tính năng có sẵn của Google Drive, không cần cài thêm ứng dụng và không cần mang máy ra tiệm. Nhớ 2 điểm: phải bật offline TRƯỚC khi mất mạng, vì lúc đã mất mạng thì không tải bản sao về được nữa; và bản offline chiếm dung lượng thật trong máy nên file vài trăm MB bạn cân nhắc trước. Nếu chạm dấu ba chấm mà không thấy mục Make available offline, bạn vào Google Play cập nhật ứng dụng Google Drive lên bản mới nhất, đồng thời kiểm tra bạn đang đăng nhập đúng tài khoản Google chứa file đó.",
       "id": 263,
       "img": "assets/dien-thoai-google-drive-ngoai-tuyen.jpg"
+    },
+    {
+      "cat": "laptop",
+      "catLabel": "Laptop",
+      "sub": "Phần mềm",
+      "brand": "Chung",
+      "title": "Laptop: Word báo giá, phiếu bảo hành gửi khách dễ bị lấy dùng lại — chèn Watermark mờ tên tiệm lên mọi trang trong 2 phút",
+      "excerpt": "File Word báo giá, phiếu bảo hành, tài liệu hướng dẫn gửi đi mà không có dấu riêng thì ai cũng sửa, in lại được. Chèn Watermark mờ (chữ hoặc logo) nằm sau nội dung trên mọi trang, nhìn vẫn rõ chữ mà biết ngay tài liệu của tiệm bạn.",
+      "tags": [
+        "laptop",
+        "word",
+        "watermark",
+        "hinh-mo",
+        "chen-logo",
+        "bao-gia",
+        "phieu-bao-hanh",
+        "ban-nhap"
+      ],
+      "mins": 3,
+      "steps": [
+        "Nhận biết nhu cầu: bạn soạn báo giá sửa máy, phiếu bảo hành, bảng giá linh kiện hay tài liệu hướng dẫn trong Word rồi gửi file cho khách, in ra giấy đưa khách. File không có dấu riêng thì người khác sửa giá, đổi tên tiệm, in lại rất dễ. Watermark là chữ hoặc logo mờ nằm phía sau nội dung, hiện trên mọi trang, chữ chính vẫn đọc rõ — làm 1 lần khoảng 2 phút cho mỗi mẫu file.",
+        "Kiểm tra trước khi làm: mở file Word trên laptop, bấm Ctrl + Shift + S (Save As) lưu thành 1 bản sao để thử, ví dụ thêm chữ -mau vào cuối tên file, tránh sửa nhầm bản gốc. Cuộn qua 2–3 trang đầu xem file có bao nhiêu trang, vì Watermark sẽ hiện giống nhau trên tất cả các trang. Chuẩn bị sẵn nội dung chữ mờ: tên tiệm, số điện thoại, hoặc chữ BẢN NHÁP / BẢO HÀNH — ngắn dưới 25 ký tự là vừa, dài hơn chữ sẽ nhỏ và rối.",
+        "Bước 1 — Mở hộp Watermark: trên thanh ribbon, bấm tab Design (Thiết kế), nhìn sang nhóm Page Background ở phía phải, bấm nút Watermark. Một bảng mẫu hiện ra gồm các mẫu có sẵn như DRAFT, CONFIDENTIAL. Đừng chọn mẫu có sẵn nếu bạn muốn chữ riêng của tiệm — bấm tiếp dòng Custom Watermark ở cuối bảng.",
+        "Bước 2 — Chèn chữ mờ: trong hộp thoại Printed Watermark, tích chọn Text watermark. Ở ô Text, xóa chữ mẫu và gõ nội dung của bạn, ví dụ tên tiệm hoặc BẢN NHÁP. Ô Font chọn Arial hoặc Calibri cho dễ đọc, ô Size để Auto (máy tự canh theo độ dài chữ) hoặc chọn 60–72 nếu muốn chữ to rõ. Ô Color chọn màu xám nhạt hoặc xanh nhạt, tuyệt đối không chọn đen đậm vì sẽ che chữ chính.",
+        "Bước 3 — Canh hướng và độ mờ: mục Layout chọn Diagonal (chữ chạy chéo từ góc dưới trái lên góc trên phải, kiểu hay thấy nhất) hoặc Horizontal (chữ nằm ngang giữa trang). Tích vào ô Semitransparent để chữ mờ đi, nhìn xuyên qua được. Xong bấm OK (một số bản Word hiện nút Apply, bấm Apply rồi Close). Quay lại trang, bạn sẽ thấy chữ mờ nằm sau nội dung trên mọi trang.",
+        "Bước 4 — Muốn chèn logo thay vì chữ: vẫn vào Design > Watermark > Custom Watermark, lần này tích Picture watermark rồi bấm nút Select Picture, chọn file logo của tiệm (nên dùng ảnh PNG nền trong suốt, logo càng đơn giản càng rõ). Ô Scale chọn 50% hoặc 100% tùy logo to nhỏ, tích Washout để logo mờ đi, rồi bấm OK. Nếu logo hiện quá đậm, quay lại hộp thoại kiểm tra đã tích Washout chưa.",
+        "Bước 5 — Lưu thành mẫu dùng lại cho file sau: bấm đúp chuột vào khoảng trống ở đầu trang để mở vùng Header, di chuột lên chữ/logo mờ cho tới khi con trỏ thành mũi tên 4 chiều rồi bấm chọn nó. Vào lại Design > Watermark, bấm Save Selection to Watermark Gallery, đặt tên dễ nhớ như ten-tiem hoặc bao-hanh rồi bấm OK. Từ file sau, chỉ cần Design > Watermark rồi bấm đúng mẫu đã lưu trong mục General là xong, không phải gõ lại.",
+        "Test lại trước khi gửi khách: bấm Ctrl + P xem bản in thử, kiểm tra trang 1 và 1 trang giữa — chữ mờ phải thấy được nhưng không che số tiền, số điện thoại. Nếu chữ mờ quá đậm, vào Design > Watermark > Custom Watermark, đổi Color sang màu nhạt hơn và chắc chắn đã tích Semitransparent. Nếu in ra giấy mà không thấy chữ mờ, vào File > Options > Display, tích Print background colors and images rồi in thử lại 1 trang. Muốn bỏ Watermark: Design > Watermark > Remove Watermark là sạch mọi trang.",
+        "Hướng dẫn từng bước chính thức của Microsoft (tiếng Anh, có hình): https://support.microsoft.com/en-gb/word/use-a-custom-watermark"
+      ],
+      "note": "Lưu ý: Watermark chỉ là dấu nhận biết, không khóa được file — người nhận vẫn sửa được nội dung trong Word, và ai biết cách cũng xóa được Watermark bằng Design > Watermark > Remove Watermark. Muốn gửi bản khách không sửa được, hãy xuất thêm bản PDF (File > Save As > PDF) và gửi PDF thay vì file Word. Đừng chèn chữ mờ chứa thông tin nhạy cảm như mật khẩu, số tài khoản đầy đủ. Bài này chỉ dùng tính năng có sẵn của Word trên laptop, không cần cài thêm phần mềm; nếu tab Design không có nút Watermark, máy bạn đang dùng Word bản web/thu gọn — hãy mở file bằng Word cài trên máy. Không cần mang ra tiệm, trừ khi Word trên máy lỗi mở file, lúc đó sao lưu file ra USB trước khi đem máy đi kiểm tra.",
+      "id": 264,
+      "img": "assets/laptop-word-watermark-hinh-mo.jpg"
     }
   ],
   "subs": {
